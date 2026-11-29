@@ -1,36 +1,44 @@
+<!-- MERAHISAB WEBSITE NAVIGATION - STEP 5 -->
 <style>
-.mh-app-launch{padding:38px 18px;max-width:1120px;margin:25px auto;color:#f5f0e5;font-family:Arial,sans-serif}
-.mh-app-launch h2{text-align:center;color:#e8c477;font-size:clamp(25px,4vw,36px);margin:0 0 14px}
-.mh-app-launch .intro{text-align:center;color:#bdc9d8;margin:0 auto 26px;max-width:700px;line-height:1.8}
-.mh-app-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
-.mh-app-box{background:linear-gradient(145deg,#142b48,#09172a);border:1px solid #826833;border-radius:20px;padding:27px;box-shadow:0 8px 28px #0003}
-.mh-app-box h3{color:#f1cf86;font-size:25px;margin:14px 0}
-.mh-app-box p{color:#d1dbe7;line-height:1.8}
-.mh-app-badge{display:inline-block;border:1px solid #a88a49;border-radius:30px;color:#f4d591;padding:7px 13px;font-size:13px}
-.mh-app-link{display:inline-block;margin-top:16px;padding:13px 22px;background:#e8c477;color:#102039!important;border-radius:10px;font-weight:700;text-decoration:none}
-.mh-app-link:hover{background:#ffe4a4}
-.mh-app-icon{font-size:35px}
-@media(max-width:700px){.mh-app-grid{grid-template-columns:1fr}.mh-app-box{padding:22px}}
+.mh-app-nav{
+  display:flex;
+  align-items:center;
+  gap:16px;
+  flex-wrap:wrap;
+}
+.mh-app-nav a{
+  text-decoration:none;
+  font-size:14px;
+  font-weight:600;
+  color:#e4eaf3;
+  transition:color .2s ease;
+}
+.mh-app-nav a:hover,
+.mh-app-nav a:focus-visible{
+  color:#e8c477;
+}
+.mh-app-nav .mh-coming{
+  color:#e8c477;
+}
+@media(max-width:700px){
+  .mh-app-nav{
+    justify-content:center;
+    gap:12px;
+  }
+  .mh-app-nav a{
+    font-size:13px;
+  }
+}
 </style>
-<section class="mh-app-launch" id="our-apps" aria-labelledby="mh-apps-heading">
-<h2 id="mh-apps-heading">Our Premium Applications</h2>
-<p class="intro">Smart financial management with premium design, useful tools and privacy-focused features.</p>
-<div class="mh-app-grid">
-<article class="mh-app-box">
-<div class="mh-app-icon">📒</div>
-<span class="mh-app-badge">Android App • Release Information</span>
-<h3>MeraHisab</h3>
-<p>Manage your personal accounts, income, expenses, savings and financial records.</p>
-<p>Features include a premium dashboard, digital diary, calendar events, reminders, due bill alerts, greetings and useful reports.</p>
-<a class="mh-app-link" href="merahisab.html">Explore MeraHisab</a>
-</article>
-<article class="mh-app-box">
-<div class="mh-app-icon">👑</div>
-<span class="mh-app-badge">COMING SOON</span>
-<h3>Royal Khata</h3>
-<p>A premium digital khata application designed for credit and debit records, customer accounts and secure financial management.</p>
-<p>Royal Khata is under development. Public download is not yet available.</p>
-<a class="mh-app-link" href="royal-khata.html">View Coming Soon</a>
-</article>
-</div>
-</section>
+
+<nav class="nav mh-app-nav" aria-label="Main navigation">
+  <a href="index.html#home">Home</a>
+  <a href="index.html#features">Features</a>
+  <a href="merahisab.html">MeraHisab App</a>
+  <a href="royal-khata.html" class="mh-coming">
+    Royal Khata · Coming Soon
+  </a>
+  <a href="downloads.html">Apps &amp; Downloads</a>
+  <a href="tools.html">Tools</a>
+  <a href="privacy.html">Privacy</a>
+</nav>
