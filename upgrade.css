@@ -739,3 +739,30 @@ body[data-theme="light"] .offline-button:not(.primary) {
     widows: 3;
   }
 }
+
+
+/* 14. Premium polish, appended without replacing existing functional styling. */
+:root, body[data-theme="dark"] {
+  --mh-button-start: #f0d9a6;
+  --mh-button-end: #cda566;
+  --mh-border: #46566b;
+  --mh-control-border: #ad9362;
+}
+
+/* Decorative hover effects only where a fine pointer is available. */
+@media (hover: hover) and (pointer: fine) {
+  header.site nav > a {
+    transition: background-color .2s ease, color .2s ease;
+  }
+  header.site nav > a:hover {
+    background-color: var(--mh-hover);
+  }
+}
+
+/* Maintain comfortably readable interactive controls on small phones. */
+@media (max-width: 600px) {
+  html :is(input, select, textarea) {
+    min-width: 0;
+    max-width: 100%;
+  }
+}
