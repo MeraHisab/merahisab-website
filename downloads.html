@@ -1,51 +1,72 @@
 <style>
-/* MERAHISAB VERIFIED APP RELEASE SECTION */
-.mh-release{max-width:1080px;margin:35px auto;padding:20px 16px;font-family:Arial,sans-serif;color:#edf1f7}
-.mh-release *{box-sizing:border-box}
-.mh-release-box{background:linear-gradient(145deg,#152d49,#081626);border:1px solid #a98b57;border-radius:22px;padding:30px 25px;text-align:center}
-.mh-release-box h2{color:#f0cf88;font-size:clamp(24px,4vw,34px);margin:12px 0}
-.mh-release-box p{color:#d0dbea;line-height:1.9}
-.mh-release-badge{display:inline-block;padding:9px 17px;border-radius:25px;background:#26374d;border:1px solid #c5a66b;color:#f4d99d;font-weight:bold;font-size:13px}
-.mh-release-btn{display:inline-block;background:#e8c67f;color:#101f35!important;padding:14px 23px;border-radius:11px;font-weight:bold;text-decoration:none;margin:12px 5px}
-.mh-release-btn:hover{background:#ffe0a2}
-.mh-release-meta{margin:23px auto 0;max-width:700px;text-align:left;background:#10233b;border:1px solid #3d536f;border-radius:14px;padding:22px}
-.mh-release-meta p{margin:9px 0;font-size:15px}
-.mh-release-note{margin-top:20px;font-size:14px;color:#cbd7e6;line-height:1.8}
-@media(max-width:600px){.mh-release-box{padding:23px 17px}.mh-release-btn{display:block;margin:12px 0}}
+.mh-public-release{max-width:940px;margin:35px auto;padding:18px;font-family:Arial,sans-serif;color:#eaf0f8}
+.mh-public-release *{box-sizing:border-box}
+.mh-public-card{background:linear-gradient(145deg,#152e4a,#091728);border:1px solid #b89a5f;border-radius:22px;padding:30px 24px;text-align:center}
+.mh-public-card h2{font-size:clamp(27px,4vw,38px);color:#f0ce87;margin:12px 0}
+.mh-public-card p{color:#cfdaea;line-height:1.85}
+.mh-public-tag{display:inline-block;border:1px solid #b39a62;padding:8px 16px;border-radius:30px;color:#efd394;font-size:13px}
+.mh-public-download{display:inline-block;background:#eac985;color:#0c1a2d!important;padding:15px 25px;margin-top:18px;border-radius:12px;text-decoration:none;font-weight:bold}
+.mh-public-download:hover{background:#ffdfa0}
+.mh-public-download[hidden]{display:none}
+.mh-public-pending{display:inline-block;margin-top:18px;background:#34465d;border-radius:12px;padding:14px;color:#f1dbad}
+.mh-public-pending[hidden]{display:none}
+.mh-public-info{background:#11273f;border:1px solid #425570;border-radius:15px;margin:23px 0;padding:19px;text-align:left}
+.mh-public-info p{margin:10px 0;overflow-wrap:anywhere}
+.mh-public-hash{font-family:monospace;font-size:12px;overflow-wrap:anywhere;color:#f0d38f}
+.mh-public-notice{border-left:3px solid #e0bd76;background:#14283e;padding:16px;border-radius:9px;text-align:left}
+@media(max-width:600px){.mh-public-card{padding:23px 16px}.mh-public-download{display:block}}
 </style>
 
-<section class="mh-release" id="official-android-release">
-  <div class="mh-release-box">
-    <span class="mh-release-badge">RELEASE VERIFICATION PENDING</span>
-    <h2>MeraHisab Android App</h2>
-    <p>
-      Premium Personal Finance, Accounts, Savings,
-      Digital Diary, Calendar, Reminders and Due Bill Alerts.
-    </p>
+<section class="mh-public-release" id="merahisab-public-download">
+<div class="mh-public-card">
+<span class="mh-public-tag">ANDROID RELEASE • V33</span>
+<h2>MeraHisab Android App</h2>
+<p>Personal Accounts, Income, Expenses, Savings, Digital Diary, Calendar Events, Reminders, Due Bill Alerts and Financial Reports.</p>
 
-    <p>
-      Our Android release candidate is being verified.
-      Public APK download will become available after
-      release testing and security checks.
-    </p>
+<a id="mhV33Download" class="mh-public-download"
+   href="/releases/MeraHisab-v33.apk" download hidden>
+Download MeraHisab APK
+</a>
+<div id="mhV33Pending" class="mh-public-pending" role="status">
+Checking official APK availability...
+</div>
 
-    <a href="merahisab.html" class="mh-release-btn">
-      Explore App Features
-    </a>
+<div class="mh-public-info">
+<p><strong>App:</strong> MeraHisab</p>
+<p><strong>Version:</strong> RC8.1 V33</p>
+<p><strong>Platform:</strong> Android</p>
+<p><strong>APK Size:</strong> 23.69 MB</p>
+<p><strong>APK SHA-256:</strong></p>
+<p class="mh-public-hash">E69ED19BBBBF9AEC212B6ED1A249920AD4546D88DC50D1C21783EFEAF7AE0267</p>
+</div>
 
-    <div class="mh-release-meta">
-      <p><strong>App Name:</strong> MeraHisab</p>
-      <p><strong>Platform:</strong> Android</p>
-      <p><strong>Candidate:</strong> RC8.1 V33</p>
-      <p><strong>Public Status:</strong> Verification Pending</p>
-      <p><strong>Official Website:</strong> merahisab.store</p>
-      <p><strong>APK Download:</strong> Not yet available</p>
-    </div>
-
-    <div class="mh-release-note">
-      Only download verified APK files from the official source.
-      Before updating, protect your existing financial records
-      with a verified backup.
-    </div>
-  </div>
+<div class="mh-public-notice">
+<strong>Installation &amp; Safety:</strong>
+Download only from the official website.
+Verify the SHA-256 hash. Before updating an existing installation,
+back up important data. A different signing certificate may prevent an in-place update.
+</div>
+</div>
 </section>
+
+<script>
+(async function(){
+  "use strict";
+  const url="/releases/MeraHisab-v33.apk";
+  const btn=document.getElementById("mhV33Download");
+  const pending=document.getElementById("mhV33Pending");
+  try{
+    const res=await fetch(url,{method:"HEAD",cache:"no-store"});
+    const size=Number(res.headers.get("content-length"));
+    if(!res.ok || (size && size!==23687274)){
+      throw new Error("APK missing or file size mismatch");
+    }
+    btn.hidden=false;
+    pending.hidden=true;
+  }catch(e){
+    btn.hidden=true;
+    pending.hidden=false;
+    pending.textContent="APK download is currently unavailable.";
+  }
+})();
+</script>
