@@ -1,0 +1,177 @@
+
+/* MeraHisab Atelier — premium design layer | 2026 */
+:root{
+  --atelier-gold:#e1be7a;
+  --atelier-cream:#f7e8c7;
+  --atelier-navy:#070f1d;
+  --atelier-slate:#182b43;
+  --atelier-line:rgba(225,190,122,.24);
+}
+
+html{scroll-behavior:smooth}
+body{background-color:#070f1d}
+
+body::selection{
+  background:#c7a360;
+  color:#081423;
+}
+
+:where(a,button,select,input,textarea):focus-visible{
+  outline:3px solid #f4d28c!important;
+  outline-offset:3px;
+}
+
+/* Premium background */
+body:not(.no-atelier){
+  background-image:
+    radial-gradient(
+      ellipse 900px 600px at 98% 0%,
+      rgba(40,74,113,.20),
+      transparent 75%
+    ),
+    radial-gradient(
+      ellipse 700px 550px at 0% 32%,
+      rgba(160,117,47,.07),
+      transparent 78%
+    );
+}
+
+/* Header and navigation */
+.header,.site{
+  backdrop-filter:blur(16px);
+  -webkit-backdrop-filter:blur(16px);
+}
+
+.header{
+  border-bottom:1px solid rgba(225,190,122,.17)!important;
+}
+
+.brand-mark{
+  background:linear-gradient(135deg,#f2d89e,#b68d48)!important;
+  color:#101c2b!important;
+  box-shadow:0 2px 20px rgba(215,172,90,.25);
+  border-radius:14px!important;
+}
+
+.nav a,.site nav a{
+  transition:color .2s ease,background .2s ease;
+}
+
+.nav a:hover,.site nav a:hover{
+  color:#f5dba5!important;
+}
+
+/* Royal Gold buttons */
+.nav-cta,.btn-primary,.mh-public-download{
+  background:linear-gradient(115deg,#f0d395,#c89e55)!important;
+  color:#091829!important;
+  border:1px solid rgba(255,241,198,.38)!important;
+  box-shadow:0 8px 28px rgba(215,165,77,.14);
+  font-weight:750;
+}
+
+.nav-cta:hover,.btn-primary:hover,.mh-public-download:hover{
+  background:linear-gradient(115deg,#f9e2b3,#d6ae65)!important;
+  box-shadow:0 13px 32px rgba(213,170,94,.25);
+}
+
+/* Premium hero section */
+.hero{
+  position:relative;
+  isolation:isolate;
+}
+
+.hero::before{
+  content:'';
+  position:absolute;
+  z-index:-1;
+  inset:4% 1% auto auto;
+  width:min(38vw,480px);
+  aspect-ratio:1;
+  border:1px solid rgba(225,190,122,.12);
+  border-radius:50%;
+  box-shadow:
+    0 0 0 50px rgba(225,190,122,.018),
+    0 0 0 105px rgba(225,190,122,.013);
+  pointer-events:none;
+}
+
+.hero h1{
+  letter-spacing:-.04em;
+  line-height:1.10!important;
+}
+
+.hero .gold,.section-heading .gold{
+  background:linear-gradient(
+    110deg,
+    #f7e2b3,
+    #c29a52,
+    #f8e7c3
+  );
+  color:transparent!important;
+  background-clip:text;
+  -webkit-background-clip:text;
+}
+
+.eyebrow,.section-kicker{
+  letter-spacing:.17em!important;
+}
+
+/* Luxury cards */
+.app-card,.feature-card{
+  border-color:rgba(225,190,122,.16)!important;
+  background-image:linear-gradient(
+    153deg,
+    rgba(30,50,75,.80),
+    rgba(11,24,43,.92)
+  )!important;
+  box-shadow:0 16px 45px rgba(0,0,0,.17);
+  transition:
+    transform .25s ease,
+    border-color .25s ease,
+    box-shadow .25s ease;
+}
+
+.app-card:hover,.feature-card:hover{
+  border-color:rgba(235,198,126,.47)!important;
+  box-shadow:0 20px 55px rgba(0,0,0,.25);
+}
+
+.section-heading h2{
+  letter-spacing:-.025em;
+}
+
+.feature-icon{
+  background:rgba(218,181,104,.10)!important;
+  border:1px solid rgba(218,181,104,.19)!important;
+  border-radius:15px;
+}
+
+/* Footer */
+.footer{
+  border-top:1px solid rgba(225,190,122,.15)!important;
+}
+
+/* Mobile responsive */
+@media(max-width:760px){
+  .hero::before{
+    width:62vw;
+    opacity:.52;
+  }
+
+  .hero{overflow:hidden}
+  .section{padding-block:64px}
+  .hero h1{letter-spacing:-.035em}
+  .nav-cta{min-height:42px}
+}
+
+/* Accessibility */
+@media(prefers-reduced-motion:reduce){
+  .app-card,
+  .feature-card,
+  .nav-cta,
+  .btn-primary,
+  .mh-public-download{
+    transition:none!important;
+  }
+}
