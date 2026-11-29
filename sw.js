@@ -1,4 +1,3 @@
-
 /* MeraHisab Service Worker | Final Master 2.0.0 */
 'use strict';
 const VERSION = '2.0.0';
