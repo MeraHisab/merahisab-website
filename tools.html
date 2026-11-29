@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en-IN">
 <head>
@@ -429,6 +428,54 @@
   }
 }
 
+
+/* PREMIUM LUXURY REFINEMENTS — original tools logic unchanged */
+.ft-page {
+  --mh-accent: #edcd91;
+  --mh-text: #ecf2fb;
+  --mh-muted: #bac9d9;
+  --mh-surface: #14283e;
+  --mh-border: rgba(216, 188, 132, .28);
+  --mh-control-border: rgba(229, 190, 115, .42);
+}
+.ft-hero {
+  position: relative;
+  overflow: hidden;
+  border-color: rgba(223, 182, 107, .45);
+  border-radius: 27px;
+  background: radial-gradient(circle at 85% 0%, rgba(197, 156, 80, .12), transparent 40%), linear-gradient(140deg, #213951, #102038 72%, #0b1829);
+  box-shadow: 0 18px 48px rgba(0,0,0,.18);
+}
+.ft-hero h1, .ft-title { color: #f0d5a1; letter-spacing: -.025em; }
+.ft-eyebrow { background: rgba(219, 180, 105, .085); letter-spacing: .09em; }
+.ft-card {
+  border: 1px solid rgba(218, 188, 132, .28);
+  border-radius: 22px;
+  background: linear-gradient(150deg, #1b334a 0%, #102239 68%, #0d1b2e 100%);
+  box-shadow: 0 12px 35px rgba(0,0,0,.12);
+  transition: border-color .22s ease, box-shadow .22s ease;
+}
+.ft-card:hover { border-color: rgba(230, 197, 137, .54); box-shadow: 0 16px 42px rgba(0,0,0,.19); }
+.ft-page input:not([type=checkbox]), .ft-page select, .ft-page textarea {
+  max-width: 100%;
+  border-radius: 11px;
+}
+.ft-page button, .ft-page .ft-button {
+  border-radius: 11px;
+}
+.ft-page :is(a,button,input,select,textarea):focus-visible {
+  outline: 3px solid #efd293;
+  outline-offset: 3px;
+}
+.ft-page .ft-result { overflow-wrap: anywhere; }
+@media (max-width: 640px) {
+  .ft-hero { border-radius: 21px; }
+  .ft-card { border-radius: 18px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ft-card { transition: none; }
+}
+
 @media print {
   .ft-page {
     width: 100%;
@@ -467,6 +514,7 @@
   }
 }
 </style>
+<link rel="stylesheet" href="/atelier.css"/>
 </head>
 
 <body>
