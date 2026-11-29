@@ -3,266 +3,209 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#080f20">
-<meta name="description" content="Official MeraHisab and RoyalHisab Limited Android APK downloads.">
-<link rel="canonical" href="https://merahisab.store/downloads.html">
+<meta name="theme-color" content="#081321">
+<title>Official App Download | MeraHisab</title>
+<meta name="description" content="Download RoyalHisab Limited V33 for authorized Android devices.">
 <link rel="icon" href="/icons/icon-192.png">
-<link rel="stylesheet" href="/atelier.css">
-<title>Official Downloads | MeraHisab</title>
 <style>
-:root{
- --navy:#081321;--gold:#e6c381;--text:#edf3fb;
- --muted:#b8c7d9;--border:rgba(229,194,128,.25)
-}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
 body{
- margin:0;background:#081321;color:var(--text);
+ margin:0;
+ background:radial-gradient(ellipse at top,#193249,#081321 70%);
+ color:#edf3fa;
  font:16px/1.7 system-ui,Arial,sans-serif;
- overflow-x:hidden
+ min-height:100vh;
 }
 a{color:inherit}
-.wrap{max-width:1140px;margin:auto;padding:0 20px}
-header{
- background:rgba(8,19,33,.96);
- border-bottom:1px solid var(--border);
- position:sticky;top:0;z-index:20;
- backdrop-filter:blur(16px)
+.header{
+ border-bottom:1px solid #66563b;
+ padding:18px 22px;
+ background:#081321eF;
 }
-.navbar{
- min-height:78px;display:flex;justify-content:space-between;
- align-items:center;gap:20px;flex-wrap:wrap;padding:13px 0
+.nav{
+ max-width:1050px;
+ margin:auto;
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ flex-wrap:wrap;
+ gap:15px;
 }
-.logo{
- text-decoration:none;color:#f1d39a;
- font-family:Georgia,serif;font-size:26px;font-weight:bold
+.brand{
+ font:700 25px Georgia,serif;
+ color:#f1d59f;
+ text-decoration:none;
 }
-.logo span{
- background:linear-gradient(135deg,#f4dba5,#bd914e);
- color:#101e31;border-radius:12px;padding:5px 10px;
- margin-right:8px
+.links{display:flex;gap:17px;flex-wrap:wrap}
+.links a{font-size:13px;text-decoration:none;color:#d4dfeb}
+.links a:hover{color:#f2d49a}
+main{
+ max-width:760px;
+ padding:55px 18px 70px;
+ margin:auto;
 }
-nav{display:flex;gap:18px;flex-wrap:wrap}
-nav a{text-decoration:none;font-size:13px;color:#cfdbeb}
-nav a:hover,nav a.active{color:#f5d99e}
-.hero{
- text-align:center;padding:78px 0 44px;
- background:radial-gradient(ellipse at top,
- rgba(46,78,116,.35),transparent 65%)
-}
+.hero{text-align:center;margin-bottom:37px}
 .eyebrow{
- font-size:12px;letter-spacing:.2em;color:#e8c889;
- font-weight:700;text-transform:uppercase
+ color:#dfbd81;
+ font-size:12px;
+ letter-spacing:.16em;
+ font-weight:800;
 }
-.hero h1{
- font-family:Georgia,serif;font-weight:500;
- font-size:clamp(37px,6vw,70px);
- line-height:1.13;letter-spacing:-.04em;margin:15px 0
+h1{
+ font:500 clamp(33px,6vw,58px) Georgia,serif;
+ color:#f3d7a0;
+ margin:13px 0;
 }
-.hero h1 span{
- background:linear-gradient(100deg,#ffe8b8,#c29c60);
- -webkit-background-clip:text;background-clip:text;color:transparent
-}
-.hero p{max-width:650px;margin:0 auto;color:var(--muted)}
-.pills{
- display:flex;gap:10px;flex-wrap:wrap;
- justify-content:center;margin-top:25px
-}
-.pills span{
- background:#14263a;border:1px solid var(--border);
- padding:6px 14px;border-radius:40px;
- color:#e3d4b8;font-size:12px
-}
-.cards{
- display:grid;grid-template-columns:repeat(2,minmax(0,1fr));
- gap:24px;padding:30px 0 55px
-}
+.hero p{color:#bfcddd}
 .card{
- min-width:0;border:1px solid rgba(232,194,119,.32);
- background:linear-gradient(145deg,#1c354d,#0b192a 80%);
- border-radius:26px;padding:34px;
- box-shadow:0 20px 55px rgba(0,0,0,.2)
+ border:1px solid #8a795e;
+ border-radius:25px;
+ background:linear-gradient(145deg,#233b51,#101f33 70%);
+ padding:clamp(23px,5vw,40px);
+ box-shadow:0 25px 65px #0005;
 }
-.card.limited{
- border-color:rgba(172,192,215,.36);
- background:linear-gradient(145deg,#22374a,#0e1b2d)
+.card-top{
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ gap:15px;
+ flex-wrap:wrap;
 }
-.cardhead{display:flex;align-items:center;justify-content:space-between;gap:12px}
-.appicon{
- width:70px;height:70px;border-radius:18px;
- border:1px solid #526077;background:#102238;
- display:grid;place-items:center;font-size:34px
+.icon{
+ width:70px;height:70px;
+ display:grid;place-items:center;
+ font-size:37px;color:#f3d9a2;
+ border:1px solid #718299;
+ background:#10243a;
+ border-radius:18px;
 }
 .tag{
- border:1px solid var(--border);border-radius:24px;
- padding:6px 10px;font-size:11px;color:#ebd09e;
- text-align:center
+ padding:7px 12px;
+ border:1px solid #9b845c;
+ border-radius:30px;
+ color:#f0d6a7;
+ font-size:11px;
 }
 .card h2{
- font:500 clamp(28px,3vw,40px)/1.2 Georgia,serif;
- color:#f5dbac;margin:27px 0 9px
+ font:500 clamp(29px,5vw,43px) Georgia,serif;
+ color:#f4d9a8;
+ margin:25px 0 10px;
 }
-.card .desc{color:#c1cede;min-height:88px}
+.card p{color:#c6d3e1}
 .meta{
- display:flex;flex-wrap:wrap;justify-content:space-between;
- border-top:1px solid var(--border);padding-top:18px;
- margin-top:22px;gap:10px;color:#d2c5a8;font-size:12px
+ display:flex;
+ justify-content:space-between;
+ flex-wrap:wrap;
+ gap:12px;
+ border-top:1px solid #42556b;
+ padding-top:17px;
+ margin-top:24px;
+ color:#e8cfa5;
+ font-size:12px;
 }
 .download{
- display:flex;justify-content:center;align-items:center;
- gap:14px;margin:22px 0;padding:15px 18px;
- border-radius:13px;text-decoration:none;
- font-weight:800;color:#0c1a2e!important;
- background:linear-gradient(110deg,#f5dda9,#c99c57);
- min-height:55px
+ display:block;
+ text-align:center;
+ padding:16px 20px;
+ margin:23px 0;
+ text-decoration:none;
+ border-radius:13px;
+ font-weight:800;
+ color:#0e2035;
+ background:linear-gradient(100deg,#f5dba5,#c79a56);
 }
 .download:hover{filter:brightness(1.08)}
-.hash{
- padding:15px;background:#102137;
- border:1px solid #394d63;border-radius:13px
+details{
+ border:1px solid #435a72;
+ border-radius:12px;
+ padding:15px;
+ background:#10243a;
 }
-.hash summary{cursor:pointer;font-weight:700;font-size:13px}
-.hash code{
- display:block;margin-top:12px;overflow-wrap:anywhere;
- font-size:11px;color:#f1d18c;line-height:1.8
+summary{cursor:pointer;font-weight:700;font-size:13px}
+code{
+ display:block;
+ overflow-wrap:anywhere;
+ color:#f2d19a;
+ margin-top:12px;
+ font-size:12px;
 }
-.hash p{font-size:12px;color:var(--muted);margin:8px 0 0}
-.guide{
- display:grid;grid-template-columns:1fr 1fr;gap:22px;
- padding-bottom:65px
+.note{
+ background:#11273b;
+ border:1px solid #465a6c;
+ border-radius:16px;
+ padding:20px;
+ margin-top:25px;
 }
-.guidebox{
- border:1px solid var(--border);
- background:#112238;border-radius:20px;padding:26px
-}
-.guidebox h2{
- font:500 28px Georgia,serif;color:#ecd09a;margin:0 0 14px
-}
-.guidebox p,.guidebox li{color:#c2d0df;font-size:14px}
-.guidebox li{margin:10px 0}
-.notice{border-left:3px solid #dab777;padding-left:15px}
+.note strong{color:#f2d59b}
+.note p{font-size:14px;margin:7px 0}
 footer{
- border-top:1px solid var(--border);padding:25px 0;
- color:#a6b8cd;font-size:13px
+ text-align:center;
+ color:#9eafc4;
+ border-top:1px solid #334457;
+ padding:25px 15px;
+ font-size:12px;
 }
-.foot{
- display:flex;justify-content:space-between;
- flex-wrap:wrap;gap:12px
-}
-footer a{color:#ebcc93;text-decoration:none}
-@media(max-width:800px){
- .cards,.guide{grid-template-columns:1fr}
- .card .desc{min-height:0}
- .hero{padding:55px 0 32px}
-}
-@media(max-width:480px){
- .card{padding:23px 18px;border-radius:20px}
- .navbar{align-items:flex-start}
- nav{gap:12px}
- nav a{font-size:12px}
- .cardhead{align-items:flex-start}
+:focus-visible{outline:3px solid #f1d49a;outline-offset:4px}
+@media(max-width:540px){
+ main{padding-top:38px}
+ .card{border-radius:20px}
+ .links{gap:12px}
 }
 </style>
 </head>
 <body>
-<header>
- <div class="wrap navbar">
-  <a class="logo" href="/index.html"><span>✦</span>MeraHisab</a>
-  <nav aria-label="Main navigation">
+<header class="header">
+ <div class="nav">
+  <a class="brand" href="/index.html">♛ MeraHisab</a>
+  <div class="links">
    <a href="/index.html">Home</a>
-   <a href="/merahisab.html">MeraHisab</a>
-   <a href="/downloads.html" class="active" aria-current="page">Downloads</a>
-   <a href="/royal-khata.html">Royal Khata</a>
+   <a href="/downloads.html" aria-current="page">Downloads</a>
    <a href="/tools.html">Tools</a>
-   <a href="/privacy.html">Privacy</a>
-  </nav>
+   <a href="/contact.html">Support</a>
+  </div>
  </div>
 </header>
-
-<main class="wrap">
+<main>
  <section class="hero">
-  <div class="eyebrow">✦ Official Download Center ✦</div>
-  <h1>Your accounts.<br><span>Beautifully organized.</span></h1>
-  <p>Download our official Android applications with clear version details and verifiable SHA-256 fingerprints.</p>
-  <div class="pills">
-   <span>✦ Official Website</span>
-   <span>✦ Signed APKs</span>
-   <span>✦ Security Information</span>
-  </div>
+  <span class="eyebrow">✦ OFFICIAL ANDROID DOWNLOAD ✦</span>
+  <h1>Download RoyalHisab</h1>
+  <p>Premium Android experience for authorized devices.</p>
  </section>
-
- <section class="cards" aria-label="Android downloads">
-
-  <article class="card">
-   <div class="cardhead">
-    <div class="appicon" aria-hidden="true">✦</div>
-    <span class="tag">Official Website Release</span>
-   </div>
-   <h2>MeraHisab</h2>
-   <p class="desc">Manage personal accounts, income, expenses, savings, digital diary, calendar events, reminders and financial reports in one place.</p>
-   <div class="meta">
-    <span>ANDROID</span>
-    <span>RC8.1 · V33</span>
-    <span>23.69 MB</span>
-   </div>
-   <a class="download" href="/MeraHisab-v33.apk" download="MeraHisab-v33.apk">↓ Download MeraHisab APK</a>
-   <details class="hash">
-    <summary>Verify APK — SHA-256</summary>
-    <code>E69ED19BBBBF9AEC212B6ED1A249920AD4546D88DC50D1C21783EFEAF7AE0267</code>
-    <p>Compare the hash of your downloaded APK with this official release.</p>
-   </details>
-  </article>
-
-  <article class="card limited">
-   <div class="cardhead">
-    <div class="appicon" aria-hidden="true">♛</div>
-    <span class="tag">Authorized Devices Only</span>
-   </div>
-   <h2>RoyalHisab Limited</h2>
-   <p class="desc">A separate Android application edition for devices authorized through the free Android Developer Console Limited Distribution program.</p>
-   <div class="meta">
-    <span>ANDROID</span>
-    <span>V33</span>
-    <span>23.69 MB</span>
-   </div>
-   <a class="download" href="/RoyalHisab-v33.apk" download="RoyalHisab-v33.apk">↓ Download RoyalHisab APK</a>
-   <details class="hash">
-    <summary>Verify APK — SHA-256</summary>
-    <code>AE30A1F27F3F2352FC1F04C5B8E0DDF3EB282F3B03162FC71062F330D1E3B0F2</code>
-    <p>Package: royalhisab.app. Compare this hash with your downloaded APK.</p>
-   </details>
-  </article>
-
- </section>
-
- <section class="guide" aria-label="Installation information">
-  <div class="guidebox">
-   <h2>Installation &amp; Safety</h2>
-   <ol>
-    <li>Download the correct APK from this official website.</li>
-    <li>Verify the APK SHA-256 fingerprint.</li>
-    <li>Back up important financial data before replacing or updating an app.</li>
-    <li>Follow your Android device's security instructions. Do not ignore Play Protect warnings.</li>
-   </ol>
+ <article class="card">
+  <div class="card-top">
+   <div class="icon" aria-hidden="true">♛</div>
+   <span class="tag">AUTHORIZED DEVICES ONLY</span>
   </div>
-  <div class="guidebox">
-   <h2>RoyalHisab · Limited Access</h2>
-   <p class="notice"><strong>Authorized devices only.</strong> RoyalHisab is registered for limited distribution, with a maximum of 50 authorized devices. It is not publicly listed on Google Play Store.</p>
-   <p>Advanced Protection or device policies may prevent APK installation even after authorization.</p>
-   <p><strong>Royal Khata:</strong> <a href="/royal-khata.html">Coming Soon</a></p>
+  <h2>RoyalHisab Limited</h2>
+  <p>
+   RoyalHisab Limited V33 is a separate Android application
+   edition available for devices authorized through
+   Android Developer Console Limited Distribution.
+  </p>
+  <div class="meta">
+   <span>ANDROID</span>
+   <span>VERSION 33</span>
+   <span>23.69 MB</span>
   </div>
+  <a class="download"
+     href="/RoyalHisab-v33.apk"
+     download="RoyalHisab-v33.apk">
+    ↓ Download RoyalHisab APK
+  </a>
+  <details>
+   <summary>Verify APK — SHA-256</summary>
+   <code>AE30A1F27F3F2352FC1F04C5B8E0DDF3EB282F3B03162FC71062F330D1E3B0F2</code>
+  </details>
+ </article>
+ <section class="note">
+  <strong>Important Installation Information</strong>
+  <p>Only authorized devices are eligible for this limited release.</p>
+  <p>The app is not publicly listed on Google Play Store.</p>
+  <p>Back up your data and follow Android security instructions before installation.</p>
  </section>
 </main>
-
 <footer>
- <div class="wrap foot">
-  <span>© 2026 MeraHisab · Premium Digital Experience</span>
-  <span>
-   <a href="/index.html">Home</a> ·
-   <a href="/privacy.html">Privacy</a> ·
-   <a href="/contact.html">Support</a>
-  </span>
- </div>
+ © 2026 MeraHisab · Official Download Center
 </footer>
 </body>
 </html>
