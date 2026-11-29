@@ -1,72 +1,152 @@
+
 <style>
-.mh-public-release{max-width:940px;margin:35px auto;padding:18px;font-family:Arial,sans-serif;color:#eaf0f8}
+.mh-public-release{
+  max-width:940px;margin:35px auto;padding:18px;
+  font-family:Arial,sans-serif;color:#eaf0f8
+}
 .mh-public-release *{box-sizing:border-box}
-.mh-public-card{background:linear-gradient(145deg,#152e4a,#091728);border:1px solid #b89a5f;border-radius:22px;padding:30px 24px;text-align:center}
-.mh-public-card h2{font-size:clamp(27px,4vw,38px);color:#f0ce87;margin:12px 0}
-.mh-public-card p{color:#cfdaea;line-height:1.85}
-.mh-public-tag{display:inline-block;border:1px solid #b39a62;padding:8px 16px;border-radius:30px;color:#efd394;font-size:13px}
-.mh-public-download{display:inline-block;background:#eac985;color:#0c1a2d!important;padding:15px 25px;margin-top:18px;border-radius:12px;text-decoration:none;font-weight:bold}
+.mh-public-card{
+  background:linear-gradient(145deg,#152e4a,#091728);
+  border:1px solid #b89a5f;border-radius:22px;
+  padding:30px 24px;text-align:center;
+  margin-bottom:24px
+}
+.mh-public-card h2{
+  font-size:clamp(26px,4vw,38px);
+  color:#f0ce87;margin:12px 0
+}
+.mh-public-card p{
+  color:#cfdaea;line-height:1.85
+}
+.mh-public-tag{
+  display:inline-block;border:1px solid #b39a62;
+  padding:8px 16px;border-radius:30px;
+  color:#efd394;font-size:13px
+}
+.mh-public-download{
+  display:inline-block;background:#eac985;
+  color:#0c1a2d!important;
+  padding:15px 25px;margin-top:18px;
+  border-radius:12px;text-decoration:none;
+  font-weight:bold
+}
 .mh-public-download:hover{background:#ffdfa0}
-.mh-public-download[hidden]{display:none}
-.mh-public-pending{display:inline-block;margin-top:18px;background:#34465d;border-radius:12px;padding:14px;color:#f1dbad}
-.mh-public-pending[hidden]{display:none}
-.mh-public-info{background:#11273f;border:1px solid #425570;border-radius:15px;margin:23px 0;padding:19px;text-align:left}
-.mh-public-info p{margin:10px 0;overflow-wrap:anywhere}
-.mh-public-hash{font-family:monospace;font-size:12px;overflow-wrap:anywhere;color:#f0d38f}
-.mh-public-notice{border-left:3px solid #e0bd76;background:#14283e;padding:16px;border-radius:9px;text-align:left}
-@media(max-width:600px){.mh-public-card{padding:23px 16px}.mh-public-download{display:block}}
+.mh-public-info{
+  background:#11273f;border:1px solid #425570;
+  border-radius:15px;margin:23px 0;
+  padding:19px;text-align:left
+}
+.mh-public-info p{
+  margin:10px 0;overflow-wrap:anywhere
+}
+.mh-public-hash{
+  font-family:monospace;font-size:12px;
+  overflow-wrap:anywhere;color:#f0d38f
+}
+.mh-public-notice{
+  border-left:3px solid #e0bd76;
+  background:#14283e;padding:16px;
+  border-radius:9px;text-align:left;
+  line-height:1.8
+}
+.mh-limited-card{
+  border-color:#8399b7;
+  background:linear-gradient(145deg,#1a3048,#0b1929)
+}
+.mh-limited-card .mh-public-tag{
+  border-color:#91a4bd;color:#d6e2f0
+}
+@media(max-width:600px){
+  .mh-public-card{padding:23px 16px}
+  .mh-public-download{display:block}
+}
 </style>
 
 <section class="mh-public-release" id="merahisab-public-download">
+
+<!-- MERAHISAB ORIGINAL APP -->
 <div class="mh-public-card">
-<span class="mh-public-tag">ANDROID RELEASE • V33</span>
-<h2>MeraHisab Android App</h2>
-<p>Personal Accounts, Income, Expenses, Savings, Digital Diary, Calendar Events, Reminders, Due Bill Alerts and Financial Reports.</p>
+  <span class="mh-public-tag">ANDROID RELEASE • V33</span>
 
-<a id="mhV33Download" class="mh-public-download"
-   href="/MeraHisab-v33.apk" download hidden>
-Download MeraHisab APK
-</a>
-<div id="mhV33Pending" class="mh-public-pending" role="status">
-Checking official APK availability...
+  <h2>MeraHisab Android App</h2>
+
+  <p>
+    Personal Accounts, Income, Expenses, Savings,
+    Digital Diary, Calendar Events, Reminders,
+    Due Bill Alerts and Financial Reports.
+  </p>
+
+  <a class="mh-public-download"
+     href="/MeraHisab-v33.apk"
+     download="MeraHisab-v33.apk">
+    Download MeraHisab APK
+  </a>
+
+  <div class="mh-public-info">
+    <p><strong>App:</strong> MeraHisab</p>
+    <p><strong>Version:</strong> RC8.1 V33</p>
+    <p><strong>Platform:</strong> Android</p>
+    <p><strong>APK Size:</strong> 23.69 MB</p>
+    <p><strong>APK SHA-256:</strong></p>
+    <p class="mh-public-hash">
+      E69ED19BBBBF9AEC212B6ED1A249920AD4546D88DC50D1C21783EFEAF7AE0267
+    </p>
+  </div>
+
+  <div class="mh-public-notice">
+    <strong>Installation &amp; Safety:</strong>
+    Download only from the official website and verify
+    the SHA-256 hash. Back up important data before
+    updating. A different signing certificate may
+    prevent an in-place update.
+  </div>
 </div>
 
-<div class="mh-public-info">
-<p><strong>App:</strong> MeraHisab</p>
-<p><strong>Version:</strong> RC8.1 V33</p>
-<p><strong>Platform:</strong> Android</p>
-<p><strong>APK Size:</strong> 23.69 MB</p>
-<p><strong>APK SHA-256:</strong></p>
-<p class="mh-public-hash">E69ED19BBBBF9AEC212B6ED1A249920AD4546D88DC50D1C21783EFEAF7AE0267</p>
+<!-- ROYALHISAB LIMITED APP -->
+<div class="mh-public-card mh-limited-card"
+     id="royalhisab-limited-download">
+
+  <span class="mh-public-tag">
+    LIMITED DISTRIBUTION • V33
+  </span>
+
+  <h2>RoyalHisab Limited</h2>
+
+  <p>
+    A separate Android version for registered,
+    authorized devices. Personal account management,
+    financial records, calendar and reminders.
+  </p>
+
+  <a class="mh-public-download"
+     href="/RoyalHisab-v33.apk"
+     download="RoyalHisab-v33.apk">
+    Download RoyalHisab APK
+  </a>
+
+  <div class="mh-public-info">
+    <p><strong>App:</strong> RoyalHisab Limited</p>
+    <p><strong>Version:</strong> V33</p>
+    <p><strong>Package:</strong> royalhisab.app</p>
+    <p><strong>Platform:</strong> Android</p>
+    <p><strong>APK Size:</strong> 23.69 MB</p>
+    <p><strong>APK SHA-256:</strong></p>
+    <p class="mh-public-hash">
+      AE30A1F27F3F2352FC1F04C5B8E0DDF3EB282F3B03162FC71062F330D1E3B0F2
+    </p>
+  </div>
+
+  <div class="mh-public-notice">
+    <strong>Authorized Devices Only:</strong>
+    RoyalHisab is registered under Android Developer
+    Console Limited Distribution. Devices must be
+    authorized before installation.
+
+    This is not a public Google Play Store release.
+    Limited Distribution supports up to 50 authorized
+    devices. The APK download link alone does not
+    authorize a device.
+  </div>
 </div>
 
-<div class="mh-public-notice">
-<strong>Installation &amp; Safety:</strong>
-Download only from the official website.
-Verify the SHA-256 hash. Before updating an existing installation,
-back up important data. A different signing certificate may prevent an in-place update.
-</div>
-</div>
 </section>
-
-<script>
-(async function(){
-  "use strict";
-  const url="/releases/MeraHisab-v33.apk";
-  const btn=document.getElementById("mhV33Download");
-  const pending=document.getElementById("mhV33Pending");
-  try{
-    const res=await fetch(url,{method:"HEAD",cache:"no-store"});
-    const size=Number(res.headers.get("content-length"));
-    if(!res.ok || (size && size!==23687274)){
-      throw new Error("APK missing or file size mismatch");
-    }
-    btn.hidden=false;
-    pending.hidden=true;
-  }catch(e){
-    btn.hidden=true;
-    pending.hidden=false;
-    pending.textContent="APK download is currently unavailable.";
-  }
-})();
-</script>
