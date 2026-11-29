@@ -1,185 +1,649 @@
+
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#081321">
+<meta name="description" content="MeraHisab V33 Android app. Manage accounts, savings, diary, reminders and financial reports.">
+<link rel="canonical" href="https://merahisab.store/merahisab.html">
+<link rel="icon" href="/icons/icon-192.png">
+<link rel="stylesheet" href="/atelier.css">
+<title>MeraHisab Android App | Premium Finance Experience</title>
 <style>
-/* MeraHisab Android App Details - RC8.1 V33 */
-.mha-detail{max-width:1120px;margin:28px auto;padding:22px 16px;color:#f1f3f7;font-family:Arial,sans-serif}
-.mha-detail *{box-sizing:border-box}
-.mha-hero{background:linear-gradient(135deg,#193451,#081526);border:1px solid #ab8b52;border-radius:23px;padding:36px 27px}
-.mha-kicker{color:#f0d18d;font-size:13px;letter-spacing:1px;font-weight:bold}
-.mha-hero h2{font-size:clamp(30px,5vw,46px);color:#f2d18a;margin:14px 0}
-.mha-hero p{color:#d2dce9;line-height:1.85;max-width:750px}
-.mha-status{display:inline-block;padding:8px 14px;border:1px solid #ad915b;border-radius:25px;color:#f0d18a;margin-top:10px}
-.mha-btn{display:inline-block;padding:13px 20px;margin:15px 10px 0 0;background:#e9c985;color:#11213b!important;border-radius:11px;text-decoration:none;font-weight:bold}
-.mha-btn-outline{background:transparent;color:#f4d595!important;border:1px solid #b79659}
-.mha-section{margin-top:35px}
-.mha-section h2{font-size:clamp(23px,4vw,30px);color:#f0cf89;margin-bottom:18px}
-.mha-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px}
-.mha-card{background:#11263e;border:1px solid #344960;padding:22px;border-radius:17px}
-.mha-card h3{color:#eac47d;font-size:18px;margin:10px 0}
-.mha-card p{color:#cbd5e3;line-height:1.75;font-size:15px}
-.mha-icon{font-size:29px}
-.mha-details{background:#10233a;border:1px solid #42546c;border-radius:17px;padding:24px}
-.mha-details ul,.mha-details ol{padding-left:22px;line-height:2;color:#d7deea}
-.mha-details p{line-height:1.8;color:#d7deea}
-.mha-faq details{background:#11263e;border:1px solid #344960;border-radius:12px;margin-bottom:12px;padding:17px}
-.mha-faq summary{cursor:pointer;font-weight:bold;color:#efcb82}
-.mha-faq p{line-height:1.8;color:#d5dce8}
-.mha-warning{background:#16263b;border-left:3px solid #dcb977;padding:18px;border-radius:10px;color:#d9e0eb;line-height:1.8}
-.mha-detail a:focus-visible,.mha-detail summary:focus-visible{outline:3px solid #f2ce86;outline-offset:4px}
-@media(max-width:850px){.mha-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:600px){.mha-grid{grid-template-columns:1fr}.mha-hero{padding:25px 18px}.mha-card{padding:19px}}
+:root{
+  --navy:#081321;
+  --panel:#14283e;
+  --gold:#e5c486;
+  --text:#edf3fb;
+  --muted:#b9c8d9;
+  --line:rgba(226,189,118,.23);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  background:
+    radial-gradient(ellipse 750px 500px at 85% 10%,rgba(47,79,118,.24),transparent 75%),
+    #081321;
+  color:var(--text);
+  font-family:system-ui,"Segoe UI",Arial,sans-serif;
+  line-height:1.7;
+  overflow-x:hidden;
+}
+a{color:inherit}
+.wrap{width:min(1140px,calc(100% - 40px));margin:auto}
+
+/* NAVIGATION */
+.site-header{
+  position:sticky;top:0;z-index:30;
+  background:rgba(8,19,33,.96);
+  border-bottom:1px solid var(--line);
+  backdrop-filter:blur(15px);
+}
+.nav-inner{
+  min-height:76px;
+  display:flex;align-items:center;
+  justify-content:space-between;
+  flex-wrap:wrap;gap:16px;
+  padding:13px 0;
+}
+.logo{
+  text-decoration:none;
+  color:#f2d59f;
+  font:700 26px Georgia,serif;
+}
+.logo span{
+  display:inline-grid;
+  place-items:center;
+  width:40px;height:40px;
+  margin-right:10px;
+  border-radius:12px;
+  background:linear-gradient(135deg,#f5dfa9,#bc904b);
+  color:#142139;
+}
+nav{
+  display:flex;gap:18px;
+  flex-wrap:wrap;
+}
+nav a{
+  text-decoration:none;
+  color:#ccd8e7;
+  font-size:13px;
+}
+nav a:hover,nav a.active{color:#f1d49d}
+
+/* HERO */
+.hero{
+  padding:78px 0 57px;
+  display:grid;
+  grid-template-columns:1.2fr .8fr;
+  align-items:center;
+  gap:42px;
+}
+.kicker{
+  color:#dabb7b;
+  font-weight:750;
+  letter-spacing:.19em;
+  font-size:12px;
+}
+.hero h1{
+  margin:17px 0;
+  font:500 clamp(46px,6.5vw,79px)/1.08 Georgia,serif;
+  letter-spacing:-.045em;
+}
+.gold{
+  color:#e9c788;
+}
+.hero p{
+  color:var(--muted);
+  font-size:17px;
+  max-width:590px;
+}
+.status{
+  display:inline-block;
+  padding:7px 13px;
+  background:rgba(228,190,116,.08);
+  border:1px solid var(--line);
+  border-radius:25px;
+  color:#ebd29c;
+  font-size:12px;
+  font-weight:700;
+}
+.actions{
+  display:flex;
+  flex-wrap:wrap;
+  gap:13px;
+  margin-top:28px;
+}
+.btn{
+  display:inline-flex;
+  justify-content:center;
+  align-items:center;
+  min-height:51px;
+  padding:12px 22px;
+  border-radius:12px;
+  text-decoration:none;
+  font-weight:750;
+  font-size:14px;
+}
+.btn-gold{
+  color:#102037!important;
+  background:linear-gradient(110deg,#f5dda7,#c89a54);
+}
+.btn-outline{
+  border:1px solid #b39a68;
+  color:#f3d69b!important;
+}
+.btn:hover{filter:brightness(1.08)}
+
+/* HERO ART */
+.showcase{
+  min-height:350px;
+  position:relative;
+  display:grid;
+  place-items:center;
+}
+.showcase:before{
+  content:"";
+  position:absolute;
+  width:290px;height:290px;
+  border-radius:50%;
+  border:1px solid rgba(220,186,115,.25);
+  box-shadow:
+    0 0 0 34px rgba(220,186,115,.035),
+    0 0 0 74px rgba(220,186,115,.018);
+}
+.showcase-card{
+  position:relative;
+  width:min(100%,320px);
+  padding:34px 25px;
+  background:linear-gradient(145deg,#233c55,#102036);
+  border:1px solid #937b54;
+  border-radius:27px;
+  text-align:center;
+  box-shadow:0 26px 65px #0006;
+}
+.showcase-icon{
+  display:grid;
+  place-items:center;
+  width:90px;height:90px;
+  margin:0 auto 24px;
+  border-radius:24px;
+  border:1px solid #baa06d;
+  background:linear-gradient(135deg,#172d46,#0b1727);
+  color:#f4d69a;
+  font-size:46px;
+}
+.showcase-card h2{
+  font:500 33px Georgia,serif;
+  color:#f6dda9;
+  margin:0;
+}
+.showcase-card p{
+  font-size:13px;
+  margin:12px 0 0;
+}
+.mini-label{
+  margin-top:19px;
+  color:#f2d5a0;
+  font-size:11px;
+  letter-spacing:.14em;
+}
+
+/* SECTIONS */
+.section{padding:37px 0 58px}
+.section-heading{text-align:center;margin-bottom:32px}
+.section-heading h2{
+  margin:9px 0;
+  font:500 clamp(30px,4.5vw,45px) Georgia,serif;
+  color:#f0d59d;
+}
+.section-heading p{
+  margin:auto;
+  max-width:660px;
+  color:var(--muted);
+}
+.features{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:18px;
+}
+.feature{
+  min-width:0;
+  padding:26px 23px;
+  border-radius:20px;
+  border:1px solid var(--line);
+  background:linear-gradient(150deg,#1a3048,#0c1b2d);
+  transition:transform .22s,border-color .22s;
+}
+.feature:hover{
+  transform:translateY(-3px);
+  border-color:rgba(233,199,137,.52);
+}
+.feature .symbol{
+  font-size:29px;
+}
+.feature h3{
+  color:#f0d29c;
+  margin:15px 0 8px;
+  font-size:17px;
+}
+.feature p{
+  color:#bfcede;
+  font-size:14px;
+  margin:0;
+}
+
+/* DETAILS */
+.two-columns{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:22px;
+}
+.info-card{
+  min-width:0;
+  padding:28px;
+  border-radius:20px;
+  background:#112338;
+  border:1px solid var(--line);
+}
+.info-card h2{
+  color:#e9ca90;
+  font:500 28px Georgia,serif;
+  margin:0 0 15px;
+}
+.info-card p,.info-card li{
+  color:#c7d3e2;
+  font-size:14px;
+}
+.info-card li{margin:9px 0}
+.info-card ol{padding-left:21px}
+.info-card a:not(.btn){color:#f1d59b}
+
+/* FINAL DOWNLOAD */
+.release{
+  margin:10px 0 65px;
+  padding:35px;
+  border:1px solid #b3935f;
+  border-radius:25px;
+  background:linear-gradient(135deg,#1b344b,#0a192a);
+  text-align:center;
+}
+.release h2{
+  margin:12px 0;
+  font:500 clamp(29px,4vw,44px) Georgia,serif;
+  color:#f0d49c;
+}
+.release p{color:#c5d2e1}
+.release .btn{margin-top:12px}
+.release code{
+  display:block;
+  color:#eed093;
+  font-size:11px;
+  overflow-wrap:anywhere;
+  margin-top:13px;
+}
+.release details{
+  max-width:660px;
+  margin:25px auto 0;
+  border:1px solid #46566a;
+  border-radius:12px;
+  padding:14px;
+  text-align:left;
+}
+.release summary{cursor:pointer;color:#e4d1a8}
+
+/* FAQ */
+.faq{max-width:850px;margin:auto}
+.faq details{
+  background:#112339;
+  border:1px solid var(--line);
+  border-radius:14px;
+  padding:18px;
+  margin:12px 0;
+}
+.faq summary{
+  cursor:pointer;
+  font-weight:700;
+  color:#ecd09a;
+}
+.faq p{color:#c3d2e2;font-size:14px}
+
+.footer{
+  border-top:1px solid var(--line);
+  padding:30px 0;
+  color:#aabbcf;
+  font-size:13px;
+}
+.footer-inner{
+  display:flex;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:15px;
+}
+.footer a{color:#ebcd94;text-decoration:none}
+:where(a,summary):focus-visible{
+  outline:3px solid #f3d69d;
+  outline-offset:4px;
+}
+
+@media(max-width:850px){
+  .hero{grid-template-columns:1fr}
+  .showcase{min-height:290px}
+  .features{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:600px){
+  .wrap{width:calc(100% - 30px)}
+  .hero{padding:51px 0 35px;gap:15px}
+  .features,.two-columns{grid-template-columns:1fr}
+  .showcase{min-height:275px}
+  .showcase:before{width:225px;height:225px}
+  .release{padding:26px 18px}
+  .actions .btn{width:100%}
+  .nav-inner{align-items:flex-start}
+  nav{gap:12px}
+}
+@media(prefers-reduced-motion:reduce){
+  .feature{transition:none}
+  .feature:hover{transform:none}
+}
 </style>
+</head>
 
-<section class="mha-detail" id="merahisab-android-details">
+<body>
 
-<div class="mha-hero">
-<div class="mha-kicker">MERAHISAB • ANDROID APPLICATION</div>
-<h2>MeraHisab</h2>
-<p data-mh-hi="आपके व्यक्तिगत वित्तीय हिसाब, बचत, आय-व्यय, कैलेंडर और रिमाइंडर के लिए प्रीमियम Android ऐप।"
-   data-no-translate="true">
-Your premium Android companion for personal accounts, savings,
-income, expenses, calendar events and reminders.
-</p>
-<span class="mha-status">RC8.1 V33 • Release Candidate</span>
-<div>
-<a class="mha-btn" href="#mha-release">Release Information</a>
-<a class="mha-btn mha-btn-outline" href="#mha-features">Explore Features</a>
-</div>
-</div>
+<header class="site-header">
+  <div class="wrap nav-inner">
+    <a class="logo" href="/index.html">
+      <span>✦</span>MeraHisab
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="/index.html">Home</a>
+      <a href="/merahisab.html" class="active" aria-current="page">MeraHisab App</a>
+      <a href="/downloads.html">Downloads</a>
+      <a href="/royal-khata.html">Royal Khata</a>
+      <a href="/tools.html">Tools</a>
+      <a href="/privacy.html">Privacy</a>
+    </nav>
+  </div>
+</header>
 
-<section class="mha-section" id="mha-features">
-<h2 data-mh-hi="ऐप की प्रमुख विशेषताएँ" data-no-translate="true">Application Features</h2>
-<div class="mha-grid">
+<main class="wrap">
 
-<article class="mha-card">
-<div class="mha-icon">📊</div>
-<h3>Premium Dashboard</h3>
-<p>Eye-friendly Navy Blue and Royal Gold interface with organized financial summary cards.</p>
-</article>
+<section class="hero">
+  <div>
+    <span class="kicker">✦ PREMIUM ANDROID EXPERIENCE</span>
 
-<article class="mha-card">
-<div class="mha-icon">💰</div>
-<h3>Income &amp; Expenses</h3>
-<p>Record financial transactions and review income and expenses in an organized way.</p>
-</article>
+    <h1>
+      Your Money.<br>
+      <span class="gold">Your Clarity.</span>
+    </h1>
 
-<article class="mha-card">
-<div class="mha-icon">🏦</div>
-<h3>Savings &amp; Accounts</h3>
-<p>Manage personal accounts, savings information and transaction records.</p>
-</article>
+    <p>
+      Meet MeraHisab — your personal companion for
+      everyday accounts, savings, financial records,
+      digital diary, calendar events and reminders.
+    </p>
 
-<article class="mha-card">
-<div class="mha-icon">📅</div>
-<h3>Calendar &amp; Reminders</h3>
-<p>Create, edit and manage events and reminders with selected dates, times and remarks.</p>
-</article>
+    <span class="status">ANDROID · RC8.1 V33</span>
 
-<article class="mha-card">
-<div class="mha-icon">🔔</div>
-<h3>Due Bill Alerts</h3>
-<p>Read bill reminders and important messages through a gentle right-to-left scrolling ticker.</p>
-</article>
+    <div class="actions">
+      <a class="btn btn-gold"
+         href="/MeraHisab-v33.apk"
+         download="MeraHisab-v33.apk">
+        ↓ Download MeraHisab
+      </a>
 
-<article class="mha-card">
-<div class="mha-icon">✨</div>
-<h3>Greetings &amp; Flash Messages</h3>
-<p>Time-based greetings, motivational messages and calendar reminder information.</p>
-</article>
+      <a class="btn btn-outline" href="#features">
+        Explore Features
+      </a>
+    </div>
+  </div>
 
-<article class="mha-card">
-<div class="mha-icon">📔</div>
-<h3>Digital Diary</h3>
-<p>Keep useful personal notes and organized diary entries.</p>
-</article>
-
-<article class="mha-card">
-<div class="mha-icon">📈</div>
-<h3>Reports</h3>
-<p>Review financial summaries and available reports in the app.</p>
-</article>
-
-<article class="mha-card">
-<div class="mha-icon">🔐</div>
-<h3>Security &amp; Backup</h3>
-<p>Security-focused local data storage with encryption and backup features. Backup settings and recovery should be verified before relying on them.</p>
-</article>
-
-</div>
+  <div class="showcase" aria-label="MeraHisab product illustration">
+    <div class="showcase-card">
+      <div class="showcase-icon" aria-hidden="true">✦</div>
+      <h2>MeraHisab</h2>
+      <p>Organize your everyday finances with clarity.</p>
+      <div class="mini-label">
+        PREMIUM FINANCE · ANDROID
+      </div>
+    </div>
+  </div>
 </section>
 
-<section class="mha-section" id="mha-release">
-<h2>Android Release Information</h2>
-<div class="mha-details">
-<ul>
-<li><strong>Application:</strong> MeraHisab</li>
-<li><strong>Platform:</strong> Android</li>
-<li><strong>Candidate:</strong> RC8.1 V33</li>
-<li><strong>Design:</strong> Premium Navy Blue &amp; Royal Gold</li>
-<li><strong>Distribution:</strong> Official Website</li>
-<li><strong>Public Release Status:</strong> Verification Pending</li>
-<li><strong>APK Download:</strong> Available after final release verification</li>
-</ul>
-<p>The website will provide the public release only after build, installation, compatibility and integrity checks are completed.</p>
-<a class="mha-btn" href="downloads.html">View App Downloads Page</a>
-</div>
+<section class="section" id="features">
+  <div class="section-heading">
+    <span class="kicker">CRAFTED FOR EVERYDAY LIFE</span>
+    <h2>Everything in one place</h2>
+    <p>
+      Essential tools to manage financial records,
+      plans and reminders in a clean interface.
+    </p>
+  </div>
+
+  <div class="features">
+
+    <article class="feature">
+      <div class="symbol" aria-hidden="true">📊</div>
+      <h3>Premium Dashboard</h3>
+      <p>
+        Eye-friendly Navy Blue and Royal Gold interface
+        with organized financial summary cards.
+      </p>
+    </article>
+
+    <article class="feature">
+      <div class="symbol" aria-hidden="true">💰</div>
+      <h3>Income &amp; Expenses</h3>
+      <p>
+        Record transactions and review your
+        financial history.
+      </p>
+    </article>
+
+    <article class="feature">
+      <div class="symbol" aria-hidden="true">🏦</div>
+      <h3>Savings &amp; Accounts</h3>
+      <p>
+        Organize personal accounts,
+        savings and transaction records.
+      </p>
+    </article>
+
+    <article class="feature">
+      <div class="symbol" aria-hidden="true">📅</div>
+      <h3>Calendar &amp; Reminders</h3>
+      <p>
+        Manage events and reminders with
+        dates, times and remarks.
+      </p>
+    </article>
+
+    <article class="feature">
+      <div class="symbol" aria-hidden="true">🔔</div>
+      <h3>Due Bill Alerts</h3>
+      <p>
+        View reminders and messages through
+        a gentle scrolling notification ticker.
+      </p>
+    </article>
+
+    <article class="feature">
+      <div class="symbol" aria-hidden="true">✨</div>
+      <h3>Greetings &amp; Flash Messages</h3>
+      <p>
+        Time-based greetings, motivation
+        and reminder information.
+      </p>
+    </article>
+
+    <article class="feature">
+      <div class="symbol" aria-hidden="true">📔</div>
+      <h3>Digital Diary</h3>
+      <p>
+        Save personal notes and
+        manage daily diary entries.
+      </p>
+    </article>
+
+    <article class="feature">
+      <div class="symbol" aria-hidden="true">📈</div>
+      <h3>Financial Reports</h3>
+      <p>
+        Review your available financial
+        reports and summaries.
+      </p>
+    </article>
+
+    <article class="feature">
+      <div class="symbol" aria-hidden="true">🔐</div>
+      <h3>Security &amp; Backup</h3>
+      <p>
+        Security-focused local records,
+        encryption and backup features.
+        Verify recovery before relying on backups.
+      </p>
+    </article>
+
+  </div>
 </section>
 
-<section class="mha-section">
-<h2>Android Installation Guide</h2>
-<div class="mha-details">
-<ol>
-<li>Visit the official MeraHisab Downloads page.</li>
-<li>Download the verified Android release APK when available.</li>
-<li>Review the Android security and installation information.</li>
-<li>Install the app on your compatible Android phone.</li>
-<li>Open the application and complete the initial setup.</li>
-<li>Before updating, safely back up existing financial data.</li>
-</ol>
-</div>
+<section class="section">
+  <div class="two-columns">
+
+    <article class="info-card">
+      <h2>Simple Installation</h2>
+      <ol>
+        <li>Download the APK from our official website.</li>
+        <li>Verify the SHA-256 hash shown in Downloads.</li>
+        <li>Follow Android's security instructions.</li>
+        <li>Install and open the app on your device.</li>
+        <li>Complete initial setup and start managing records.</li>
+      </ol>
+      <p>
+        Android device security policies may restrict
+        installation outside Google Play.
+      </p>
+    </article>
+
+    <article class="info-card">
+      <h2>Privacy &amp; Data Safety</h2>
+      <p>
+        MeraHisab is designed for privacy-conscious
+        financial record management, with local data
+        storage and security-related features.
+      </p>
+      <p>
+        Always verify your backup and recovery process
+        before storing critical financial records or
+        replacing an existing installation.
+      </p>
+      <a href="/privacy.html">Read our Privacy Policy</a>
+    </article>
+
+  </div>
 </section>
 
-<section class="mha-section">
-<h2>Privacy &amp; Data Protection</h2>
-<div class="mha-details">
-<p>MeraHisab is designed with privacy-conscious financial record management. Local encryption and backup-related features are included in the project. Users should review the official privacy policy and verify backup and recovery before storing important records.</p>
-<a class="mha-btn mha-btn-outline" href="privacy.html">Read Privacy Policy</a>
-</div>
-</section>
+<section class="release" id="download">
 
-<section class="mha-section mha-faq">
-<h2>Frequently Asked Questions</h2>
+  <span class="kicker">OFFICIAL RELEASE</span>
 
-<details>
-<summary>Is MeraHisab available for Android?</summary>
-<p>An Android release candidate is available for testing. Public distribution will begin after release verification.</p>
-</details>
+  <h2>Experience MeraHisab V33</h2>
 
-<details>
-<summary>Can I manage savings and accounts?</summary>
-<p>The app includes personal account and savings management features.</p>
-</details>
+  <p>
+    Android · RC8.1 V33 · 23.69 MB
+  </p>
 
-<details>
-<summary>Does the app include reminders?</summary>
-<p>The V33 candidate includes calendar events, reminders and related dashboard message integration.</p>
-</details>
+  <a class="btn btn-gold"
+     href="/MeraHisab-v33.apk"
+     download="MeraHisab-v33.apk">
+    ↓ Download Official APK
+  </a>
 
-<details>
-<summary>Is the app's public version verified?</summary>
-<p>Final release verification and mobile testing must be completed before the app is presented as a stable public release.</p>
-</details>
+  <details>
+    <summary>Verify APK integrity — SHA-256</summary>
+    <code>E69ED19BBBBF9AEC212B6ED1A249920AD4546D88DC50D1C21783EFEAF7AE0267</code>
+  </details>
 
-<details>
-<summary>How can I get help?</summary>
-<p>Visit the official support page for available contact options.</p>
-</details>
+  <p>
+    Looking for RoyalHisab Limited?
+    <a href="/downloads.html">Explore both editions</a>.
+  </p>
 
 </section>
 
-<section class="mha-section">
-<div class="mha-warning">
-<strong>Important:</strong> Do not uninstall your existing financial application or clear its data without a verified backup. Public APK downloads must be checked before release.
-</div>
-<p><a class="mha-btn mha-btn-outline" href="contact.html">Contact &amp; Support</a></p>
-</section>
+<section class="section">
+
+  <div class="section-heading">
+    <span class="kicker">HELP CENTER</span>
+    <h2>Frequently asked questions</h2>
+  </div>
+
+  <div class="faq">
+
+    <details>
+      <summary>Is MeraHisab available for Android?</summary>
+      <p>
+        Yes. MeraHisab V33 APK is available through
+        the official website.
+      </p>
+    </details>
+
+    <details>
+      <summary>Can I manage savings and personal accounts?</summary>
+      <p>
+        The application includes personal accounts,
+        savings and financial record features.
+      </p>
+    </details>
+
+    <details>
+      <summary>Does MeraHisab include reminders?</summary>
+      <p>
+        V33 includes calendar events, reminders
+        and related dashboard messages.
+      </p>
+    </details>
+
+    <details>
+      <summary>Can I install MeraHisab from Google Play?</summary>
+      <p>
+        The currently provided release is distributed
+        through the MeraHisab website, not a public
+        Google Play Store listing.
+      </p>
+    </details>
+
+    <details>
+      <summary>What if I have an older installation?</summary>
+      <p>
+        Back up important data before updating.
+        APKs signed with different certificates
+        may not support an in-place update.
+        Never uninstall an existing finance app
+        without verifying your data backup.
+      </p>
+    </details>
+
+  </div>
 
 </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <span>© 2026 MeraHisab · Premium Digital Experience</span>
+    <span>
+      <a href="/index.html">Home</a> ·
+      <a href="/downloads.html">Downloads</a> ·
+      <a href="/privacy.html">Privacy</a> ·
+      <a href="/contact.html">Support</a>
+    </span>
+  </div>
+</footer>
+
+</body>
+</html>
