@@ -2,360 +2,610 @@
 <!DOCTYPE html>
 <html lang="en-IN">
 <head>
-<meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-4gbur43ewkmIWJfftrcn4goRqjaEQetqIimWpKDX2QQ='; script-src-attr 'none'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+<meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="referrer" content="no-referrer">
-<title>Contact &amp; Support | MeraHisab</title>
-<meta name="description" content="Find MeraHisab support information, installation guidance, privacy assistance and a local support request builder.">
-<meta name="author" content="MeraHisab">
-<meta name="robots" content="index, follow">
-<meta name="theme-color" content="#080f20">
+<meta name="theme-color" content="#081321">
+<meta name="description" content="Contact MeraHisab for Android app support, download help, feedback and questions.">
 <link rel="canonical" href="https://merahisab.store/contact.html">
-<link rel="manifest" href="/manifest.json">
 <link rel="icon" href="/icons/icon-192.png" type="image/png">
-<link rel="apple-touch-icon" href="/icons/icon-192.png">
-<meta property="og:type" content="website">
-<meta property="og:title" content="MeraHisab Contact &amp; Support">
-<meta property="og:description" content="Support information and local request preparation.">
-<meta property="og:url" content="https://merahisab.store/contact.html">
-<meta property="og:image" content="https://merahisab.store/icons/icon-512.png">
-<meta name="twitter:card" content="summary">
-<link rel="stylesheet" href="/upgrade.css">
-<script src="/upgrade.js" defer></script>
+<link rel="stylesheet" href="/atelier.css">
+<title>Contact & Support | MeraHisab</title>
+
 <style>
-/* MeraHisab Support — Final Master 2.0.0 */
-.ct-page{width:min(1200px,calc(100% - 32px));margin:auto;padding:26px 0 48px;min-width:0}
-.ct-page h1,.ct-page h2,.ct-page h3{color:var(--mh-accent,#f0d9a6);overflow-wrap:anywhere}
-.ct-page p,.ct-page li{line-height:1.75}
-.ct-hero,.ct-card{border:1px solid var(--mh-border,#44536a);border-radius:22px;background:var(--mh-surface,#14243b);color:var(--mh-text,#f8f6f0);padding:clamp(18px,4vw,32px);box-shadow:var(--mh-shadow);min-width:0;overflow-wrap:anywhere}
-.ct-hero{text-align:center;padding:clamp(28px,6vw,60px) 20px}
-.ct-hero h1{font-size:clamp(30px,6vw,50px);line-height:1.2}
-.ct-hero p{max-width:780px;margin:16px auto;color:var(--mh-muted,#b9c5d6)}
-.ct-section{margin:40px 0;scroll-margin-top:16px}
-.ct-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
-.ct-grid-three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
-.ct-card h3{margin-top:0}
-.ct-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
-.ct-hero .ct-actions{justify-content:center}
-.ct-button{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:12px 18px;border:1px solid var(--mh-control-border,#a08a5d);border-radius:12px;background:var(--mh-surface-raised,#172640);color:var(--mh-text,#f8f6f0);font:inherit;font-weight:700;text-decoration:none;cursor:pointer;max-width:100%;text-align:center;white-space:normal}
-.ct-primary{background:linear-gradient(135deg,#f0d9a6,#d8b878);color:#101827}
-.ct-input{display:block;width:100%;min-width:0;max-width:100%;min-height:48px;padding:12px;border:1px solid var(--mh-control-border,#a08a5d);border-radius:10px;background:var(--mh-surface-raised,#172640);color:var(--mh-text,#f8f6f0);font:inherit}
-.ct-form label{display:block;margin:12px 0}
-.ct-form label>span{display:block;font-weight:650;margin-bottom:6px}
-.ct-form textarea{min-height:130px;resize:vertical}
-.ct-check{display:flex!important;align-items:flex-start;gap:12px}
-.ct-check input{width:22px;height:22px;flex-shrink:0;margin:3px 0}
-.ct-note{padding:18px;border:1px solid var(--mh-warning,#fde68a);border-radius:14px;margin:20px 0;background:var(--mh-surface-raised,#172640)}
-.ct-small{font-size:14px;color:var(--mh-muted,#b9c5d6)}
-.ct-preview{white-space:pre-wrap;overflow-wrap:anywhere;padding:18px;border-radius:12px;border:1px solid var(--mh-border,#44536a);background:var(--mh-bg,#080f20);color:var(--mh-text,#f8f6f0);font:14px/1.7 monospace;max-width:100%;max-height:520px;overflow:auto}
-.ct-diagnostic{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;padding:13px 0;border-bottom:1px solid var(--mh-border,#44536a)}
-.ct-diagnostic strong{color:var(--mh-accent,#f0d9a6)}
-.ct-faq details{padding:16px;margin:12px 0;border:1px solid var(--mh-border,#44536a);border-radius:14px;background:var(--mh-surface,#14243b)}
-.ct-faq summary{font-weight:700;min-height:36px;cursor:pointer}
-.ct-page [hidden]{display:none!important}
-.ct-page :focus-visible{outline:3px solid var(--mh-focus,#94c7ff);outline-offset:3px}
-@media(max-width:900px){.ct-grid-three{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:650px){.ct-page{width:calc(100% - 24px)}.ct-grid,.ct-grid-three{grid-template-columns:minmax(0,1fr)}.ct-actions>.ct-button{flex:1 1 100%}.ct-input{font-size:16px}}
-@media(prefers-reduced-motion:reduce){.ct-page *{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
-@media print{.ct-page{width:100%;padding:0}.ct-actions,header.site,footer.site,.ct-form{display:none!important}.ct-grid,.ct-grid-three{display:block}.ct-preview{max-height:none;overflow:visible}}
+:root{
+  --bg:#081321;
+  --panel:#152b42;
+  --gold:#e5c486;
+  --text:#edf3fb;
+  --muted:#b9c9d9;
+  --line:rgba(225,190,122,.25);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  background:
+    radial-gradient(ellipse at 75% 5%,
+    rgba(45,79,116,.28),transparent 55%),
+    var(--bg);
+  color:var(--text);
+  font:16px/1.75 system-ui,"Segoe UI",Arial,sans-serif;
+  overflow-x:hidden;
+}
+a{color:inherit}
+.wrap{
+  width:min(1130px,calc(100% - 40px));
+  margin:auto;
+}
+
+/* HEADER */
+.site-header{
+  position:sticky;
+  top:0;
+  z-index:30;
+  background:rgba(8,19,33,.96);
+  border-bottom:1px solid var(--line);
+  backdrop-filter:blur(16px);
+}
+.navbar{
+  min-height:76px;
+  padding:13px 0;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:17px;
+}
+.logo{
+  color:#f4dbab;
+  text-decoration:none;
+  font:700 26px Georgia,serif;
+}
+.logo span{
+  display:inline-grid;
+  place-items:center;
+  width:41px;
+  height:41px;
+  margin-right:10px;
+  border-radius:13px;
+  color:#14233a;
+  background:linear-gradient(135deg,#f7dfa9,#bc904d);
+}
+nav{
+  display:flex;
+  flex-wrap:wrap;
+  gap:17px;
+}
+nav a{
+  color:#d0ddeb;
+  text-decoration:none;
+  font-size:13px;
+}
+nav a:hover,
+nav a.active{
+  color:#f5dba8;
+}
+
+/* HERO */
+.hero{
+  text-align:center;
+  padding:83px 0 56px;
+}
+.eyebrow{
+  color:var(--gold);
+  font-size:12px;
+  font-weight:800;
+  letter-spacing:.18em;
+}
+.hero-icon{
+  display:grid;
+  place-items:center;
+  width:100px;
+  height:100px;
+  margin:26px auto;
+  border:1px solid #b79b6a;
+  border-radius:28px;
+  background:linear-gradient(145deg,#294258,#0c1c2e);
+  font-size:44px;
+  color:#f1d49b;
+  box-shadow:0 18px 50px #0004;
+}
+h1{
+  font:500 clamp(43px,7vw,78px)/1.1 Georgia,serif;
+  letter-spacing:-.045em;
+  margin:17px 0;
+}
+.gold{
+  background:linear-gradient(110deg,#f8e1ad,#c59d59,#f7dcaa);
+  -webkit-background-clip:text;
+  background-clip:text;
+  color:transparent;
+}
+.lead{
+  color:var(--muted);
+  max-width:700px;
+  margin:15px auto;
+  font-size:clamp(15px,2vw,18px);
+}
+
+/* CONTACT OPTIONS */
+.section{padding:35px 0 66px}
+.heading{
+  text-align:center;
+  max-width:700px;
+  margin:0 auto 30px;
+}
+.heading h2{
+  color:#efd49d;
+  font:500 clamp(31px,4.5vw,46px) Georgia,serif;
+  margin:9px 0;
+}
+.heading p{color:var(--muted)}
+.contact-grid{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:20px;
+}
+.card{
+  min-width:0;
+  padding:30px 25px;
+  border-radius:23px;
+  border:1px solid var(--line);
+  background:linear-gradient(145deg,#1c344b,#0d1d30);
+  display:flex;
+  flex-direction:column;
+  box-shadow:0 16px 45px #0003;
+}
+.card-icon{
+  display:grid;
+  place-items:center;
+  width:58px;
+  height:58px;
+  border-radius:17px;
+  border:1px solid rgba(225,190,122,.27);
+  background:rgba(225,190,122,.09);
+  font-size:28px;
+}
+.card h3{
+  color:#f0d5a1;
+  font-size:20px;
+  margin:21px 0 9px;
+}
+.card p{
+  color:#bfcede;
+  font-size:14px;
+  flex:1;
+}
+.btn{
+  display:inline-flex;
+  justify-content:center;
+  align-items:center;
+  min-height:50px;
+  padding:12px 19px;
+  margin-top:19px;
+  text-align:center;
+  text-decoration:none;
+  border-radius:12px;
+  border:1px solid transparent;
+  font-size:14px;
+  font-weight:800;
+  cursor:pointer;
+}
+.btn-gold{
+  color:#102037!important;
+  background:linear-gradient(110deg,#f5dda6,#c89c55);
+}
+.btn-outline{
+  color:#f0d6a4!important;
+  border-color:#ae9363;
+  background:transparent;
+}
+.btn:hover{filter:brightness(1.08)}
+
+/* SUPPORT INFORMATION */
+.support-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:23px;
+}
+.support-box{
+  min-width:0;
+  padding:30px;
+  border:1px solid var(--line);
+  border-radius:22px;
+  background:#11253a;
+}
+.support-box h2{
+  color:#efd49e;
+  font:500 30px Georgia,serif;
+  margin:0 0 15px;
+}
+.support-box p,
+.support-box li{
+  color:#c2d0df;
+  font-size:14px;
+}
+.support-box li{
+  margin:10px 0;
+}
+.support-box ol,
+.support-box ul{
+  padding-left:22px;
+}
+.support-box a{color:#f2d7a2}
+
+/* COPY SUPPORT TEMPLATE */
+.template{
+  background:#0b1b2c;
+  border:1px solid #425773;
+  border-radius:13px;
+  padding:18px;
+  white-space:pre-wrap;
+  overflow-wrap:anywhere;
+  color:#dbe7f5;
+  font:13px/1.9 ui-monospace,Consolas,monospace;
+}
+button:disabled{
+  opacity:.6;
+  cursor:not-allowed;
+}
+#copyStatus{
+  display:block;
+  margin-top:12px;
+  color:#f2d6a1;
+  font-size:13px;
+  min-height:20px;
+}
+
+/* SAFETY */
+.safety{
+  margin:0 0 70px;
+  border:1px solid #957d57;
+  background:linear-gradient(145deg,#21374b,#0e2032);
+  border-radius:24px;
+  padding:clamp(25px,4vw,43px);
+}
+.safety h2{
+  color:#f2d8a3;
+  font:500 33px Georgia,serif;
+  margin:0 0 13px;
+}
+.safety p{
+  color:#c5d2e1;
+  font-size:14px;
+}
+.safety strong{color:#f1daa9}
+
+/* FAQ */
+.faq{
+  max-width:840px;
+  margin:0 auto 70px;
+}
+.faq details{
+  margin:12px 0;
+  padding:19px 20px;
+  border:1px solid var(--line);
+  background:#12263b;
+  border-radius:15px;
+}
+.faq summary{
+  color:#f0d49d;
+  font-weight:750;
+  cursor:pointer;
+}
+.faq p{
+  color:#bdcbdc;
+  font-size:14px;
+}
+
+/* FOOTER */
+footer{
+  border-top:1px solid var(--line);
+  padding:31px 0;
+  font-size:13px;
+  color:#aabbcd;
+}
+.footer-inner{
+  display:flex;
+  justify-content:space-between;
+  gap:15px;
+  flex-wrap:wrap;
+}
+footer a{
+  color:#e8ca91;
+  text-decoration:none;
+}
+:where(a,button,summary):focus-visible{
+  outline:3px solid #f6dba5;
+  outline-offset:4px;
+}
+@media(max-width:900px){
+  .contact-grid{
+    grid-template-columns:repeat(2,minmax(0,1fr));
+  }
+  .support-grid{grid-template-columns:1fr}
+}
+@media(max-width:620px){
+  .wrap{width:calc(100% - 30px)}
+  .hero{padding:60px 0 43px}
+  .contact-grid{grid-template-columns:1fr}
+  .card,.support-box{padding:25px 21px}
+  nav{gap:12px}
+  nav a{font-size:12px}
+  .btn{width:100%}
+}
 </style>
 </head>
+
 <body>
 
-<a class="skip-link" href="#mainContent">Skip to main content</a>
-<header class="site">
-<div class="container">
-<strong><a href="/">MeraHisab</a></strong>
-<nav aria-label="Main navigation">
-<a href="/">Home</a>
-<a href="/merahisab.html">MeraHisab</a>
-<a href="/royal-khata.html">Royal Khata</a>
-<a href="/compare.html">Compare</a>
-<a href="/downloads.html">Downloads</a>
-<a href="/tools.html">Tools</a>
-<a href="/privacy.html">Privacy</a>
-<a href="/about.html">About</a>
-<a href="/contact.html" aria-current="page">Support</a>
-<button id="theme" type="button">Dark Mode</button>
-</nav>
-</div>
+<header class="site-header">
+  <div class="wrap navbar">
+    <a href="/index.html" class="logo">
+      <span>✦</span>MeraHisab
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="/index.html">Home</a>
+      <a href="/about.html">About</a>
+      <a href="/merahisab.html">MeraHisab App</a>
+      <a href="/downloads.html">Downloads</a>
+      <a href="/royal-khata.html">Royal Khata</a>
+      <a href="/tools.html">Tools</a>
+      <a class="active" aria-current="page"
+         href="/contact.html">Contact</a>
+    </nav>
+  </div>
 </header>
 
-<main id="mainContent" class="ct-page">
-<div id="content" data-no-translate="true">
+<main class="wrap">
 
-<section class="ct-hero">
-<p data-hi="आधिकारिक सहायता जानकारी">OFFICIAL SUPPORT INFORMATION</p>
-<h1 data-hi="संपर्क और सहायता">Contact &amp; Support</h1>
-<p data-hi="ऐप, डाउनलोड, इंस्टॉलेशन, वित्तीय उपकरण, सुरक्षा और गोपनीयता से संबंधित सहायता जानकारी प्राप्त करें।">Find assistance information for applications, downloads, installation, financial tools, security and privacy.</p>
-<div class="ct-actions">
-<a class="ct-button ct-primary" href="#supportForm" data-hi="सहायता अनुरोध तैयार करें">Prepare Support Request</a>
-<a class="ct-button" href="#helpCenter" data-hi="सहायता केंद्र">Help Center</a>
-</div>
+<!-- HERO -->
+
+<section class="hero">
+  <span class="eyebrow">✦ WE ARE HERE TO HELP ✦</span>
+  <div class="hero-icon" aria-hidden="true">✉</div>
+
+  <h1>
+    Let's stay <span class="gold">connected.</span>
+  </h1>
+
+  <p class="lead">
+    Have a question about our Android applications,
+    downloads, installation or website?
+    Find the right support resources below.
+  </p>
 </section>
 
-<section class="ct-section">
-<h2 data-hi="हम कैसे सहायता कर सकते हैं?">How Can We Help?</h2>
-<div class="ct-grid-three">
-<article class="ct-card"><h3 data-hi="ऐप सहायता">Application Support</h3><p data-hi="ऐप के उपयोग से संबंधित प्रश्न।">Application usage questions.</p></article>
-<article class="ct-card"><h3 data-hi="डाउनलोड और इंस्टॉलेशन">Download &amp; Installation</h3><p data-hi="APK डाउनलोड और इंस्टॉलेशन जानकारी।">APK download and installation guidance.</p></article>
-<article class="ct-card"><h3 data-hi="समस्या की रिपोर्ट">Report a Bug</h3><p data-hi="तकनीकी समस्या का सुरक्षित विवरण।">Prepare a sanitized technical issue description.</p></article>
-<article class="ct-card"><h3 data-hi="नई सुविधा का सुझाव">Feature Suggestions</h3><p data-hi="उत्पाद सुधार के सुझाव।">Suggest product improvements.</p></article>
-<article class="ct-card"><h3 data-hi="गोपनीयता और डेटा संरक्षण">Privacy &amp; Data Protection</h3><p data-hi="गोपनीयता अधिकार और डेटा संबंधी प्रश्न।">Privacy rights and data questions.</p></article>
-<article class="ct-card"><h3 data-hi="सुरक्षा रिपोर्ट">Security Reporting</h3><p data-hi="संवेदनशील जानकारी हटाकर रिपोर्ट तैयार करें।">Prepare a report without confidential information.</p></article>
-<article class="ct-card"><h3 data-hi="बैकअप और रिकवरी">Backup &amp; Recovery</h3><p data-hi="बैकअप तथा रिकॉर्ड पुनर्स्थापन की जानकारी।">Backup and recovery guidance.</p></article>
-<article class="ct-card"><h3 data-hi="वेबसाइट और PWA">Website &amp; PWA</h3><p data-hi="वेबसाइट इंस्टॉलेशन और ऑफलाइन समस्याएं।">Installation and offline issues.</p></article>
-<article class="ct-card"><h3 data-hi="सामान्य प्रतिक्रिया">General Feedback</h3><p data-hi="वेबसाइट और ऐप के बारे में प्रतिक्रिया।">Feedback about applications and website.</p></article>
-</div>
+<!-- CONTACT CARDS -->
+
+<section class="section">
+  <div class="heading">
+    <span class="eyebrow">CONTACT & SUPPORT</span>
+    <h2>How can we help?</h2>
+    <p>
+      Choose the resource that best fits your question.
+    </p>
+  </div>
+
+  <div class="contact-grid">
+
+    <article class="card">
+      <div class="card-icon" aria-hidden="true">📱</div>
+      <h3>Android App Support</h3>
+      <p>
+        Report installation problems, app errors,
+        unexpected behavior or feature requests.
+        Create an issue in our GitHub repository.
+      </p>
+      <a class="btn btn-gold"
+         href="https://github.com/merahisab/merahisab-website/issues/new"
+         target="_blank"
+         rel="noopener noreferrer">
+        Open Support Issue
+      </a>
+    </article>
+
+    <article class="card">
+      <div class="card-icon" aria-hidden="true">⬇</div>
+      <h3>APK Downloads</h3>
+      <p>
+        Find official MeraHisab and RoyalHisab
+        APK files, version information
+        and SHA-256 verification details.
+      </p>
+      <a class="btn btn-outline"
+         href="/downloads.html">
+        Official Download Center
+      </a>
+    </article>
+
+    <article class="card">
+      <div class="card-icon" aria-hidden="true">♛</div>
+      <h3>Royal Khata</h3>
+      <p>
+        Royal Khata is a separate upcoming project.
+        Explore the planned features and current
+        release status.
+      </p>
+      <a class="btn btn-outline"
+         href="/royal-khata.html">
+        Royal Khata — Coming Soon
+      </a>
+    </article>
+
+  </div>
 </section>
 
-<section class="ct-section">
-<div class="ct-card">
-<h2 data-hi="आधिकारिक सहायता जानकारी">Official Support Information</h2>
-<p>Website: <a href="https://merahisab.store/">merahisab.store</a></p>
-<p data-hi="आधिकारिक सहायता ईमेल: निर्धारित करना बाकी है।">Official support email: Pending configuration.</p>
-<p data-hi="टिकट सिस्टम: अभी उपलब्ध नहीं है।">Ticket system: Not yet available.</p>
-<div class="ct-note">
-<strong data-hi="महत्वपूर्ण सूचना">Important Notice</strong>
-<p data-hi="यह पेज केवल स्थानीय सहायता अनुरोध तैयार करता है। अनुरोध अपने आप भेजा नहीं जाता और कोई आधिकारिक टिकट नहीं बनता।">This page only creates a local support request draft. It does not submit requests or create official support tickets.</p>
-</div>
-</div>
+<!-- SUPPORT DETAILS -->
+
+<section class="section">
+  <div class="support-grid">
+
+    <article class="support-box">
+      <h2>Before requesting support</h2>
+
+      <p>
+        A few details will help us better
+        understand your question.
+      </p>
+
+      <ol>
+        <li>Identify the app: MeraHisab or RoyalHisab.</li>
+        <li>Provide the app version, such as V33.</li>
+        <li>Mention your phone model and Android version.</li>
+        <li>Describe what happened and what you expected.</li>
+        <li>Include a screenshot only if it contains no private data.</li>
+      </ol>
+
+      <p>
+        <strong>Important:</strong>
+        GitHub Issues are publicly visible.
+        Do not publish financial records,
+        personal information or confidential files.
+      </p>
+    </article>
+
+    <article class="support-box">
+      <h2>Copy a support template</h2>
+
+      <p>
+        Copy this format and fill in the details
+        before posting a support issue.
+      </p>
+
+      <div class="template" id="supportTemplate">App: MeraHisab / RoyalHisab
+Version: V33
+Phone model:
+Android version:
+Problem:
+Steps to reproduce:
+Expected result:
+Actual result:</div>
+
+      <button type="button"
+              id="copyTemplate"
+              class="btn btn-gold">
+        Copy Support Template
+      </button>
+
+      <span id="copyStatus" role="status"
+            aria-live="polite"></span>
+    </article>
+
+  </div>
 </section>
 
-<section class="ct-section" id="supportForm">
-<div class="ct-card">
-<h2 data-hi="सहायता अनुरोध तैयार करें">Prepare a Support Request</h2>
-<form id="requestForm" class="ct-form" autocomplete="off">
+<!-- SECURITY -->
 
-<div class="ct-grid">
+<section class="safety">
+  <span class="eyebrow">YOUR PRIVACY MATTERS</span>
 
-<label for="userName">
-<span data-hi="आपका नाम (वैकल्पिक)">Your Name (Optional)</span>
-<input class="ct-input" id="userName" type="text" maxlength="80">
-</label>
+  <h2>Keep your information secure.</h2>
 
-<label for="userEmail">
-<span data-hi="ईमेल (वैकल्पिक)">Email (Optional)</span>
-<input class="ct-input" id="userEmail" type="email" maxlength="150">
-</label>
+  <p>
+    <strong>Never share:</strong>
+    your passwords, OTPs, private signing keys,
+    Keystore files, backup recovery secrets,
+    bank account details or personal financial records
+    through public support channels.
+  </p>
 
-<label for="application">
-<span data-hi="ऐप चुनें *">Select Application *</span>
-<select class="ct-input" id="application" required>
-<option value="" data-hi="ऐप चुनें">Select application</option>
-<option value="MeraHisab">MeraHisab</option>
-<option value="Royal Khata">Royal Khata</option>
-<option value="MeraHisab Website" data-hi="MeraHisab वेबसाइट">MeraHisab Website</option>
-<option value="Financial Tools" data-hi="वित्तीय उपकरण">Financial Tools</option>
-<option value="Other" data-hi="अन्य">Other</option>
-</select>
-</label>
+  <p>
+    Download APK files only from our official
+    <a href="/downloads.html">Download Center</a>
+    and verify their SHA-256 hashes.
+    Do not ignore Android security warnings.
+  </p>
 
-<label for="category">
-<span data-hi="अनुरोध की श्रेणी *">Request Category *</span>
-<select class="ct-input" id="category" required>
-<option value="" data-hi="श्रेणी चुनें">Select category</option>
-<option value="Application Support" data-hi="ऐप सहायता">Application Support</option>
-<option value="Download and Installation" data-hi="डाउनलोड और इंस्टॉलेशन">Download and Installation</option>
-<option value="Bug Report" data-hi="समस्या रिपोर्ट">Bug Report</option>
-<option value="Feature Suggestion" data-hi="नई सुविधा का सुझाव">Feature Suggestion</option>
-<option value="Privacy Request" data-hi="गोपनीयता अनुरोध">Privacy Request</option>
-<option value="Security Report" data-hi="सुरक्षा रिपोर्ट">Security Report</option>
-<option value="Backup and Recovery" data-hi="बैकअप और रिकवरी">Backup and Recovery</option>
-<option value="Website and PWA" data-hi="वेबसाइट और PWA">Website and PWA</option>
-<option value="General Feedback" data-hi="सामान्य प्रतिक्रिया">General Feedback</option>
-<option value="Other" data-hi="अन्य">Other</option>
-</select>
-</label>
-
-<label for="priority">
-<span data-hi="प्राथमिकता">Priority</span>
-<select class="ct-input" id="priority">
-<option value="Normal" data-hi="सामान्य">Normal</option>
-<option value="Low" data-hi="कम">Low</option>
-<option value="High" data-hi="अधिक">High</option>
-<option value="Critical" data-hi="गंभीर">Critical</option>
-</select>
-</label>
-
-<label for="appVersion">
-<span data-hi="ऐप संस्करण (वैकल्पिक)">Application Version (Optional)</span>
-<input class="ct-input" id="appVersion" maxlength="40">
-</label>
-
-<label for="device">
-<span data-hi="डिवाइस मॉडल (वैकल्पिक)">Device Model (Optional)</span>
-<input class="ct-input" id="device" maxlength="100">
-</label>
-
-<label for="osVersion">
-<span data-hi="ऑपरेटिंग सिस्टम (वैकल्पिक)">Operating System (Optional)</span>
-<input class="ct-input" id="osVersion" maxlength="80">
-</label>
-
-</div>
-
-<p class="ct-small" data-hi="प्राथमिकता चुनने से उत्तर मिलने की समय-सीमा की गारंटी नहीं मिलती।">Priority is descriptive only and does not guarantee a response time.</p>
-
-<label for="subject">
-<span data-hi="विषय *">Subject *</span>
-<input class="ct-input" id="subject" maxlength="120" required>
-</label>
-
-<label for="message">
-<span data-hi="अपना अनुरोध लिखें *">Describe Your Request *</span>
-<textarea class="ct-input" id="message" maxlength="3000" required></textarea>
-</label>
-
-<p class="ct-small" id="messageCount">0 / 3000</p>
-
-<label for="reproduce">
-<span data-hi="समस्या दोबारा उत्पन्न करने के चरण (वैकल्पिक)">Steps to Reproduce (Optional)</span>
-<textarea class="ct-input" id="reproduce" maxlength="1500"></textarea>
-</label>
-
-<div class="ct-note">
-<h3 data-hi="अपनी जानकारी सुरक्षित रखें">Protect Your Information</h3>
-<ul>
-<li data-hi="पासवर्ड, PIN या OTP शामिल न करें।">Never include passwords, PINs or OTPs.</li>
-<li data-hi="रिकवरी कुंजी शामिल न करें।">Never include recovery keys.</li>
-<li data-hi="बैंक, कार्ड या लॉगिन जानकारी साझा न करें।">Do not include banking, card or login credentials.</li>
-<li data-hi="आधार या PAN नंबर शामिल न करें।">Do not include Aadhaar or PAN numbers.</li>
-<li data-hi="ग्राहकों के वित्तीय रिकॉर्ड शामिल न करें।">Do not include customer financial records.</li>
-<li data-hi="समस्या विवरण से गोपनीय जानकारी हटा दें।">Remove sensitive information from issue descriptions.</li>
-</ul>
-</div>
-
-<label class="ct-check" for="consent">
-<input type="checkbox" id="consent" required>
-<span data-hi="मैं समझता हूं कि यह स्थानीय ड्राफ्ट है और अपने आप नहीं भेजा जाएगा। मैंने संवेदनशील जानकारी की समीक्षा की है।">I understand this is a local draft and will not be submitted automatically. I have reviewed it for sensitive information.</span>
-</label>
-
-<p><a href="/privacy.html" data-hi="गोपनीयता नीति पढ़ें">Read Privacy Policy</a></p>
-
-<div class="ct-actions">
-<button class="ct-button ct-primary" type="submit" data-hi="अनुरोध का पूर्वावलोकन बनाएं">Generate Request Preview</button>
-<button class="ct-button" type="reset" data-hi="फॉर्म साफ करें">Clear Form</button>
-</div>
-
-<p id="formStatus" role="status" aria-live="polite"></p>
-</form>
-
-<noscript>
-<p>JavaScript is required for the request builder. No request will be submitted.</p>
-</noscript>
-</div>
+  <p>
+    Read our
+    <a href="/privacy.html">Privacy Policy</a>
+    for more information.
+  </p>
 </section>
 
-<section class="ct-section" id="previewSection" hidden>
-<div class="ct-card">
-<h2 data-hi="सहायता अनुरोध का पूर्वावलोकन">Support Request Preview</h2>
-<p data-hi="स्थानीय ड्राफ्ट — भेजा नहीं गया।">Local Draft — Not Submitted.</p>
-<pre class="ct-preview" id="requestPreview" tabindex="0" translate="no"></pre>
-<div class="ct-actions">
-<button type="button" id="copyRequest" class="ct-button ct-primary" data-hi="अनुरोध कॉपी करें">Copy Request</button>
-<button type="button" id="downloadRequest" class="ct-button" data-hi="TXT डाउनलोड करें">Download TXT</button>
-<button type="button" id="shareRequest" class="ct-button" data-hi="अनुरोध शेयर करें">Share Request</button>
-<button type="button" id="editRequest" class="ct-button" data-hi="अनुरोध संपादित करें">Edit Request</button>
-<button type="button" id="clearPreview" class="ct-button" data-hi="पूर्वावलोकन साफ करें">Clear Preview</button>
-</div>
-<p id="previewStatus" role="status" aria-live="polite"></p>
-</div>
+<!-- FAQ -->
+
+<section class="faq">
+  <div class="heading">
+    <span class="eyebrow">QUICK ANSWERS</span>
+    <h2>Frequently asked questions</h2>
+  </div>
+
+  <details>
+    <summary>Where can I download MeraHisab?</summary>
+    <p>
+      Download MeraHisab V33 from the
+      official Downloads page on merahisab.store.
+    </p>
+  </details>
+
+  <details>
+    <summary>Why can't I install RoyalHisab?</summary>
+    <p>
+      RoyalHisab Limited requires device authorization.
+      Android Advanced Protection or other security
+      policies may also prevent installation.
+      Do not bypass device security warnings blindly.
+    </p>
+  </details>
+
+  <details>
+    <summary>Is Royal Khata available now?</summary>
+    <p>
+      No. Royal Khata is an upcoming,
+      separate Android application.
+    </p>
+  </details>
+
+  <details>
+    <summary>Can I send private data through GitHub Issues?</summary>
+    <p>
+      No. GitHub Issues are public.
+      Do not post passwords, financial records,
+      recovery keys or personal information there.
+    </p>
+  </details>
 </section>
 
-<section class="ct-section" id="helpCenter">
-<h2 data-hi="स्वयं सहायता केंद्र">Self-Service Help Center</h2>
-<div class="ct-grid-three">
-<article class="ct-card"><h3>MeraHisab</h3><a href="/merahisab.html" data-hi="ऐप जानकारी">Application Information</a></article>
-<article class="ct-card"><h3>Royal Khata</h3><a href="/royal-khata.html" data-hi="विकास जानकारी">Development Information</a></article>
-<article class="ct-card"><h3 data-hi="डाउनलोड केंद्र">Download Center</h3><a href="/downloads.html" data-hi="डाउनलोड सहायता">Download Help</a></article>
-<article class="ct-card"><h3 data-hi="गोपनीयता केंद्र">Privacy Center</h3><a href="/privacy.html" data-hi="गोपनीयता जानकारी">Privacy Information</a></article>
-<article class="ct-card"><h3 data-hi="वित्तीय उपकरण">Financial Tools</h3><a href="/tools.html" data-hi="कैलकुलेटर खोलें">Open Calculators</a></article>
-<article class="ct-card"><h3 data-hi="वेबसाइट इंस्टॉलेशन">Website Installation</h3><a href="/" data-hi="वेबसाइट होम पेज">Website Homepage</a></article>
-</div>
-</section>
-
-<section class="ct-section">
-<div class="ct-card">
-<h2 data-hi="वेबसाइट तकनीकी जाँच">Website Diagnostics</h2>
-<div class="ct-diagnostic"><span data-hi="ऑनलाइन स्थिति">Online Reported</span><strong id="networkStatus">Checking...</strong></div>
-<div class="ct-diagnostic"><span data-hi="सुरक्षित संदर्भ">Secure Context</span><strong id="secureStatus">Checking...</strong></div>
-<div class="ct-diagnostic"><span data-hi="Service Worker समर्थन">Service Worker Support</span><strong id="workerStatus">Checking...</strong></div>
-<div class="ct-diagnostic"><span data-hi="Service Worker नियंत्रण">Service Worker Controller</span><strong id="controllerStatus">Checking...</strong></div>
-<div class="ct-diagnostic"><span data-hi="क्लिपबोर्ड समर्थन">Clipboard API</span><strong id="clipboardStatus">Checking...</strong></div>
-<div class="ct-diagnostic"><span data-hi="शेयर समर्थन">Share API</span><strong id="sharingStatus">Checking...</strong></div>
-<div class="ct-actions">
-<button id="refreshDiagnostics" class="ct-button" type="button" data-hi="जाँच दोबारा करें">Refresh Diagnostics</button>
-<button id="copyDiagnostics" class="ct-button" type="button" data-hi="जाँच परिणाम कॉपी करें">Copy Diagnostics</button>
-</div>
-<p id="diagnosticsStatus" role="status" aria-live="polite"></p>
-<p class="ct-small" data-hi="यह जाँच ब्राउजर की क्षमताएं बताती है, संपूर्ण इंटरनेट या ऐप सुरक्षा की पुष्टि नहीं।">Diagnostics report browser capabilities, not independent internet reachability or application security.</p>
-</div>
-</section>
-
-<section class="ct-section ct-faq">
-<h2 data-hi="अक्सर पूछे जाने वाले प्रश्न">Frequently Asked Questions</h2>
-<details><summary data-hi="MeraHisab से संपर्क कैसे करें?">How can I contact MeraHisab?</summary><p data-hi="इस पेज की सहायता जानकारी देखें। आधिकारिक ईमेल निर्धारित करना बाकी है।">Review this page. A verified support email is pending.</p></details>
-<details><summary data-hi="क्या ड्राफ्ट बनाने से टिकट बनता है?">Does generating a request submit a ticket?</summary><p data-hi="नहीं, केवल स्थानीय ड्राफ्ट बनता है।">No. It creates only a local draft.</p></details>
-<details><summary data-hi="APK डाउनलोड क्यों नहीं हो रहा?">Why is the APK not downloading?</summary><p data-hi="इंटरनेट, उपलब्ध स्टोरेज और डाउनलोड सेटिंग जांचें।">Check internet access, storage and download settings.</p></details>
-<details><summary data-hi="ऐप इंस्टॉल क्यों नहीं हो रहा?">Why is the application not installing?</summary><p data-hi="अधूरा डाउनलोड, Android अनुकूलता, स्टोरेज या साइनिंग समस्या कारण हो सकती है। सुरक्षा चेतावनियां नजरअंदाज न करें।">Possible causes include incomplete downloads, compatibility, storage or signing conflicts. Do not bypass security warnings.</p></details>
-<details><summary data-hi="क्या मिटा हुआ डेटा वापस मिल सकता है?">Can deleted records be recovered?</summary><p data-hi="रिकवरी उपलब्ध बैकअप और ऐप सुविधाओं पर निर्भर है।">Recovery depends on available backups and application features.</p></details>
-<details><summary data-hi="समस्या की रिपोर्ट कैसे करें?">How do I report a bug?</summary><p data-hi="Bug Report चुनकर सुरक्षित विवरण तैयार करें।">Choose Bug Report and prepare a sanitized description.</p></details>
-<details><summary data-hi="नई सुविधा का सुझाव कैसे दें?">How can I suggest a feature?</summary><p data-hi="Feature Suggestion श्रेणी चुनें।">Choose the Feature Suggestion category.</p></details>
-<details><summary data-hi="क्या Royal Khata उपलब्ध है?">Is Royal Khata available?</summary><p data-hi="आधिकारिक APK रिलीज बाकी है।">The official APK release is pending.</p></details>
-<details><summary data-hi="सुरक्षा समस्या कैसे रिपोर्ट करें?">How can I report a security issue?</summary><p data-hi="संवेदनशील डेटा हटाकर ड्राफ्ट बनाएं। सत्यापित निजी रिपोर्टिंग माध्यम बाकी है।">Prepare a sanitized draft. A verified private reporting channel is pending.</p></details>
-<details><summary data-hi="क्या फॉर्म की जानकारी सहेजी जाती है?">Does this page save form information?</summary><p data-hi="फॉर्म का कोड जानबूझकर जानकारी को स्थायी रूप से नहीं सहेजता या अपलोड नहीं करता। ब्राउजर का व्यवहार अलग हो सकता है।">The form code does not intentionally persist or upload information. Browser behavior may differ.</p></details>
-<details><summary data-hi="क्या डेटा हटाने का अनुरोध भेज सकते हैं?">Can I submit a deletion request?</summary><p data-hi="स्थानीय गोपनीयता ड्राफ्ट तैयार कर सकते हैं। आधिकारिक अनुरोध प्रक्रिया बाकी है।">A local privacy draft can be prepared. Official delivery and handling procedures remain pending.</p></details>
-<details><summary data-hi="PWA कैसे इंस्टॉल करें?">How do I install the PWA?</summary><p data-hi="समर्थित ब्राउजर में होम पेज पर इंस्टॉलेशन विकल्प देखें।">Open the homepage and use available installation controls in a supported browser.</p></details>
-</section>
-
-<div class="ct-actions">
-<a class="ct-button ct-primary" href="/" data-hi="होम पेज">Return Home</a>
-<a class="ct-button" href="/about.html" data-hi="हमारे बारे में">About MeraHisab</a>
-<a class="ct-button" href="/privacy.html" data-hi="गोपनीयता नीति">Privacy Policy</a>
-</div>
-
-</div>
 </main>
 
-<footer class="site">
-<div class="container">
-<strong>MeraHisab</strong>
-<p>Your Money, Your Hisab</p>
-<nav aria-label="Footer navigation">
-<a href="/">Home</a><a href="/downloads.html">Downloads</a><a href="/privacy.html">Privacy</a><a href="/about.html">About</a>
-</nav>
-<p>&copy; <span data-year>2026</span> MeraHisab. <span data-i18n="footer.rights">All rights reserved.</span></p>
-</div>
+<footer>
+  <div class="wrap footer-inner">
+    <span>© 2026 MeraHisab · Premium Digital Experience</span>
+
+    <span>
+      <a href="/index.html">Home</a> ·
+      <a href="/about.html">About</a> ·
+      <a href="/downloads.html">Downloads</a> ·
+      <a href="/privacy.html">Privacy</a>
+    </span>
+  </div>
 </footer>
 
 <script>
-(()=>{
-'use strict';
-const $=id=>document.getElementById(id),root=$('content'),form=$('requestForm'),labels=[...root.querySelectorAll('[data-hi]')].map(e=>[e,e.textContent]);
-const hi=()=>document.documentElement.dataset.language==='hi'||/^hi(?:-|$)/i.test(document.documentElement.lang),t=(en,h)=>hi()?h:en;
-let draft='',reference='',notice='',diagText='';
-const messages={ready:['Local draft ready. Nothing was sent.','स्थानीय ड्राफ्ट तैयार। कुछ भेजा नहीं गया।'],copied:['Copied.','कॉपी हो गया।'],download:['Download requested.','डाउनलोड अनुरोध किया गया।'],shared:['Share completed.','शेयर प्रक्रिया पूरी हुई।'],cancel:['Cancelled.','रद्द किया गया।'],error:['Action unavailable. Select the text manually.','सुविधा उपलब्ध नहीं। टेक्स्ट स्वयं चुनें।'],cleared:['Draft cleared.','ड्राफ्ट साफ किया गया।']};
-function show(){ $('previewStatus').textContent=messages[notice]?t(...messages[notice]):''; }
-function count(){ $('messageCount').textContent=$('message').value.length+' / 3000'; }
-function clearPreview(){draft='';reference='';notice='';$('requestPreview').textContent='';$('previewSection').hidden=true;}
-function createRef(){try{return 'MH-DRAFT-'+crypto.randomUUID();}catch{return 'MH-DRAFT-'+Date.now().toString(36);}}
-function val(id){return $(id).value.trim();}
-form.addEventListener('submit',e=>{e.preventDefault();if(!form.reportValidity()||!val('subject')||!val('message')){ $('formStatus').textContent=t('Enter a subject and message.','विषय और संदेश भरें।');return;}const fields=[['Name','userName'],['Email','userEmail'],['Application','application'],['Category','category'],['Priority','priority'],['App version','appVersion'],['Device','device'],['Operating system','osVersion'],['Subject','subject'],['Message','message'],['Steps to reproduce','reproduce']];reference=createRef();draft=['MERAHISAB — LOCAL SUPPORT DRAFT (NOT SUBMITTED)',reference,new Date().toISOString(),...fields.map(([name,id])=>name+': '+(val(id)||'—'))].join('\n');$('requestPreview').textContent=draft;$('previewSection').hidden=false;notice='ready';$('formStatus').textContent='';show();$('previewSection').scrollIntoView({block:'start'});});
-form.addEventListener('input',()=>{count();clearPreview();$('formStatus').textContent='';});form.addEventListener('change',clearPreview);form.addEventListener('reset',()=>{clearPreview();$('formStatus').textContent='';queueMicrotask(count);});
-function approve(){return !!draft&&confirm(t('Review the draft. Export only if it contains no confidential data. Continue?','ड्राफ्ट जांचें। गोपनीय डेटा न होने पर ही आगे बढ़ें। जारी रखें?'));}
-async function copy(text){try{await navigator.clipboard.writeText(text);return true;}catch{return false;}}
-$('copyRequest').addEventListener('click',async()=>{if(!approve())return;notice=await copy(draft)?'copied':'error';show();});
-$('downloadRequest').addEventListener('click',()=>{if(!approve())return;try{const url=URL.createObjectURL(new Blob([draft],{type:'text/plain;charset=utf-8'})),a=document.createElement('a');a.download=reference+'.txt';a.href=url;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),30000);notice='download';}catch{notice='error';}show();});
-$('shareRequest').addEventListener('click',async()=>{if(!approve())return;try{if(!navigator.share)throw Error('unsupported');await navigator.share({title:'MeraHisab local support draft',text:draft});notice='shared';}catch(e){notice=e.name==='AbortError'?'cancel':'error';}show();});
-$('editRequest').addEventListener('click',()=>{$('subject').focus();});$('clearPreview').addEventListener('click',clearPreview);
-function diagnostics(){let worker=false,controller=false;try{worker='serviceWorker'in navigator;controller=!!navigator.serviceWorker?.controller;}catch{}const values=[['networkStatus','Network reported',navigator.onLine!==false],['secureStatus','Secure context',window.isSecureContext===true],['workerStatus','Service Worker supported',worker],['controllerStatus','Service Worker controller',controller],['clipboardStatus','Clipboard API',!!navigator.clipboard],['sharingStatus','Share API',typeof navigator.share==='function']];values.forEach(([id,,ok])=>$(id).textContent=ok?t('Yes','हाँ'):t('No / unavailable','नहीं / अनुपलब्ध'));diagText=['MeraHisab browser diagnostics',new Date().toISOString(),...values.map(([,label,ok])=>label+': '+(ok?'Yes':'No / unavailable'))].join('\n');}
-$('refreshDiagnostics').addEventListener('click',diagnostics);$('copyDiagnostics').addEventListener('click',async()=>{$('diagnosticsStatus').textContent=await copy(diagText)?t('Copied.','कॉपी हो गया।'):t('Copy unavailable.','कॉपी उपलब्ध नहीं।');});
-window.addEventListener('online',diagnostics);window.addEventListener('offline',diagnostics);try{navigator.serviceWorker?.addEventListener('controllerchange',diagnostics);}catch{}
-function language(){labels.forEach(([e,en])=>e.textContent=t(en,e.dataset.hi));document.title=t('Contact & Support | MeraHisab','संपर्क और सहायता | MeraHisab');count();show();diagnostics();}
-window.addEventListener('merahisab:languagechange',language);window.addEventListener('merahisab:languageready',language);language();
+(function(){
+  "use strict";
+
+  const button = document.getElementById("copyTemplate");
+  const template = document.getElementById("supportTemplate");
+  const status = document.getElementById("copyStatus");
+
+  if(!button || !template || !status) return;
+
+  button.addEventListener("click", async function(){
+    try{
+      await navigator.clipboard.writeText(
+        template.textContent.trim()
+      );
+      status.textContent = "Support template copied.";
+    }catch(error){
+      status.textContent =
+        "Please select the template and copy it manually.";
+    }
+  });
 })();
 </script>
+
 </body>
 </html>
