@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en-IN">
 <head>
@@ -5,7 +6,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#081321">
 <title>Official App Download | MeraHisab</title>
-<meta name="description" content="Download RoyalHisab Limited V33 for authorized Android devices.">
+<meta name="description" content="Official RoyalHisab Android download center, including the RC66 release-candidate status and the existing authorized V33 download.">
 <link rel="icon" href="/icons/icon-192.png">
 <style>
 *{box-sizing:border-box}
@@ -151,6 +152,28 @@ footer{
  .card{border-radius:20px}
  .links{gap:12px}
 }
+
+/* RC66 release status; no active APK link until release clearance. */
+.card + .card{margin-top:25px}
+.release-pending{
+ display:block;
+ text-align:center;
+ padding:16px 20px;
+ margin:23px 0;
+ border:1px solid #9b845c;
+ border-radius:13px;
+ font-weight:800;
+ color:#f0d6a7;
+ background:#10243a;
+}
+.release-facts{
+ margin:18px 0;
+ padding-left:1.3em;
+ color:#c6d3e1;
+ font-size:14px;
+}
+.release-facts li+li{margin-top:5px}
+.release-card h2{margin-top:19px}
 </style>
 </head>
 <body>
@@ -171,6 +194,33 @@ footer{
   <h1>Download RoyalHisab</h1>
   <p>Premium Android experience for authorized devices.</p>
  </section>
+ <article class="card release-card" id="royalhisab-rc66" aria-labelledby="rc66-title">
+  <div class="card-top">
+   <div class="icon" aria-hidden="true">♛</div>
+   <span class="tag">RELEASE CANDIDATE · PUBLIC DOWNLOAD PENDING</span>
+  </div>
+  <h2 id="rc66-title">RoyalHisab Limited RC66</h2>
+  <p>Latest developer-tested Android candidate. The production-signed build has been installed and functionally tested on the developer's phone. Final security, migration and distribution verification remain pending.</p>
+  <div class="meta">
+   <span>ANDROID 10+</span>
+   <span>1.0.40 RC66 · BUILD 69</span>
+   <span>92.99 MB (SCAN REPORT)</span>
+  </div>
+  <ul class="release-facts">
+   <li>MobSF static assessment: 85/100 · Grade A · Low Risk · 0 high findings; 3 medium findings.</li>
+   <li>No Internet permission identified in the scanned APK.</li>
+   <li>Package: <strong>royalhisab.app</strong>. Previous MeraHisab and RoyalHisab editions may use different package identities; data and activation do not automatically transfer.</li>
+   <li>Back up your records before any migration. Do not uninstall your existing application until the restore is independently verified.</li>
+  </ul>
+  <!-- RC66_PUBLIC_DOWNLOAD_GATE: CLOSED. Replace this status only after documented release approval. -->
+  <p class="release-pending">Public download not yet available</p>
+  <p lang="hi">नया RC66 संस्करण फोन पर जाँचा गया है। अंतिम सुरक्षा तथा डेटा माइग्रेशन की पुष्टि के बाद ही सार्वजनिक डाउनलोड उपलब्ध होगा। पुराने ऐप को अभी अनइंस्टॉल न करें।</p>
+  <details>
+   <summary>Candidate APK verification — SHA-256</summary>
+   <code>0e8f70ab1aefa40b1403be70214c40b6bb2b6b7d0eac8d4db7a4cd45ba5c23c6</code>
+   <p>This checksum identifies the scanned private candidate, not a published production release.</p>
+  </details>
+ </article>
  <article class="card">
   <div class="card-top">
    <div class="icon" aria-hidden="true">♛</div>
