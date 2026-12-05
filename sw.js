@@ -1,6 +1,7 @@
-/* MeraHisab Service Worker | Final Master 2.0.0 */
+
+/* MeraHisab Service Worker | Cache revision 2.0.1 */
 'use strict';
-const VERSION = '2.0.0';
+const VERSION = '2.0.1';
 const PREFIX = 'merahisab-pwa-';
 const STATIC = PREFIX + 'static-' + VERSION;
 const PAGES = PREFIX + 'pages-' + VERSION;
