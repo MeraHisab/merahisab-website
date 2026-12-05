@@ -5,11 +5,19 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#081321">
+
 <title>Official App Download | MeraHisab</title>
-<meta name="description" content="Official RoyalHisab Android download center, including the RC66 release-candidate status and the existing authorized V33 download.">
+
+<meta name="description" content="Official RoyalHisab Android download center.">
+
 <link rel="icon" href="/icons/icon-192.png">
+
 <style>
-*{box-sizing:border-box}
+
+*{
+ box-sizing:border-box;
+}
+
 body{
  margin:0;
  background:radial-gradient(ellipse at top,#193249,#081321 70%);
@@ -17,12 +25,17 @@ body{
  font:16px/1.7 system-ui,Arial,sans-serif;
  min-height:100vh;
 }
-a{color:inherit}
+
+a{
+ color:inherit;
+}
+
 .header{
  border-bottom:1px solid #66563b;
  padding:18px 22px;
- background:#081321eF;
+ background:#081321ef;
 }
+
 .nav{
  max-width:1050px;
  margin:auto;
@@ -32,32 +45,57 @@ a{color:inherit}
  flex-wrap:wrap;
  gap:15px;
 }
+
 .brand{
  font:700 25px Georgia,serif;
  color:#f1d59f;
  text-decoration:none;
 }
-.links{display:flex;gap:17px;flex-wrap:wrap}
-.links a{font-size:13px;text-decoration:none;color:#d4dfeb}
-.links a:hover{color:#f2d49a}
+
+.links{
+ display:flex;
+ gap:17px;
+ flex-wrap:wrap;
+}
+
+.links a{
+ font-size:13px;
+ text-decoration:none;
+ color:#d4dfeb;
+}
+
+.links a:hover{
+ color:#f2d49a;
+}
+
 main{
  max-width:760px;
  padding:55px 18px 70px;
  margin:auto;
 }
-.hero{text-align:center;margin-bottom:37px}
+
+.hero{
+ text-align:center;
+ margin-bottom:37px;
+}
+
 .eyebrow{
  color:#dfbd81;
  font-size:12px;
  letter-spacing:.16em;
  font-weight:800;
 }
+
 h1{
  font:500 clamp(33px,6vw,58px) Georgia,serif;
  color:#f3d7a0;
  margin:13px 0;
 }
-.hero p{color:#bfcddd}
+
+.hero p{
+ color:#bfcddd;
+}
+
 .card{
  border:1px solid #8a795e;
  border-radius:25px;
@@ -65,6 +103,11 @@ h1{
  padding:clamp(23px,5vw,40px);
  box-shadow:0 25px 65px #0005;
 }
+
+.card + .card{
+ margin-top:25px;
+}
+
 .card-top{
  display:flex;
  justify-content:space-between;
@@ -72,14 +115,19 @@ h1{
  gap:15px;
  flex-wrap:wrap;
 }
+
 .icon{
- width:70px;height:70px;
- display:grid;place-items:center;
- font-size:37px;color:#f3d9a2;
+ width:70px;
+ height:70px;
+ display:grid;
+ place-items:center;
+ font-size:37px;
+ color:#f3d9a2;
  border:1px solid #718299;
  background:#10243a;
  border-radius:18px;
 }
+
 .tag{
  padding:7px 12px;
  border:1px solid #9b845c;
@@ -87,12 +135,17 @@ h1{
  color:#f0d6a7;
  font-size:11px;
 }
+
 .card h2{
  font:500 clamp(29px,5vw,43px) Georgia,serif;
  color:#f4d9a8;
  margin:25px 0 10px;
 }
-.card p{color:#c6d3e1}
+
+.card p{
+ color:#c6d3e1;
+}
+
 .meta{
  display:flex;
  justify-content:space-between;
@@ -104,6 +157,7 @@ h1{
  color:#e8cfa5;
  font-size:12px;
 }
+
 .download{
  display:block;
  text-align:center;
@@ -115,14 +169,24 @@ h1{
  color:#0e2035;
  background:linear-gradient(100deg,#f5dba5,#c79a56);
 }
-.download:hover{filter:brightness(1.08)}
+
+.download:hover{
+ filter:brightness(1.08);
+}
+
 details{
  border:1px solid #435a72;
  border-radius:12px;
  padding:15px;
  background:#10243a;
 }
-summary{cursor:pointer;font-weight:700;font-size:13px}
+
+summary{
+ cursor:pointer;
+ font-weight:700;
+ font-size:13px;
+}
+
 code{
  display:block;
  overflow-wrap:anywhere;
@@ -130,6 +194,7 @@ code{
  margin-top:12px;
  font-size:12px;
 }
+
 .note{
  background:#11273b;
  border:1px solid #465a6c;
@@ -137,8 +202,31 @@ code{
  padding:20px;
  margin-top:25px;
 }
-.note strong{color:#f2d59b}
-.note p{font-size:14px;margin:7px 0}
+
+.note strong{
+ color:#f2d59b;
+}
+
+.note p{
+ font-size:14px;
+ margin:7px 0;
+}
+
+.release-facts{
+ margin:18px 0;
+ padding-left:1.3em;
+ color:#c6d3e1;
+ font-size:14px;
+}
+
+.release-facts li+li{
+ margin-top:5px;
+}
+
+.release-card h2{
+ margin-top:19px;
+}
+
 footer{
  text-align:center;
  color:#9eafc4;
@@ -146,116 +234,287 @@ footer{
  padding:25px 15px;
  font-size:12px;
 }
-:focus-visible{outline:3px solid #f1d49a;outline-offset:4px}
-@media(max-width:540px){
- main{padding-top:38px}
- .card{border-radius:20px}
- .links{gap:12px}
+
+:focus-visible{
+ outline:3px solid #f1d49a;
+ outline-offset:4px;
 }
 
-/* RC66 release status; no active APK link until release clearance. */
-.card + .card{margin-top:25px}
-.release-pending{
- display:block;
- text-align:center;
- padding:16px 20px;
- margin:23px 0;
- border:1px solid #9b845c;
- border-radius:13px;
- font-weight:800;
- color:#f0d6a7;
- background:#10243a;
+@media(max-width:540px){
+
+ main{
+  padding-top:38px;
+ }
+
+ .card{
+  border-radius:20px;
+ }
+
+ .links{
+  gap:12px;
+ }
+
 }
-.release-facts{
- margin:18px 0;
- padding-left:1.3em;
- color:#c6d3e1;
- font-size:14px;
-}
-.release-facts li+li{margin-top:5px}
-.release-card h2{margin-top:19px}
+
 </style>
 </head>
+
 <body>
+
 <header class="header">
+
  <div class="nav">
-  <a class="brand" href="/index.html">♛ MeraHisab</a>
-  <div class="links">
-   <a href="/index.html">Home</a>
-   <a href="/downloads.html" aria-current="page">Downloads</a>
-   <a href="/tools.html">Tools</a>
-   <a href="/contact.html">Support</a>
-  </div>
- </div>
-</header>
-<main>
- <section class="hero">
-  <span class="eyebrow">✦ OFFICIAL ANDROID DOWNLOAD ✦</span>
-  <h1>Download RoyalHisab</h1>
-  <p>Premium Android experience for authorized devices.</p>
- </section>
- <article class="card release-card" id="royalhisab-rc66" aria-labelledby="rc66-title">
-  <div class="card-top">
-   <div class="icon" aria-hidden="true">♛</div>
-   <span class="tag">RELEASE CANDIDATE · PUBLIC DOWNLOAD PENDING</span>
-  </div>
-  <h2 id="rc66-title">RoyalHisab Limited RC66</h2>
-  <p>Latest developer-tested Android candidate. The production-signed build has been installed and functionally tested on the developer's phone. Final security, migration and distribution verification remain pending.</p>
-  <div class="meta">
-   <span>ANDROID 10+</span>
-   <span>1.0.40 RC66 · BUILD 69</span>
-   <span>92.99 MB (SCAN REPORT)</span>
-  </div>
-  <ul class="release-facts">
-   <li>MobSF static assessment: 85/100 · Grade A · Low Risk · 0 high findings; 3 medium findings.</li>
-   <li>No Internet permission identified in the scanned APK.</li>
-   <li>Package: <strong>royalhisab.app</strong>. Previous MeraHisab and RoyalHisab editions may use different package identities; data and activation do not automatically transfer.</li>
-   <li>Back up your records before any migration. Do not uninstall your existing application until the restore is independently verified.</li>
-  </ul>
-  <!-- RC66_PUBLIC_DOWNLOAD_GATE: CLOSED. Replace this status only after documented release approval. -->
-  <p class="release-pending">Public download not yet available</p>
-  <p lang="hi">नया RC66 संस्करण फोन पर जाँचा गया है। अंतिम सुरक्षा तथा डेटा माइग्रेशन की पुष्टि के बाद ही सार्वजनिक डाउनलोड उपलब्ध होगा। पुराने ऐप को अभी अनइंस्टॉल न करें।</p>
-  <details>
-   <summary>Candidate APK verification — SHA-256</summary>
-   <code>0e8f70ab1aefa40b1403be70214c40b6bb2b6b7d0eac8d4db7a4cd45ba5c23c6</code>
-   <p>This checksum identifies the scanned private candidate, not a published production release.</p>
-  </details>
- </article>
- <article class="card">
-  <div class="card-top">
-   <div class="icon" aria-hidden="true">♛</div>
-   <span class="tag">AUTHORIZED DEVICES ONLY</span>
-  </div>
-  <h2>RoyalHisab Limited</h2>
-  <p>
-   RoyalHisab Limited V33 is a separate Android application
-   edition available for devices authorized through
-   Android Developer Console Limited Distribution.
-  </p>
-  <div class="meta">
-   <span>ANDROID</span>
-   <span>VERSION 33</span>
-   <span>23.69 MB</span>
-  </div>
-  <a class="download"
-     href="/RoyalHisab-v33.apk"
-     download="RoyalHisab-v33.apk">
-    ↓ Download RoyalHisab APK
+
+  <a class="brand" href="/index.html">
+   ♛ MeraHisab
   </a>
-  <details>
-   <summary>Verify APK — SHA-256</summary>
-   <code>AE30A1F27F3F2352FC1F04C5B8E0DDF3EB282F3B03162FC71062F330D1E3B0F2</code>
-  </details>
- </article>
- <section class="note">
-  <strong>Important Installation Information</strong>
-  <p>Only authorized devices are eligible for this limited release.</p>
-  <p>The app is not publicly listed on Google Play Store.</p>
-  <p>Back up your data and follow Android security instructions before installation.</p>
- </section>
+
+  <div class="links">
+
+   <a href="/index.html">Home</a>
+
+   <a href="/downloads.html" aria-current="page">
+    Downloads
+   </a>
+
+   <a href="/tools.html">Tools</a>
+
+   <a href="/contact.html">Support</a>
+
+  </div>
+
+ </div>
+
+</header>
+
+<main>
+
+<section class="hero">
+
+ <span class="eyebrow">
+  ✦ OFFICIAL ANDROID DOWNLOAD ✦
+ </span>
+
+ <h1>Download RoyalHisab</h1>
+
+ <p>
+  Premium Android experience for authorized devices.
+ </p>
+
+</section>
+
+<!-- LATEST ROYALHISAB RC66 -->
+
+<article class="card release-card"
+ id="royalhisab-rc66"
+ aria-labelledby="rc66-title">
+
+ <div class="card-top">
+
+  <div class="icon" aria-hidden="true">♛</div>
+
+  <span class="tag">
+   PUBLIC TEST · RELEASE CANDIDATE
+  </span>
+
+ </div>
+
+ <h2 id="rc66-title">
+  RoyalHisab Limited RC66
+ </h2>
+
+ <p>
+  Latest developer-tested Android candidate.
+  The production-signed build has been installed
+  and functionally tested on the developer's phone.
+  Final security and migration verification remain
+  pending. Use test data only; this is not an approved
+  production release.
+ </p>
+
+ <div class="meta">
+
+  <span>ANDROID 10+</span>
+
+  <span>1.0.40 RC66 · BUILD 69</span>
+
+  <span>92.99 MB</span>
+
+ </div>
+
+ <ul class="release-facts">
+
+  <li>
+   MobSF Security Score: 85/100
+  </li>
+
+  <li>
+   Security Grade: A – Low Risk
+  </li>
+
+  <li>
+   High Risk Findings: 0
+  </li>
+
+  <li>
+   Medium Risk Findings: 3
+  </li>
+
+  <li>
+   No Internet permission identified
+   in the scanned APK.
+  </li>
+
+  <li>
+   Package: <strong>royalhisab.app</strong>
+  </li>
+
+  <li>
+   Data and activation from older editions
+   do not automatically transfer.
+  </li>
+
+  <li>
+   Create an encrypted backup before migration.
+   Do not uninstall your existing application
+   until restore has been verified.
+  </li>
+
+ </ul>
+
+ <!-- Deploy only after test distribution clearance. -->
+
+ <a class="download"
+    href="/RoyalHisab-RC66.apk"
+    download="RoyalHisab-RC66.apk">
+
+   ↓ Download RoyalHisab RC66 (Test Version)
+
+ </a>
+
+ <p lang="hi">
+
+  RC66 एक परीक्षण संस्करण है।
+  अंतिम सुरक्षा ऑडिट और डेटा माइग्रेशन
+  की पुष्टि बाकी है। वास्तविक वित्तीय डेटा
+  के बजाय परीक्षण डेटा इस्तेमाल करें।
+  पुराने ऐप को अभी अनइंस्टॉल न करें।
+
+ </p>
+
+ <details>
+
+  <summary>
+   Verify APK — SHA-256
+  </summary>
+
+  <code>0e8f70ab1aefa40b1403be70214c40b6bb2b6b7d0eac8d4db7a4cd45ba5c23c6</code>
+
+  <p>
+   This checksum identifies the scanned
+   release candidate, not an approved
+   production release.
+  </p>
+
+ </details>
+
+</article>
+
+<!-- PREVIOUS ROYALHISAB VERSION 33 -->
+
+<article class="card">
+
+ <div class="card-top">
+
+  <div class="icon" aria-hidden="true">
+   ♛
+  </div>
+
+  <span class="tag">
+   AUTHORIZED DEVICES ONLY
+  </span>
+
+ </div>
+
+ <h2>RoyalHisab Limited V33</h2>
+
+ <p>
+
+  RoyalHisab Limited V33 is a separate Android
+  application edition available for devices
+  authorized through Android Developer Console
+  Limited Distribution.
+
+ </p>
+
+ <div class="meta">
+
+  <span>ANDROID</span>
+
+  <span>VERSION 33</span>
+
+  <span>23.69 MB</span>
+
+ </div>
+
+ <a class="download"
+    href="/RoyalHisab-v33.apk"
+    download="RoyalHisab-v33.apk">
+
+   ↓ Download RoyalHisab V33 APK
+
+ </a>
+
+ <details>
+
+  <summary>
+   Verify APK — SHA-256
+  </summary>
+
+  <code>AE30A1F27F3F2352FC1F04C5B8E0DDF3EB282F3B03162FC71062F330D1E3B0F2</code>
+
+ </details>
+
+</article>
+
+<!-- IMPORTANT INSTALLATION INFORMATION -->
+
+<section class="note">
+
+ <strong>
+  Important Installation Information
+ </strong>
+
+ <p>
+  Only eligible and authorized devices should
+  install limited-distribution editions.
+ </p>
+
+ <p>
+  The app is not publicly listed on
+  Google Play Store.
+ </p>
+
+ <p>
+  Back up your data and follow Android security
+  instructions before installation.
+ </p>
+
+ <p>
+  For assistance, visit our
+  <a href="/contact.html">Contact &amp; Support</a>
+  page.
+ </p>
+
+</section>
+
 </main>
+
 <footer>
+
  © 2026 MeraHisab · Official Download Center
+
 </footer>
+
 </body>
 </html>
