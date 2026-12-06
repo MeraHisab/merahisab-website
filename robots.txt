@@ -1,9 +1,4 @@
-
-# MeraHisab Official Website
-# https://merahisab.store/
-
 User-agent: *
 Allow: /
 
 Sitemap: https://merahisab.store/sitemap.xml
-  
