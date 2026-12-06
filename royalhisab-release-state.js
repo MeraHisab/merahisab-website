@@ -5,7 +5,7 @@ window.RoyalHisabRelease = Object.freeze({
   "sha256": "137018e449fa7a9ac7ac51d4805e8a43a936893ef0843e600ce57a2232a4e5fd",
   "releaseApproved": false,
   "apkUrl": "",
-  "premiumPaymentsApproved": false,
+  "premiumPaymentsApproved": true,
   "donationUrl": "https://payments.cashfree.com/forms/merahisab-support",
   "supportEmail": "rmmother01rm01@gmail.com",
   "plans": {
@@ -18,8 +18,9 @@ window.RoyalHisabRelease = Object.freeze({
       "url": "https://payments.cashfree.com/forms/royalhisab-attendance-year",
       "formCode": "royalhisab-attendance-year",
       "candidateUrl": "",
-      "linkSource": "owner_supplied_url",
-      "checkoutVerified": false
+      "linkSource": "owner_confirmed_url",
+      "checkoutVerified": true,
+      "checkoutVerificationScope": "Owner confirmed checkout page details; not evidence of a completed payment or refund"
     },
     "attendance_lifetime": {
       "name": "Duty Attendance",
@@ -30,8 +31,9 @@ window.RoyalHisabRelease = Object.freeze({
       "url": "https://payments.cashfree.com/forms/royalhisab-attendance-lifetime",
       "formCode": "royalhisab-attendance-lifetime",
       "candidateUrl": "",
-      "linkSource": "owner_supplied_url",
-      "checkoutVerified": false
+      "linkSource": "owner_confirmed_url",
+      "checkoutVerified": true,
+      "checkoutVerificationScope": "Owner confirmed checkout page details; not evidence of a completed payment or refund"
     },
     "travel_year": {
       "name": "Tour & Travel",
@@ -39,11 +41,12 @@ window.RoyalHisabRelease = Object.freeze({
       "priceINR": 149,
       "term": "1 Year",
       "termHi": "1 वर्ष",
-      "url": "",
+      "url": "https://payments.cashfree.com/forms?code=royalhisab-tour-year",
       "formCode": "royalhisab-tour-year",
-      "candidateUrl": "https://payments.cashfree.com/forms?code=royalhisab-tour-year",
-      "linkSource": "form_code_only",
-      "checkoutVerified": false
+      "candidateUrl": "",
+      "linkSource": "owner_confirmed_url",
+      "checkoutVerified": true,
+      "checkoutVerificationScope": "Owner confirmed checkout page details; not evidence of a completed payment or refund"
     },
     "travel_lifetime": {
       "name": "Tour & Travel",
@@ -54,8 +57,9 @@ window.RoyalHisabRelease = Object.freeze({
       "url": "https://payments.cashfree.com/forms?code=royalhisab-tour-lifetime",
       "formCode": "royalhisab-tour-lifetime",
       "candidateUrl": "",
-      "linkSource": "owner_supplied_url",
-      "checkoutVerified": false
+      "linkSource": "owner_confirmed_url",
+      "checkoutVerified": true,
+      "checkoutVerificationScope": "Owner confirmed checkout page details; not evidence of a completed payment or refund"
     },
     "wealth_year": {
       "name": "Royal Wealth Tracker",
@@ -66,8 +70,9 @@ window.RoyalHisabRelease = Object.freeze({
       "url": "https://payments.cashfree.com/forms/royalhisab-wealth-year",
       "formCode": "royalhisab-wealth-year",
       "candidateUrl": "",
-      "linkSource": "owner_supplied_url",
-      "checkoutVerified": false
+      "linkSource": "owner_confirmed_url",
+      "checkoutVerified": true,
+      "checkoutVerificationScope": "Owner confirmed checkout page details; not evidence of a completed payment or refund"
     },
     "wealth_lifetime": {
       "name": "Royal Wealth Tracker",
@@ -78,8 +83,9 @@ window.RoyalHisabRelease = Object.freeze({
       "url": "https://payments.cashfree.com/forms/royalhisab-wealth-lifetime",
       "formCode": "royalhisab-wealth-lifetime",
       "candidateUrl": "",
-      "linkSource": "owner_supplied_url",
-      "checkoutVerified": false
+      "linkSource": "owner_confirmed_url",
+      "checkoutVerified": true,
+      "checkoutVerificationScope": "Owner confirmed checkout page details; not evidence of a completed payment or refund"
     },
     "all_year": {
       "name": "All-in-One Bundle",
@@ -90,8 +96,9 @@ window.RoyalHisabRelease = Object.freeze({
       "url": "https://payments.cashfree.com/forms/royalhisab-bundle-year",
       "formCode": "royalhisab-bundle-year",
       "candidateUrl": "",
-      "linkSource": "owner_supplied_url",
-      "checkoutVerified": false
+      "linkSource": "owner_confirmed_url",
+      "checkoutVerified": true,
+      "checkoutVerificationScope": "Owner confirmed checkout page details; not evidence of a completed payment or refund"
     },
     "all_lifetime": {
       "name": "All-in-One Bundle",
@@ -105,5 +112,7 @@ window.RoyalHisabRelease = Object.freeze({
       "linkSource": "not_created",
       "checkoutVerified": false
     }
-  }
+  },
+  "existingCustomerPaymentsApproved": true,
+  "paymentApprovalScope": "Existing eligible users only; public APK release remains blocked; owner confirmation required before payment"
 });
