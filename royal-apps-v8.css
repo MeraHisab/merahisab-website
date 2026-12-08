@@ -1,0 +1,49 @@
+/* Self-contained public app cards. No scripts, tracking or remote fonts. */
+.rh-apps-v8,.rh-apps-v8 *,.rk-page-v8,.rk-page-v8 *{box-sizing:border-box}
+.rh-apps-v8{isolation:isolate;position:relative;display:block;width:calc(100% - 24px);max-width:1080px;margin:16px auto;padding:clamp(12px,2vw,20px);border:1px solid #c6a45e;border-radius:20px;background:linear-gradient(155deg,#152c4e,#091729);color:#f8efdc;text-align:center;font:500 15px/1.5 system-ui,-apple-system,BlinkMacSystemFont,'Noto Sans Devanagari',sans-serif;box-shadow:0 6px 22px #0003;overflow:hidden}
+.rh-apps-v8 .rh-kicker{font-size:11px;font-weight:800;letter-spacing:.15em;color:#f7d991;margin:0 0 4px}
+.rh-apps-v8 .rh-title{font-size:clamp(19px,4.4vw,28px);line-height:1.2;color:#fff0c8;margin:0 0 14px;font-weight:800;text-transform:none;letter-spacing:0}
+.rh-apps-v8 .rh-app-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.rh-apps-v8 .rh-app-item{display:flex;flex-direction:column;align-items:center;min-width:0;padding:16px 13px;border:1px solid #c6a45e;border-radius:15px;background:linear-gradient(140deg,#26456b,#13233d 75%);box-shadow:inset 0 1px #f5d79440;gap:8px}
+.rh-apps-v8 .rh-icon{display:grid;place-items:center;flex:none;width:54px;height:54px;border:1px solid #d8b56c;border-radius:13px;background:#10243f;color:#ffe1a0;font-size:34px;font-weight:800;line-height:1;overflow:hidden}
+.rh-apps-v8 .rh-icon img{display:block;width:100%;height:100%;object-fit:contain}
+.rh-apps-v8 h3{font-size:clamp(19px,4vw,23px);line-height:1.25;color:#ffe4a6;margin:0;letter-spacing:0;text-transform:none;font-weight:800}
+.rh-apps-v8 p{color:#f6efdf;font-size:13px;line-height:1.5;margin:0;max-width:58ch;overflow-wrap:anywhere}
+.rh-apps-v8 .rh-app-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:7px;width:100%;margin-top:auto;padding-top:3px}
+.rh-apps-v8 .rh-app-link,.rk-page-v8 .rk-button{display:flex;align-items:center;justify-content:center;min-height:46px;flex:1 1 140px;min-width:0;border:1px solid #dbba77;border-radius:10px;padding:9px 11px;font-weight:750;font-size:14px;line-height:1.35;text-decoration:none!important;text-align:center;overflow-wrap:anywhere;transition:filter .16s ease,box-shadow .16s ease;color:#ffe8b4!important;background:#142b49}
+.rh-apps-v8 .rh-app-link.rh-primary,.rk-page-v8 .rk-button.rk-primary{background:linear-gradient(110deg,#d8ad59,#ffedb4 48%,#d8ad59);color:#10233f!important;box-shadow:0 3px 12px #d5ab4a30}
+.rh-apps-v8 .rh-app-link:hover,.rk-page-v8 .rk-button:hover{filter:brightness(1.1);box-shadow:0 3px 14px #d5ab4a44}
+.rh-apps-v8 .rh-app-link:focus-visible,.rk-page-v8 a:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.rh-apps-v8 .rh-status{font-size:12px;color:#fff0c3;line-height:1.4;font-weight:650}
+.rh-apps-v8 .rh-note{font-size:12px;margin:10px auto 0;color:#e7ddc8}
+.rk-page-v8{margin:0;background:linear-gradient(160deg,#111e33,#091526 65%,#1c2b40);color:#f7ecd9;font:16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,'Noto Sans Devanagari',sans-serif;min-height:100vh}
+.rk-page-v8 .rk-shell{width:calc(100% - 28px);max-width:1040px;margin:0 auto;padding:18px 0 28px}
+.rk-page-v8 .rk-nav{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;justify-content:center;padding:12px 8px;border-bottom:1px solid #9c865b}
+.rk-page-v8 a{color:#ffe4a6;text-underline-offset:3px}
+.rk-page-v8 .rk-brand{color:#ffe2a0;font-size:19px;font-weight:800}
+.rk-page-v8 .rk-hero{text-align:center;margin:20px 0;padding:clamp(16px,4vw,28px);border:1px solid #c6a45e;border-radius:20px;background:linear-gradient(145deg,#243d60,#101f35);box-shadow:0 5px 20px #0003}
+.rk-page-v8 .rk-hero img{max-width:100%;height:auto;display:block;margin:16px auto 0;border:1px solid #bba064;border-radius:12px}
+.rk-page-v8 h1,.rk-page-v8 h2,.rk-page-v8 h3{color:#ffe2a0;line-height:1.3}
+.rk-page-v8 h1{font-size:clamp(28px,6vw,45px);margin:8px 0}
+.rk-page-v8 h2{font-size:clamp(20px,4vw,27px);margin:10px 0}
+.rk-page-v8 p{margin:8px 0}
+.rk-page-v8 .rk-features{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.rk-page-v8 .rk-panel{padding:16px;border:1px solid #af955e;background:#142740;border-radius:14px;min-width:0;overflow-wrap:anywhere}
+.rk-page-v8 .rk-panel h3{font-size:17px;margin:0 0 8px}
+.rk-page-v8 .rk-button-row{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:14px 0}
+.rk-page-v8 .rk-footer{text-align:center;font-size:13px;margin:24px 0 0;border-top:1px solid #9c865b;padding-top:16px}
+.rk-privacy-v8{font:16px/1.7 system-ui,-apple-system,BlinkMacSystemFont,'Noto Sans Devanagari',sans-serif;margin:0;background:#fffdf8;color:#17273c;overflow-wrap:anywhere}
+.rk-privacy-v8 header{padding:2rem 1rem;background:#0c2855;color:#ffdfa0;text-align:center}
+.rk-privacy-v8 header h1{font-size:clamp(24px,6vw,36px);margin:0;line-height:1.3}
+.rk-privacy-v8 main{max-width:800px;margin:auto;padding:1.3rem}
+.rk-privacy-v8 h2{font-size:1.2rem;color:#12395e}
+.rk-privacy-v8 section{margin:1.5rem 0}
+.rk-privacy-v8 a{color:#124d84;text-underline-offset:3px}
+.rk-privacy-v8 header a{color:#fff1ca}
+.rk-privacy-v8 hr{border:0;border-top:1px solid #c5a76a}
+.rk-privacy-v8 a:focus-visible{outline:3px solid #124d84;outline-offset:3px}
+@media(max-width:620px){.rh-apps-v8{width:calc(100% - 16px);margin:10px auto;padding:10px}.rh-apps-v8 .rh-app-grid,.rk-page-v8 .rk-features{grid-template-columns:1fr}.rh-apps-v8 .rh-app-item{padding:12px}.rk-page-v8 .rk-shell{width:calc(100% - 20px)}}
+@media(prefers-reduced-motion:reduce){.rh-apps-v8 .rh-app-link,.rk-page-v8 .rk-button{transition:none}}
+.rh-apps-v8 .rh-kicker{max-width:none;margin:0 auto 4px;text-align:center}
+.rh-apps-v8 .rh-app-item>a.rh-app-link{flex:0 0 auto;width:100%;min-height:42px}
+.rk-page-v8 .rk-features+section{margin-top:14px}

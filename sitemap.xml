@@ -1,56 +1,45 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
   <url>
     <loc>https://merahisab.store/</loc>
   </url>
-
   <url>
     <loc>https://merahisab.store/merahisab.html</loc>
   </url>
-
   <url>
     <loc>https://merahisab.store/royal-khata.html</loc>
   </url>
-
   <url>
     <loc>https://merahisab.store/compare.html</loc>
   </url>
-
   <url>
     <loc>https://merahisab.store/downloads.html</loc>
   </url>
-
   <url>
     <loc>https://merahisab.store/download.html</loc>
   </url>
-
   <url>
     <loc>https://merahisab.store/tools.html</loc>
   </url>
-
   <url>
     <loc>https://merahisab.store/payment.html</loc>
   </url>
-
   <url>
     <loc>https://merahisab.store/premium-activation.html</loc>
   </url>
-
   <url>
     <loc>https://merahisab.store/user-guide.html</loc>
   </url>
-
   <url>
     <loc>https://merahisab.store/privacy.html</loc>
   </url>
-
   <url>
     <loc>https://merahisab.store/about.html</loc>
   </url>
-
   <url>
     <loc>https://merahisab.store/contact.html</loc>
   </url>
-
+  <url>
+    <loc>https://merahisab.store/royal-khata-privacy.html</loc>
+  </url>
 </urlset>
