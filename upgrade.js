@@ -414,6 +414,13 @@
   }
 
   // Only these fixed, same-origin assets can be inserted.
+  const scriptIntegrity = Object.freeze({
+    "/security.js": "sha256-p3JAfyacu5w9toUDI3zTajdeRFCmFLDgOQ3uUIDXOLI=",
+    "/language.js": "sha256-ATUcljieWiH5jP1Afo1XvIv1zv7oWykaeikxkuhTv5Y=",
+    "/language-content.js": "sha256-KVFuk4hHTJr4PIg+tQEXN+bN9CfdD5IAv2BLAl/GdPg=",
+    "/language-integration.js": "sha256-3pSrnH+Fji+2+zTSNbvxMqnaou5nWVDrkea3AaInbNk="
+});
+  const verifiedScripts = new Set();
   const scriptChecks = {
     "/security.js": () => hasMethods(
       window.MeraHisabSecurity,
@@ -491,8 +498,11 @@
       return Promise.reject(error);
     }
 
-    if (!stylesheet && scriptChecks[path]()) {
+    if (!stylesheet && verifiedScripts.has(path) && scriptChecks[path]()) {
       return Promise.resolve(true);
+    }
+    if (!stylesheet && scriptChecks[path]() && !verifiedScripts.has(path)) {
+      return Promise.reject(new Error("Unverified preexisting script API: " + path));
     }
 
     if (assets.has(url.href)) {
@@ -529,6 +539,11 @@
       element = null;
     }
 
+    if (!stylesheet && element) {
+      // No reviewed page statically loads these four dynamic scripts.
+      // Do not adopt an element whose execution history cannot be verified.
+      return Promise.reject(new Error("Unexpected preexisting script element: " + path));
+    }
     const existing = Boolean(element);
 
     element = element || document.createElement(
@@ -555,6 +570,7 @@
           element.remove();
           reject(error);
         } else {
+          if (!stylesheet) verifiedScripts.add(path);
           resolve(true);
         }
       }
@@ -594,6 +610,7 @@
           element.rel = "stylesheet";
           element.href = url.href;
         } else {
+          element.integrity = scriptIntegrity[path];
           element.src = url.href;
           element.async = false;
         }

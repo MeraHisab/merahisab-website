@@ -96,3 +96,205 @@
 .rh-home-premium-foot{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:12px}.rh-home-premium-foot a{flex:1 1 140px;max-width:280px}
 .rh-compact-language{min-height:44px!important;min-width:64px!important;max-width:92px!important;font-size:13px!important;padding:5px 8px!important;border-radius:999px!important;white-space:nowrap!important}
 @media(max-width:620px){.rh-home-premium{width:calc(100% - 16px);margin:10px auto;padding:10px}.rh-home-premium-grid{grid-template-columns:1fr;gap:8px}.rh-home-module{padding:10px}.rh-home-term strong{font-size:21px}}
+
+/* RC14: compact shared layout, scoped to reviewed public content pages.
+   Legal/privacy and isolated app help keep their original layouts. */
+.rh-rc14{overflow-wrap:break-word}
+.rh-rc14 main{min-width:0}
+.rh-rc14 .rh-apps-v8,.rh-rc14 .rh-account-rc11,.rh-rc14 .rh-home-premium{max-width:1100px;margin:9px auto;padding:10px 12px;border-radius:14px}
+.rh-rc14 .rh-apps-v8 .rh-title{font-size:clamp(17px,3vw,23px);margin:2px 0 9px}
+.rh-rc14 .rh-apps-v8 .rh-app-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:8px}
+.rh-rc14 .rh-apps-v8 .rh-app-item{padding:10px;gap:5px;border-radius:12px;min-width:0;text-align:center}
+.rh-rc14 .rh-apps-v8 .rh-icon{width:40px;height:40px;font-size:25px;border-radius:10px}
+.rh-rc14 .rh-apps-v8 h3{font-size:clamp(15px,2.8vw,20px);line-height:1.3;overflow-wrap:anywhere}
+.rh-rc14 .rh-apps-v8 .rh-app-actions{gap:5px;padding-top:2px}
+.rh-rc14 .rh-apps-v8 .rh-app-link{min-height:44px;padding:5px 7px;font-size:13px;line-height:1.25}
+.rh-rc14 .rh-apps-v8 .rh-note{margin:7px auto 0;font-size:12px;line-height:1.45}
+.rh-rc14 .rh-apps-v8 .rh-note>.rh-app-link{display:inline-flex;min-height:44px;max-width:100%}
+.rh-rc14 .rh-account-rc11 .rh-account-actions{gap:5px}
+.rh-rc14 .rh-account-rc11 .rh-account-actions a{min-height:44px;padding:6px 9px;font-size:13px}
+.rh-rc14 .rh-global-links{padding:5px 8px;gap:5px}
+.rh-rc14 .rh-global-links .rh-button{min-height:44px;font-size:12px;line-height:1.3;padding:5px 10px;max-width:100%;overflow-wrap:anywhere}
+.rh-rc14 .rh-home-premium-grid{gap:8px}
+.rh-rc14 .rh-home-module{padding:10px;gap:6px}
+.rh-rc14 .rh-home-term{padding:6px;min-width:0}
+.rh-rc14 .rh-home-term strong{font-size:21px}
+.rh-rc14 .rh-home-premium h2{font-size:clamp(19px,3vw,27px);line-height:1.3}
+.rh-rc14 .rh-home-premium h3{font-size:17px;line-height:1.3}
+.rh-rc14.rh-home .hero{padding:20px 0!important}
+.rh-rc14.rh-home .hero h1{font-size:clamp(29px,4.6vw,49px)!important;line-height:1.12!important}
+.rh-rc14.rh-home .section,.rh-rc14.rh-home .time-tools-section,.rh-rc14.rh-home .download-section{padding-block:20px!important}
+.rh-rc14.rh-home .section-heading{margin-bottom:12px!important}
+.rh-rc14.rh-home .section-heading h2{font-size:clamp(23px,3vw,33px)!important}
+.rh-rc14.rh-home .feature-card,.rh-rc14.rh-home .app-card,.rh-rc14.rh-home .mh-support-panel{padding:13px!important;min-height:0!important}
+.rh-rc14 main.wrap>.hero,.rh-rc14 main.wrap>.section,.rh-rc14 main.wrap>.release,.rh-rc14 main.wrap>.faq,.rh-rc14 main.wrap>.safety{margin-block:12px;padding-block:16px}
+.rh-rc14 main.wrap>.hero h1{font-size:clamp(25px,4.6vw,42px);line-height:1.2}
+.rh-rc14 main.wrap .section-heading{margin-bottom:12px}
+.rh-rc14 main :is(.card,.value-card,.app-card,.info-card,.notice-card,.er-card,.offline-card,.ft-card,.ft-time-card,.rh-panel,.rh-feature-tile,.rk-panel){min-width:0;min-height:0;overflow-wrap:anywhere;padding:13px}
+.rh-rc14 main :is(.card,.value-card,.app-card,.info-card,.notice-card,.er-card,.offline-card,.ft-card,.ft-time-card,.rh-panel,.rh-feature-tile,.rk-panel) :is(h2,h3){line-height:1.32;margin-block:3px 7px}
+.rh-rc14 main :is(.card,.value-card,.app-card,.info-card,.notice-card,.er-card,.offline-card,.ft-card,.ft-time-card,.rh-panel,.rh-feature-tile,.rk-panel) p{line-height:1.55;margin-block:5px}
+.rh-rc14 main :is(.rh-section,.er-section,.offline-section,.ft-section){margin-block:13px}
+.rh-rc14 main :is(.rh-guide-grid,.rh-price-grid,.ft-grid,.er-grid,.offline-grid,.offline-grid-four,.contact-grid,.support-grid,.value-grid){gap:9px}
+.rh-rc14 main :is(.rh-section,.er-section,.offline-section,.ft-section)>h2{line-height:1.3;margin-block:7px}
+.rh-rc14 main :is(.rh-button,.btn,.rk-button){min-height:44px;max-width:100%;white-space:normal;overflow-wrap:anywhere}
+.rh-rc14 .rh-guide-list li{margin-bottom:7px}
+.rh-rc14 .rk-shell{padding:10px 0 20px}
+.rh-rc14 .rk-hero{padding:14px;margin:10px 0;border-radius:14px}
+.rh-rc14 .rk-hero h1{font-size:clamp(25px,4.4vw,36px)}
+.rh-rc14 .rk-hero h2,.rh-rc14 .rk-panel h2{font-size:clamp(18px,3vw,23px)}
+.rh-rc14 .rk-features{gap:8px}
+.rh-rc14 .rc14-recovery{margin-top:9px}
+.rh-rc14 .rk-nav{gap:7px 12px;padding:8px}
+.rh-rc14 .rk-nav a{display:inline-flex;align-items:center;min-height:44px;font-size:13px}
+.rh-rc14 .rk-nav .rk-brand{font-size:18px}
+.rh-rc14 :is(a,button,input,select,textarea):focus-visible{outline:3px solid #d3a64e;outline-offset:2px}
+@media(max-width:620px){
+ .rh-rc14 .rh-apps-v8,.rh-rc14 .rh-home-premium,.rh-rc14 .rh-account-rc11{width:calc(100% - 16px);padding:9px;margin:7px auto}
+ .rh-rc14 .rh-apps-v8 .rh-app-item{padding:8px 5px}
+ .rh-rc14 .rh-apps-v8 .rh-app-actions{grid-template-columns:minmax(0,1fr)}
+ .rh-rc14 .rh-apps-v8 .rh-app-link{font-size:12px}
+ .rh-rc14 .rh-apps-v8 .rh-app-item p{font-size:12px;line-height:1.45}
+ .rh-rc14 .rh-global-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+ .rh-rc14 .rh-global-links a{display:flex;align-items:center;justify-content:center}
+ .rh-rc14 .rh-home-premium-grid{grid-template-columns:minmax(0,1fr)}
+ .rh-rc14 .rh-account-rc11 .rh-account-actions{justify-content:center}
+ .rh-rc14 .rh-account-rc11 .rh-account-actions a{flex:1 1 100px}
+ .rh-rc14 .rh-global-row{gap:5px}
+ .rh-rc14 .rh-global .rh-global-button,.rh-rc14 .rh-global a{min-height:44px}
+ .rh-rc14 main.wrap>.hero,.rh-rc14 main.wrap>.section{padding-block:12px}
+ .rh-rc14 .rh-home .hero{padding:15px 0}
+}
+@media(max-width:345px){.rh-rc14 .rh-apps-v8 .rh-app-grid{grid-template-columns:minmax(0,1fr)!important}.rh-rc14 .rh-apps-v8 .rh-app-actions{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(prefers-reduced-motion:reduce){.rh-rc14 .rh-app-link,.rh-rc14 .rh-account-actions a,.rh-rc14 .rh-button{transition:none!important}}
+
+/* RC14 homepage: one live clock, immediately left of the existing theme control. */
+.rh-rc14 header.header .rh-clock-theme-pair{display:grid;grid-template-columns:minmax(126px,1fr) minmax(100px,auto);align-items:stretch;gap:6px;min-width:0;max-width:100%;flex:0 1 auto}
+.rh-rc14 header.header .rh-header-clock{display:flex;flex-direction:column;justify-content:center;gap:1px;margin:0;padding:5px 9px;min-width:0;min-height:0;border:1px solid #b79a63;border-radius:12px;box-shadow:none;background:linear-gradient(145deg,#203956,#102238);color:#fbe9b6;overflow-wrap:normal}
+.rh-rc14 header.header .rh-header-clock .time-card-top{display:flex;justify-content:center;align-items:center;gap:5px;margin:0;padding:0;flex-wrap:wrap}
+.rh-rc14 header.header .rh-header-clock .time-card-title{display:flex;align-items:center;gap:3px;font-size:11px;line-height:1.3;font-weight:700;color:#fbe9b6}
+.rh-rc14 header.header .rh-header-clock .time-card-icon{display:inline;width:auto;height:auto;border:0;border-radius:0;background:none;color:#fbe9b6;font-size:12px}
+.rh-rc14 header.header .rh-header-clock .time-zone{color:#f1d8a0;font-size:10px;line-height:1.3;letter-spacing:0}
+.rh-rc14 header.header .rh-header-clock .live-time{margin:0;font-size:clamp(18px,3.5vw,23px);line-height:1.15;letter-spacing:0;font-weight:750;color:#fff1c4;white-space:nowrap}
+.rh-rc14 header.header .rh-header-clock .live-date{margin:0;color:#f8e9cb;font-size:11px;line-height:1.3;text-align:center;overflow-wrap:anywhere}
+.rh-rc14 header.header .rh-clock-theme-pair #theme{width:100%;height:100%;min-width:0;min-height:44px;border-radius:12px;white-space:normal;overflow-wrap:anywhere;line-height:1.3}
+.rh-rc14 .rh-stopwatch-only{grid-template-columns:minmax(0,1fr);max-width:560px;margin-inline:auto}
+@media(max-width:760px){.rh-rc14 header.header .rh-clock-theme-pair{width:min(100%,340px);grid-template-columns:repeat(2,minmax(0,1fr));flex:0 0 min(100%,340px)}.rh-rc14 header.header .rh-header-clock{padding:5px 6px}}
+@media(max-width:760px){.rh-rc14 header.header .home-controls{margin-left:0!important;width:100%;justify-content:center}.rh-rc14 header.header .rh-clock-theme-pair{margin-inline:auto}}
+
+/* RC15: text first, no label backplates. Card surfaces and actual controls stay intact. */
+:where(.rh-rc14,.rh-rc15-privacy,.rk-page-v8){font-family:system-ui,-apple-system,"Segoe UI","Nirmala UI","Noto Sans Devanagari",Mangal,sans-serif;line-height:1.6;--rh15-gold:#ffe0a0;--rh15-copy:#f5f2e9;--rh15-muted:#d1dce9}
+:where(.rh-rc14,.rh-rc15-privacy,.rk-page-v8) :is(h1,h2,h3,h4,h5,h6,p,li,label,summary,small){overflow-wrap:break-word;letter-spacing:normal;text-shadow:none}
+:where(.rh-rc14,.rh-rc15-privacy,.rk-page-v8) :is(button,input,select,textarea){font-family:inherit}
+/* Plain text labels only. Do not remove surfaces from cards, input fields, buttons, icons or notices. */
+:is(.rh-rc14,.rh-rc15-privacy) :is(.gold,.eyebrow,.section-kicker,.kicker,.ft-eyebrow,.pp-eyebrow,.rh-overline,.rh-kicker,.rh-home-kicker,.app-tag,.app-status,.rh-release-state,.rh-plan-status,.rh-status,.about-highlight,.mini-label,.time-zone,.rh-home-term>span,.rh-home-term>strong,.rh-home-term>small,.rh-apps-v8 .rh-title,.mh-support-kicker,.mh-support-payment,.mh-support-voluntary):not(a):not(button){background:none!important;box-shadow:none!important;border:0!important;border-radius:0!important;text-shadow:none!important;-webkit-text-fill-color:currentColor}
+:is(.rh-rc14,.rh-rc15-privacy) :is(.eyebrow,.section-kicker,.kicker,.ft-eyebrow,.pp-eyebrow,.rh-overline,.rh-kicker,.rh-home-kicker,.app-tag,.app-status,.rh-release-state,.rh-plan-status,.about-highlight,.mini-label,.time-zone){padding:0!important;letter-spacing:.025em!important;line-height:1.4;min-height:0;font-size:13px!important}
+.rh-rc14 .gold{color:var(--rh15-gold)!important;background:none!important;-webkit-text-fill-color:currentColor!important}
+.rh-rc14 .rh-release-state{font-weight:650;color:inherit!important;margin:6px 0}
+.rh-rc14 .rh-plan-status{min-height:0;line-height:1.4;margin:4px 0;font-weight:550}
+.rh-rc14 .rh-home-term small{font-size:12px;line-height:1.4}
+.rh-rc14 .rh-home-premium .rh-home-term{gap:5px}
+.rh-rc14 .rh-home-premium .rh-home-term strong{font-size:23px;line-height:1.2}
+.rh-rc14 .rh-rc15-payment-help{margin:7px auto 10px;max-width:80ch;text-align:center}
+.rh-rc14 .rh-rc15-payment-help p{font-size:14px;line-height:1.55;margin:0;color:inherit}
+.rh-rc14 .rh-home-premium .rh-rc15-payment-help p{color:#f5ead3}
+.rh-rc14 :is(.rh-small,.rh-note,.rh-plan-status,.ft-small,.brand-tag,.hero-note,.lap-empty,.rh-home-term small){font-size:13px!important;line-height:1.5}
+.rh-rc14 .rh-apps-v8 .rh-app-item p{font-size:14px;line-height:1.5}
+.rh-rc14 .rh-apps-v8 .rh-app-link{font-size:13px}
+.rh-rc14 .rh-account-rc11 p{font-size:14px;line-height:1.5}
+.rh-rc14 .rh-global-links .rh-button{font-size:13px;min-height:44px}
+.rh-rc14 .rh-page-header .rh-brand small{font-size:12px;letter-spacing:.035em}
+.rh-rc14 .rh-page .rh-price,.rh-rc14 .rh-price{font-variant-numeric:tabular-nums}
+.rh-rc14 .rh-panel.rh-plan{gap:5px;padding:12px}
+.rh-rc14 .rh-price-grid .rh-plan h3{font-size:17px;line-height:1.35;margin:2px 0 5px}
+.rh-rc14 .rh-price-grid .rh-price{font-size:27px;line-height:1.2}
+.rh-rc14 .rh-price-grid .rh-plan .rh-actions{gap:6px}
+.rh-rc14 .rh-price-grid .rh-plan .rh-actions>.rh-button{min-height:44px;padding:7px 8px;font-size:13px}
+.rh-rc14 .rh-price-grid .rh-plan button:disabled{opacity:1}
+.rh-rc14 .rh-home-module,.rh-rc14 .rh-plan,.rh-rc14 .rh-app-item{align-content:start}
+.rh-rc14 .rh-home-module h3,.rh-rc14 .rh-plan h3,.rh-rc14 .rh-app-item h3{text-wrap:balance}
+.rh-rc14 header.header .rh-header-clock .time-zone{font-size:11px!important;letter-spacing:normal!important}
+.rh-rc14 header.header .rh-header-clock .live-date{font-size:12px;line-height:1.3}
+.rh-rc14 header.header .rh-header-clock .time-card-title{font-size:12px}
+/* Full light theme: page canvas and light card palettes remain light. Branded navy cards keep navy surfaces and their own light ink. */
+html[data-theme=light] body.rh-rc14:not(.rk-page-v8),html[data-theme=light] body.rh-rc15-privacy:not(.rh-rc15-khata-privacy){background:#faf6ed!important;color:#17273c;--rh15-gold:#704a14;--rh15-copy:#17273c;--rh15-muted:#3f5066;--mh-text:#17273c;--mh-muted:#3f5066;--mh-accent:#704a14;--rh-muted:#3f5066;--rh-gold:#704a14}
+html[data-theme=light] .rh-rc14 .gold{color:var(--rh15-gold)!important}
+html[data-theme=light] :is(.rh-rc14,.rh-rc15-privacy) :is(.header.header,.app-card,.feature-card,.mh-support-panel){--rh15-gold:#ffe0a0;--white:#f5f2e9;--gold:#e8ca8d;--gold2:#ffe0a0;--muted:#d1dce9;--muted2:#c5d1e1;--green:#a3e6bb;--red:#ffb6b6;--mh-text:#f5f2e9;--mh-muted:#d1dce9;--mh-accent:#ffe0a0;--mh-surface:#142b49;--mh-surface-raised:#203957;--rh-text:#f5f2e9;--rh-muted:#d1dce9;--rh-gold:#ffe0a0;--rh-bg:#101f35;--rh-surface:#182b49;--rh-raised:#203957;color:#f5f2e9}
+html[data-theme=light] .rh-rc14 .header.header{background:linear-gradient(110deg,#101e34,#203955)!important}
+html[data-theme=light] .rh-rc14 .mh-support-panel{background:linear-gradient(145deg,#1b344e,#122238)!important}
+html[data-theme=light] .rh-rc14 :is(.app-card,.feature-card,.mh-support-panel,.header.header) :is(h2,h3,p,.app-status,.section-kicker,.rh-overline,.mh-support-payment,.mh-support-kicker,.mh-support-voluntary){color:var(--mh-text)}
+html[data-theme=light] .rh-rc14 :is(.app-card,.feature-card,.header.header,.mh-support-panel) :is(.btn-secondary,.rh-secondary){color:#f5f2e9!important;background:#203957!important;border-color:#b7a276!important}
+html[data-theme=light] .rh-rc14 .hero-content .btn-secondary{background:#fffdf8!important;color:#17273c!important}
+html[data-theme=light] .rh-rc14 .footer .brand-name{color:#17273c!important}
+html[data-theme=light] .rh-rc14 .footer .brand-tag{color:#3f5066!important}
+html[data-theme=light] .rh-rc14 .privacy-check{color:#17653c;background:transparent;border:0}
+html[data-theme=light] .rh-rc14 .ft-time-display,html[data-theme=light] .rh-rc14 .ft-lap-wrap th{color:#704a14!important}
+html[data-theme=light] .rh-rc14 :is(.ft-actions,.ft-filter-row) :is(button,a.ft-button):not(.ft-primary):not(.primary){background:#fffdf8;color:#17273c!important;border-color:#9b875d}
+html[data-theme=light] .rh-rc14 .ft-faq details{background:#fffdf8!important;color:#17273c!important}
+/* Privacy: preserve legal text, policy sections, tables, search/print/copy. In light mode use cream panels rather than dark text on dark gradients. */
+.rh-rc15-privacy .pp-page{padding-block:16px 30px}
+.rh-rc15-privacy .pp-grid{gap:10px}
+.rh-rc15-privacy :is(.pp-card,.pp-policy,.pp-hero){padding:clamp(12px,2.5vw,21px);margin-block:10px;border-radius:15px}
+.rh-rc15-privacy .pp-policy h2{line-height:1.35;font-size:clamp(18px,2.6vw,23px)}
+.rh-rc15-privacy .pp-page :is(p,li){line-height:1.65}
+.rh-rc15-privacy .pp-button{padding:8px 12px;min-height:44px}
+html[data-theme=light] .rh-rc15-privacy :is(.pp-card,.pp-policy,.pp-hero){background:linear-gradient(145deg,#fffdf8,#f2eadb)!important;color:#17273c!important;border-color:#c2ae86!important;box-shadow:0 4px 14px #14284112!important}
+html[data-theme=light] .rh-rc15-privacy :is(.pp-hero h1,.pp-card h3,.pp-policy h2,.pp-title){color:#704a14!important}
+.rh-rc15-khata-privacy{font:16px/1.65 system-ui,-apple-system,"Segoe UI","Nirmala UI","Noto Sans Devanagari",sans-serif;background:#fffdf8;color:#17273c}
+.rh-rc15-khata-privacy header{padding:16px 12px}
+.rh-rc15-khata-privacy header h1{font-size:clamp(23px,4.2vw,36px);line-height:1.25;margin:4px auto}
+.rh-rc15-khata-privacy main{padding:14px}
+.rh-rc15-khata-privacy section{margin:12px 0}
+.rh-rc15-khata-privacy h2{margin:6px 0;color:#12395e;font-size:19px}
+.rh-rc15-khata-privacy p{margin-block:6px}
+/* Isolated app-help inherits these compact layout improvements without adding payment routes. */
+.rk-page-v8 .rk-shell{padding-block:10px 20px}
+.rk-page-v8 .rk-hero{margin-block:10px;padding:14px}
+.rk-page-v8 .rk-panel{padding:12px}
+.rk-page-v8 .rk-panel h2{font-size:19px;line-height:1.35}
+.rk-page-v8 .rk-features{gap:9px}
+.rk-page-v8 .rk-panel p{line-height:1.6;margin-block:6px}
+@media(max-width:620px){.rh-rc14 .rh-home-premium .rh-home-term strong{font-size:22px}.rh-rc14 .rh-apps-v8 .rh-app-item p{font-size:13px}.rh-rc14 .rh-global-links .rh-button{font-size:12px}.rh-rc14 .rh-price-grid .rh-plan .rh-actions>.rh-button{font-size:14px}.rh-rc14 .rh-rc15-payment-help p{font-size:13px}}
+@media print{.rh-rc15-privacy .pp-page,.rh-rc15-privacy .pp-page :is(.pp-card,.pp-policy,.pp-hero){background:#fff!important;color:#111!important;box-shadow:none!important}.rh-rc15-privacy .pp-page :is(h1,h2,h3,p,li,td,th,a,strong,span){color:#111!important}}
+/* RC15 light-mode legacy screens and control-specific foregrounds. */
+html[data-theme=light] .rh-rc15-legacy :is(.hero,.heading,.section-heading) :is(h1,h2,.eyebrow,.kicker){color:#704a14!important}
+html[data-theme=light] .rh-rc15-legacy :is(.hero,.heading,.section-heading) :is(p,.lead){color:#3f5066!important}
+html[data-theme=light] .rh-rc15-legacy .hero :is(.badges span,.status){color:#704a14!important;background:none!important;border:0!important;box-shadow:none!important}
+html[data-theme=light] .rh-rc15-legacy .hero .btn-outline{color:#17273c!important;background:#fffdf8!important;border-color:#9b875d!important}
+html[data-theme=light] .rh-rc15-legacy .footer-inner,html[data-theme=light] .rh-rc15-legacy .footer-inner span{color:#3f5066!important}
+html[data-theme=light] .rh-rc15-legacy .footer-inner a{color:#704a14!important}
+html[data-theme=light] .rh-rc15-legacy .value-icon{color:#ffe0a0!important}
+.rh-rc14 .privacy-check{background:none!important;border:0!important;box-shadow:none!important}
+html[data-theme=light] .rh-rc14 header.header .rh-clock-theme-pair #theme{color:#17273c!important;background:#fffdf8!important}
+html[data-theme=light] .rh-rc14 .ft-hero{background:linear-gradient(145deg,#fffdf8,#f2eadb)!important}
+html[data-theme=light] .rh-rc14 :is(.ft-hero h1,.ft-eyebrow,.ft-title,.ft-breadcrumb a){color:#704a14!important}
+html[data-theme=light] .rh-rc14 :is(.ft-hero p,.ft-description,.ft-faq details p){color:#3f5066!important}
+html[data-theme=light] .rh-rc14 .mh-support-grid li{color:#17273c!important}
+html[data-theme=light] .rh-rc15-legacy .hero .showcase-card h2{color:#ffe0a0!important}
+html[data-theme=light] .rh-rc15-legacy .hero .showcase-card p{color:#d1dce9!important}
+
+/* RC22: standalone NGO card; no third-party requests or per-label backing strips. */
+.rh-rc14 .rh-ngo-rc22,.rh-rc14 .rh-ngo-rc22 *{box-sizing:border-box}
+.rh-rc14 .rh-ngo-rc22{width:calc(100% - 24px);max-width:1080px;margin:12px auto;padding:clamp(10px,2vw,18px);border:1px solid #c6a45e;border-radius:18px;background:linear-gradient(145deg,#183353,#0b1b31);color:#fff0cc;font:500 14px/1.45 system-ui,-apple-system,"Segoe UI","Nirmala UI","Noto Sans Devanagari",sans-serif;box-shadow:0 5px 18px #0003;text-align:center}
+.rh-rc14 .rh-ngo-rc22 .rh-ngo-heading{display:flex;align-items:center;justify-content:center;gap:12px;margin:0 0 10px}
+.rh-rc14 .rh-ngo-rc22 .rh-ngo-mark{flex:none;color:#f5d58b;font-size:34px;line-height:1}
+.rh-rc14 .rh-ngo-rc22 #rh-ngo-title{margin:0;font-size:clamp(19px,4vw,25px);line-height:1.3;font-weight:800;letter-spacing:0;text-transform:none;color:#ffe0a0}
+.rh-rc14 .rh-ngo-rc22 #rh-ngo-title span{display:block;color:inherit;font-size:inherit;font-weight:inherit}
+.rh-rc14 .rh-ngo-rc22 #rh-ngo-title span[lang=en]{font-size:.78em;color:#f9f1dd;font-weight:700}
+.rh-rc14 .rh-ngo-rc22 .rh-ngo-heading p{margin:3px 0 0;color:#ead7ac;font-size:13px}
+.rh-rc14 .rh-ngo-rc22 .rh-ngo-actions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
+.rh-rc14 .rh-ngo-rc22 .rh-ngo-button{display:flex;flex-direction:column;align-items:center;justify-content:center;min-width:0;min-height:82px;gap:3px;padding:8px 3px;border:1px solid #c6a45e;border-radius:12px;background:linear-gradient(150deg,#25476b,#172c48);color:#fff3d6;text-align:center;font-family:inherit;font-size:clamp(12px,3vw,15px);font-weight:600;line-height:1.35;box-shadow:none;text-decoration:none;white-space:normal;overflow-wrap:anywhere}
+.rh-rc14 .rh-ngo-rc22 .rh-ngo-button:disabled{opacity:1;cursor:not-allowed;pointer-events:none}
+.rh-rc14 .rh-ngo-rc22 .rh-ngo-button:focus-visible{outline:3px solid #ffe0a0;outline-offset:2px}
+.rh-rc14 .rh-ngo-rc22 .rh-ngo-symbol{font-size:24px;line-height:1;color:#ffe0a0}
+.rh-rc14 .rh-ngo-rc22 .rh-ngo-button strong{color:#fff3d6;font-size:clamp(12px,3.2vw,15px);font-weight:800}
+.rh-rc14 .rh-ngo-rc22 .rh-ngo-button span[lang=hi]{font-size:12px;color:#f3deb0}
+.rh-rc14 .rh-ngo-rc22 .rh-ngo-status{margin:9px 0 0;color:#f0e5ca;font-size:12px;line-height:1.5}
+.rh-rc14 .rh-ngo-rc22 .rh-ngo-status span{display:block;color:inherit}
+.rh-rc14 .rh-ngo-rc22 :is(h2,p,span,strong){background:transparent!important;border:0!important;box-shadow:none!important;text-shadow:none!important;padding:0}
+html[data-theme=light] .rh-rc14 .rh-ngo-rc22{background:linear-gradient(145deg,#fffdf8,#f2eadb);color:#17273c;border-color:#bda36b}
+html[data-theme=light] .rh-rc14 .rh-ngo-rc22 :is(#rh-ngo-title,.rh-ngo-mark){color:#704a14!important}
+html[data-theme=light] .rh-rc14 .rh-ngo-rc22 #rh-ngo-title span[lang=en]{color:#17273c!important}
+html[data-theme=light] .rh-rc14 .rh-ngo-rc22 :is(.rh-ngo-heading p,.rh-ngo-status){color:#3f5066!important}
+html[data-theme=light] .rh-rc14 .rh-ngo-rc22 .rh-ngo-button{background:linear-gradient(150deg,#25476b,#172c48);color:#fff3d6!important}
+html[data-theme=light] .rh-rc14 .rh-ngo-rc22 .rh-ngo-button strong{color:#fff3d6!important}
+html[data-theme=light] .rh-rc14 .rh-ngo-rc22 .rh-ngo-button :is(.rh-ngo-symbol,span[lang=hi]){color:#ffe0a0!important}

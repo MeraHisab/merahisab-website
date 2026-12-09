@@ -1,7 +1,7 @@
 
-/* MeraHisab Service Worker | Cache revision 2.0.5 */
+/* MeraHisab Service Worker | Cache revision 2.0.12 */
 'use strict';
-const VERSION = '2.0.5';
+const VERSION = '2.0.12';
 const PREFIX = 'merahisab-pwa-';
 const STATIC = PREFIX + 'static-' + VERSION;
 const PAGES = PREFIX + 'pages-' + VERSION;
@@ -11,8 +11,10 @@ const OFFLINE = '/offline.html';
 const MAX_BYTES = 5 * 1024 * 1024;
 const LANGUAGE = ['/language.css','/language.js','/language-content.js','/language-integration.js'];
 const CORE = [OFFLINE,'/upgrade.css','/upgrade.js'];
-const PUBLIC = new Set(['/','/index.html','/merahisab.html','/royal-khata.html','/downloads.html','/compare.html','/tools.html','/about.html','/404.html',OFFLINE]);
-const ASSETS = new Set(['/upgrade.css','/upgrade.js','/security.js','/pwa.css','/pwa.js','/manifest.json','/merahisab-dashboard.png','/atelier.css','/royal-apps-v8.css','/royalhisab-premium.css','/royalhisab-ui.js','/royal-khata-icon.png','/royal-khata-feature.png',...LANGUAGE,'/icons/icon-192.png','/icons/icon-512.png','/icons/maskable-192.png','/icons/maskable-512.png','/icons/shortcut-merahisab.png','/icons/shortcut-royal-khata.png','/icons/shortcut-tools.png','/icons/shortcut-downloads.png']);
+// Never reuse offline snapshots of entry pages that can contain purchase or app-install actions.
+const PUBLIC = new Set(['/compare.html','/tools.html','/about.html','/404.html',OFFLINE]);
+const LIVE_ONLY = new Set(['/','/index.html','/merahisab.html','/royal-khata.html','/downloads.html','/download.html','/payment.html','/premium-activation.html','/account.html']);
+const ASSETS = new Set(['/upgrade.css','/upgrade.js','/security.js','/pwa.css','/pwa.js','/manifest.json','/merahisab-dashboard.png','/atelier.css','/royal-apps-v8.css','/royalhisab-premium.css','/royal-khata-icon.png','/royal-khata-feature.png',...LANGUAGE,'/icons/icon-192.png','/icons/icon-512.png','/icons/maskable-192.png','/icons/maskable-512.png','/icons/shortcut-merahisab.png','/icons/shortcut-royal-khata.png','/icons/shortcut-tools.png','/icons/shortcut-downloads.png']);
 const OPTIONAL = [...PUBLIC,...ASSETS].filter(p=>!CORE.includes(p));
 const urlFor = p=>new URL(p,ORIGIN).href;
 const group = p=>PUBLIC.has(p)?PAGES:STATIC;
@@ -48,7 +50,7 @@ async function cacheable(path,response){
   if(!response||response.status!==200||response.redirected||response.type==='opaque'||response.type==='opaqueredirect')return false;
   if(response.url&&response.url!==urlFor(path))return false;
   if(/(?:^|,)\s*(?:private|no-store|no-cache|must-revalidate)(?:\s*[=,]|\s*$)/i.test(response.headers.get('cache-control')||''))return false;
-  if(response.headers.has('content-range')||response.headers.has('set-cookie')||response.headers.get('vary')?.trim()==='*')return false;
+  if(response.headers.has('content-range')||response.headers.has('set-cookie')||/(?:^|,)\s*(?:\*|cookie|authorization)\s*(?:,|$)/i.test(response.headers.get('vary')||''))return false;
   return validType(path,response.headers.get('content-type'))&&await withinLimit(response);
 }
 async function read(path){try{return await (await caches.open(group(path))).match(urlFor(path));}catch{return undefined;}}
@@ -91,20 +93,25 @@ async function offlineResponse(path){
 }
 async function navigate(request,path){
   try{
-    const response=await fetchTimed(request);
-    if(response.status>=500){const cached=await read(path);return cached||response;}
+    const response=await fetchTimed(request,{cache:'no-store',credentials:'omit'});
+    // Never hide a server-side emergency or access error behind a cached page.
     if(response.status===200)try{await serial(()=>write(path,response));}catch{}
     return response;
   }catch{return offlineResponse(path);}
 }
 async function staticResource(request,path){
-  const cached=await read(path);if(cached)return cached;
-  const response=await fetchTimed(request);
-  try{await serial(()=>write(path,response));}catch{}
-  return response;
+  // Prefer current assets while online, fall back only on a genuine network failure.
+  // A server error or access denial is not an invitation to reuse an old script.
+  try{const response=await fetchTimed(request,{cache:'no-store',credentials:'omit'});
+    try{await serial(()=>write(path,response));}catch{}return response;
+  }catch(error){const cached=await read(path);if(cached)return cached;throw error;}
 }
 self.addEventListener('fetch',event=>{
-  const path=approved(event.request);if(!path)return;
+  const req=event.request;const u=new URL(req.url);
+  if(req.method==='GET'&&req.mode==='navigate'&&u.origin===ORIGIN&&LIVE_ONLY.has(u.pathname)){
+    event.respondWith(fetchTimed(req,{cache:'no-store'}).catch(()=>offlineResponse(OFFLINE)));return;
+  }
+  const path=approved(req);if(!path)return;
   event.respondWith(event.request.mode==='navigate'?navigate(event.request,path):staticResource(event.request,path));
 });
 async function languageStatus(){

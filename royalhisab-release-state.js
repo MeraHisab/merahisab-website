@@ -106,13 +106,18 @@ window.RoyalHisabRelease = Object.freeze({
       "priceINR": 999,
       "term": "Lifetime",
       "termHi": "लाइफटाइम",
-      "url": "",
+      "url": "https://payments.cashfree.com/forms/royalhisab-bundle-lifetime",
       "formCode": "royalhisab-bundle-lifetime",
       "candidateUrl": "",
-      "linkSource": "not_created",
-      "checkoutVerified": false
+      "linkSource": "owner_confirmed_url",
+      "checkoutVerified": true,
+      "checkoutVerificationScope": "Public form inspected 2026-12-09: plan name, INR 999, required RoyalHisab User ID and Device Activation Request Code. Not a payment or refund test."
     }
   },
   "existingCustomerPaymentsApproved": true,
   "paymentApprovalScope": "Existing eligible users only; public APK release remains blocked; owner confirmation required before payment"
 });
+
+// Freeze nested plan records as well; not a substitute for server-side verification.
+for (const plan of Object.values(window.RoyalHisabRelease.plans)) Object.freeze(plan);
+Object.freeze(window.RoyalHisabRelease.plans);
