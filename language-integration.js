@@ -756,11 +756,11 @@ const baseDictionary = {
     "app.offline": "Offline Access",
 
     "download.title": "Download Center",
-    "download.apk": "Download APK",
+    "download.apk": "Google Play",
     "download.version": "Application Version",
     "download.size": "File Size",
     "download.checksum": "SHA-256 Checksum",
-    "download.verify": "Verify APK",
+    "download.verify": "Safe updates",
     "download.guide": "Installation Guide",
     "download.pending": "Verification Pending",
 
@@ -916,11 +916,11 @@ const baseDictionary = {
     "app.offline": "ऑफलाइन सुविधा",
 
     "download.title": "डाउनलोड केंद्र",
-    "download.apk": "APK डाउनलोड करें",
+    "download.apk": "Google Play खोलें",
     "download.version": "ऐप संस्करण",
     "download.size": "फाइल का आकार",
     "download.checksum": "SHA-256 चेकसम",
-    "download.verify": "APK सत्यापित करें",
+    "download.verify": "सुरक्षित अपडेट",
     "download.guide": "इंस्टॉलेशन गाइड",
     "download.pending": "सत्यापन लंबित",
 

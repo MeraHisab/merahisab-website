@@ -47,3 +47,52 @@
 .rh-apps-v8 .rh-kicker{max-width:none;margin:0 auto 4px;text-align:center}
 .rh-apps-v8 .rh-app-item>a.rh-app-link{flex:0 0 auto;width:100%;min-height:42px}
 .rk-page-v8 .rk-features+section{margin-top:14px}
+
+
+/* RC11: account-status entry. No client-side authentication or submission. */
+.rh-account-rc11,.rh-account-rc11 *{box-sizing:border-box}
+.rh-account-rc11{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;width:calc(100% - 24px);max-width:1080px;margin:14px auto;padding:14px 16px;border:1px solid #c6a45e;border-radius:16px;background:linear-gradient(145deg,#152c4e,#091729);color:#f8efdc;font:500 14px/1.5 system-ui,-apple-system,BlinkMacSystemFont,'Noto Sans Devanagari',sans-serif;box-shadow:0 4px 16px #0003}
+.rh-account-rc11 .rh-account-copy{flex:1 1 260px;min-width:0;text-align:left}
+.rh-account-rc11 h2{color:#ffe4a6;font-size:18px;line-height:1.3;letter-spacing:0;text-transform:none;margin:0 0 4px}
+.rh-account-rc11 p{color:#f8efdc;font-size:13px;margin:0;overflow-wrap:anywhere}
+.rh-account-rc11 .rh-account-actions{display:flex;flex-wrap:wrap;gap:8px;flex:0 1 auto;max-width:100%}
+.rh-account-rc11 .rh-account-actions a{display:flex;flex-wrap:wrap;gap:4px;align-items:center;justify-content:center;min-height:46px;min-width:0;padding:9px 13px;border:1px solid #d8b56c;border-radius:10px;background:#1b3454;color:#ffebbd!important;font-weight:750;font-size:14px;text-decoration:none!important;text-align:center}
+.rh-account-rc11 .rh-account-actions .rh-account-primary{background:linear-gradient(110deg,#d8ad59,#ffedb4 48%,#d8ad59);color:#10233f!important}
+.rh-account-rc11 a:focus-visible{outline:3px solid #fff;outline-offset:2px}
+@media(max-width:600px){.rh-account-rc11 .rh-account-copy{text-align:center;flex-basis:100%}.rh-account-rc11 .rh-account-actions{flex:1 1 100%;justify-content:center}.rh-account-rc11 .rh-account-actions a{flex:1 1 130px}}
+
+/* RC12: consistent app cards and compact account access, no new animation. */
+.rh-apps-v8 .rh-app-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+.rh-apps-v8 .rh-app-link{width:100%;font-size:clamp(12px,2.8vw,14px);min-height:44px;padding:8px 7px}
+.rh-apps-v8 .rh-app-item{gap:7px}
+.rh-account-rc11{margin-block:8px;padding:10px 12px;gap:8px}
+.rh-account-rc11 .rh-account-copy h2{font-size:16px}
+.rh-account-rc11 .rh-account-actions{flex:1 1 220px;justify-content:flex-end}
+.rh-account-rc11 .rh-account-actions a{flex:1 1 100px;min-height:44px}
+.hero-grid.rh-single-hero{grid-template-columns:minmax(0,1fr);max-width:920px;text-align:center}
+.hero-grid.rh-single-hero .hero-content{max-width:760px;margin-inline:auto}
+.hero-grid.rh-single-hero .hero-buttons,.hero-grid.rh-single-hero .hero-note{justify-content:center}
+@media(max-width:620px){.rh-apps-v8 .rh-app-item{padding:10px}.rh-apps-v8 .rh-icon{width:44px;height:44px;font-size:26px}.rh-account-rc11 .rh-account-actions{justify-content:center}.hero-grid.rh-single-hero{padding-inline:16px}}
+
+/* RC12: compact, high contrast, visible purchase cards, no new remote dependencies. */
+.rh-home-premium,.rh-home-premium *{box-sizing:border-box}
+.rh-home-premium{width:calc(100% - 24px);max-width:1080px;margin:12px auto;padding:clamp(12px,2.5vw,22px);border:1px solid #d3b372;border-radius:18px;background:linear-gradient(145deg,#162e50,#0b192d);color:#f8efdc;text-align:center;font:500 14px/1.5 system-ui,-apple-system,"Nirmala UI",sans-serif;scroll-margin-top:110px;box-shadow:0 5px 18px #0003}
+.rh-home-premium h2{font-size:clamp(19px,4vw,28px);line-height:1.3;color:#ffe3a1;margin:5px 0;text-transform:none;letter-spacing:0}
+.rh-home-premium p{margin:5px auto 9px;color:#f0e7d5;font-size:13px;line-height:1.5;max-width:78ch;overflow-wrap:anywhere}
+.rh-home-premium .rh-home-kicker{font-size:11px;letter-spacing:.12em;font-weight:800;color:#f4d994}
+.rh-home-premium-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.rh-home-module{min-width:0;border:1px solid #ad915d;border-radius:14px;padding:12px;background:linear-gradient(135deg,#284465,#11233b);display:flex;flex-direction:column;align-items:center}
+.rh-module-icon{display:grid;place-items:center;width:34px;height:34px;border:1px solid #d7bb80;border-radius:9px;background:#11233b;color:#ffe5a5;font-size:20px;font-weight:800;line-height:1}
+.rh-home-module h3{margin:5px 0 0;color:#ffe3a1;line-height:1.3;font-size:17px;letter-spacing:0;text-transform:none}
+.rh-home-terms{width:100%;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin-top:auto}
+.rh-home-term{border:1px solid #b79d6766;border-radius:9px;padding:8px 5px;min-width:0;display:flex;flex-direction:column;align-items:center;gap:4px;background:#0e213b;color:#f7eddb;overflow-wrap:anywhere}
+.rh-home-term strong{font-size:23px;color:#ffe6ae;font-variant-numeric:tabular-nums;line-height:1.2}
+.rh-home-term small{font-size:11px;line-height:1.35;color:#e9dec7}
+.rh-home-premium .rh-button{font:700 13px/1.3 system-ui,"Nirmala UI",sans-serif;min-width:0;min-height:44px;white-space:normal;overflow-wrap:anywhere;display:flex;align-items:center;justify-content:center;text-align:center;padding:7px 5px;border-radius:9px;border:1px solid #d1af6c;box-shadow:none;cursor:pointer;text-transform:none;letter-spacing:0}
+.rh-home-term .rh-button{width:100%}.rh-home-premium .rh-primary{color:#14243b;background:linear-gradient(110deg,#d7ad5b,#ffedb4,#d7ad5b)}
+.rh-home-premium button:disabled{color:#e7dac3!important;background:#26384e!important;border-color:#8c805f!important;opacity:1;cursor:not-allowed}
+.rh-home-premium .rh-secondary{color:#ffe5ac!important;background:#1b3454;text-decoration:none}
+.rh-home-premium .rh-button:focus-visible,.rh-compact-language:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.rh-home-premium-foot{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:12px}.rh-home-premium-foot a{flex:1 1 140px;max-width:280px}
+.rh-compact-language{min-height:44px!important;min-width:64px!important;max-width:92px!important;font-size:13px!important;padding:5px 8px!important;border-radius:999px!important;white-space:nowrap!important}
+@media(max-width:620px){.rh-home-premium{width:calc(100% - 16px);margin:10px auto;padding:10px}.rh-home-premium-grid{grid-template-columns:1fr;gap:8px}.rh-home-module{padding:10px}.rh-home-term strong{font-size:21px}}

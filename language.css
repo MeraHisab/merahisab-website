@@ -318,3 +318,19 @@ header.header #merahisabLanguageSelect {
 @media (max-width: 360px) {
   header.header #merahisabLanguageSelect { min-width: 94px; }
 }
+
+/* RC12: one compact native selector. Same 44px touch target as theme control. */
+header #languageMount{display:inline-flex!important;flex:0 0 auto!important;align-items:center!important;justify-content:center!important;min-width:0!important;padding:0!important;margin:0!important;max-width:100%!important}
+header #merahisabLanguageSwitcher{display:inline-flex!important;flex:0 0 auto!important;flex-wrap:nowrap!important;align-items:center!important;gap:0!important;padding:0!important;margin:0!important;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;width:auto!important;max-width:100%!important}
+header #merahisabLanguageSwitcher::before{display:none!important;content:none!important}
+#merahisabLanguageSwitcher .mh-language-label{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip-path:inset(50%)!important;white-space:nowrap!important;border:0!important}
+header #merahisabLanguageSelect{box-sizing:border-box!important;display:inline-block!important;flex:0 0 auto!important;width:90px!important;min-width:90px!important;max-width:100%!important;height:44px!important;min-height:44px!important;padding:5px 7px!important;margin:0!important;border:1px solid var(--mh-lang-border)!important;border-radius:999px!important;background:var(--mh-lang-bg)!important;color:var(--mh-lang-text)!important;font:600 14px/1.2 var(--mh-lang-hi-font)!important;box-shadow:none!important;appearance:auto!important;letter-spacing:normal!important;white-space:nowrap!important}
+@media(max-width:360px){header #merahisabLanguageSelect{width:84px!important;min-width:84px!important;font-size:13px!important}}
+@media(forced-colors:active){header #merahisabLanguageSelect{background:Canvas!important;color:CanvasText!important;border-color:ButtonText!important}}
+
+/* Match the actual header surface, including before the stored theme is restored. */
+header.header #merahisabLanguageSelect{background:var(--surface,var(--mh-lang-bg))!important;color:var(--gold2,var(--mh-lang-text))!important;border-color:var(--mh-control-border,var(--line,var(--mh-lang-border)))!important}
+header.rh-page-header #merahisabLanguageSelect{background:var(--rh-surface,var(--mh-lang-bg))!important;color:var(--rh-gold,var(--mh-lang-text))!important;border-color:var(--rh-border,var(--mh-lang-border))!important}
+html:not([data-theme="light"]) header.header #merahisabLanguageSelect,html:not([data-theme="light"]) header.rh-page-header #merahisabLanguageSelect{color-scheme:dark}
+html[data-theme="light"] header #merahisabLanguageSelect{color-scheme:light}
+@media(forced-colors:active){header.header #merahisabLanguageSelect,header.rh-page-header #merahisabLanguageSelect{background:Canvas!important;color:CanvasText!important;border-color:ButtonText!important}}

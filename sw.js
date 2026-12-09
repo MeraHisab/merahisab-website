@@ -1,7 +1,7 @@
 
-/* MeraHisab Service Worker | Cache revision 2.0.2 */
+/* MeraHisab Service Worker | Cache revision 2.0.5 */
 'use strict';
-const VERSION = '2.0.2';
+const VERSION = '2.0.5';
 const PREFIX = 'merahisab-pwa-';
 const STATIC = PREFIX + 'static-' + VERSION;
 const PAGES = PREFIX + 'pages-' + VERSION;

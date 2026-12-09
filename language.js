@@ -78,7 +78,7 @@
     ["app.recovery", "Recovery Key", "रिकवरी कुंजी"],
     ["app.offline", "Offline Access", "ऑफलाइन सुविधा"],
     ["download.title", "Download Center", "डाउनलोड केंद्र"],
-    ["download.apk", "Download APK", "APK डाउनलोड करें"],
+    ["download.apk", "Google Play", "Google Play खोलें"],
     ["download.version", "Application Version", "ऐप संस्करण"],
     ["download.size", "File Size", "फाइल का आकार"],
     ["download.checksum", "SHA-256 Checksum", "SHA-256 चेकसम"],
@@ -193,7 +193,7 @@
 
   function readLanguage() {
     try {
-      return window.localStorage.getItem(STORAGE_KEY);
+      return window.localStorage.getItem(STORAGE_KEY) || window.localStorage.getItem("rh-public-language");
     } catch {
       return undefined;
     }
