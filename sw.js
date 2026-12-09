@@ -1,7 +1,7 @@
 
-/* MeraHisab Service Worker | Cache revision 2.0.1 */
+/* MeraHisab Service Worker | Cache revision 2.0.2 */
 'use strict';
-const VERSION = '2.0.1';
+const VERSION = '2.0.2';
 const PREFIX = 'merahisab-pwa-';
 const STATIC = PREFIX + 'static-' + VERSION;
 const PAGES = PREFIX + 'pages-' + VERSION;
@@ -11,8 +11,8 @@ const OFFLINE = '/offline.html';
 const MAX_BYTES = 5 * 1024 * 1024;
 const LANGUAGE = ['/language.css','/language.js','/language-content.js','/language-integration.js'];
 const CORE = [OFFLINE,'/upgrade.css','/upgrade.js'];
-const PUBLIC = new Set(['/','/index.html','/merahisab.html','/royal-khata.html','/downloads.html','/compare.html','/tools.html','/privacy.html','/about.html','/404.html',OFFLINE]);
-const ASSETS = new Set(['/upgrade.css','/upgrade.js','/security.js','/pwa.css','/pwa.js','/manifest.json','/merahisab-dashboard.png',...LANGUAGE,'/icons/icon-192.png','/icons/icon-512.png','/icons/maskable-192.png','/icons/maskable-512.png','/icons/shortcut-merahisab.png','/icons/shortcut-royal-khata.png','/icons/shortcut-tools.png','/icons/shortcut-downloads.png']);
+const PUBLIC = new Set(['/','/index.html','/merahisab.html','/royal-khata.html','/downloads.html','/compare.html','/tools.html','/about.html','/404.html',OFFLINE]);
+const ASSETS = new Set(['/upgrade.css','/upgrade.js','/security.js','/pwa.css','/pwa.js','/manifest.json','/merahisab-dashboard.png','/atelier.css','/royal-apps-v8.css','/royalhisab-premium.css','/royalhisab-ui.js','/royal-khata-icon.png','/royal-khata-feature.png',...LANGUAGE,'/icons/icon-192.png','/icons/icon-512.png','/icons/maskable-192.png','/icons/maskable-512.png','/icons/shortcut-merahisab.png','/icons/shortcut-royal-khata.png','/icons/shortcut-tools.png','/icons/shortcut-downloads.png']);
 const OPTIONAL = [...PUBLIC,...ASSETS].filter(p=>!CORE.includes(p));
 const urlFor = p=>new URL(p,ORIGIN).href;
 const group = p=>PUBLIC.has(p)?PAGES:STATIC;
