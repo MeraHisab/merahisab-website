@@ -2037,6 +2037,22 @@
 }
 </script><link href="/atelier.css" rel="stylesheet"/>
 <link href="/royalhisab-premium.css" rel="stylesheet"/><script defer="" src="/royalhisab-release-state.js?v=rc20" integrity="sha256-61yDXKCKd+WAvknmnrLXoAx3B0tmvS2i3Z9Q7wfrTfI="></script><script defer="" src="/royalhisab-ui.js?v=rc20" integrity="sha256-1Aq7cDr6alrddXH7+7uTVI6qJhlQWJVgTYxDj5cNg9w="></script><link href="/royal-apps-v8.css?v=rc23" rel="stylesheet"/>
+<style id="rh-single-nav-rc25">
+/* One accessible homepage navigation row; smaller screens scroll horizontally. */
+body.rh-home header.header #rhMainNav {
+  display:flex!important; flex-wrap:nowrap!important; justify-content:flex-start!important;
+  align-items:center; gap:4px!important; width:100%; min-width:0; max-width:100%;
+  overflow-x:auto; overflow-y:hidden; padding:4px 4px 6px; scrollbar-width:thin;
+  scroll-padding-inline:4px; overscroll-behavior-x:contain;
+}
+body.rh-home header.header #rhMainNav > a {
+  flex:0 0 auto; white-space:nowrap; min-height:44px; padding:6px 8px;
+  display:inline-flex; align-items:center; justify-content:center; font-size:13px!important;
+}
+body.rh-home header.header #rhMainNav > a:first-child { margin-inline-start:auto; }
+body.rh-home header.header #rhMainNav > a:last-child { margin-inline-end:auto; }
+body.rh-home header.header #rhMainNav > a:focus-visible { outline-offset:-3px; }
+</style>
 </head>
 <body class="rh-rc14 rh-home"><div aria-label="RoyalHisab voluntary support" class="rh-global" data-paused="false" id="rhGlobalSupport" role="region"><div class="rh-global-row"><span class="rh-global-label">♥ SUPPORT</span><span class="rh-sr">स्वैच्छिक सहयोग वैकल्पिक है। Voluntary support does not unlock premium features.</span><div class="rh-ticker-window"><div aria-hidden="true" class="rh-ticker-track"><span>आपका छोटा सा स्वैच्छिक सहयोग RoyalHisab के विकास को नई दिशा दे सकता है। ✦ Like RoyalHisab? Your voluntary contribution helps us improve. No premium activation is included. ✦</span><span>आपका छोटा सा स्वैच्छिक सहयोग RoyalHisab के विकास को नई दिशा दे सकता है। ✦ Like RoyalHisab? Your voluntary contribution helps us improve. No premium activation is included. ✦</span></div></div><button aria-pressed="false" class="rh-global-button" data-rh-ticker-toggle="" type="button">Pause</button><a class="rh-donate-link" href="https://payments.cashfree.com/forms/merahisab-support" rel="noopener noreferrer" target="_blank"><span data-no-translate="true" data-rh-en="Support us" data-rh-hi="सहयोग दें">Support us</span></a></div></div>
 <!-- ACCESSIBILITY -->
@@ -2072,6 +2088,9 @@
 <a data-home-hi="गोपनीयता" data-no-translate="true" href="/privacy.html">Privacy</a>
 <a data-home-hi="हमारे बारे में" data-no-translate="true" href="/about.html">About</a>
 <a data-home-hi="संपर्क" data-no-translate="true" href="/contact.html">Contact</a>
+<a data-home-hi="प्रीमियम और भुगतान" data-no-translate="true" href="#premium-plans">Premium &amp; Payment</a>
+<a data-home-hi="एक्टिवेशन अनुरोध" data-no-translate="true" href="/premium-activation.html">Activation request</a>
+<a data-home-hi="SOP और सहायता" data-no-translate="true" href="/user-guide.html">SOP &amp; Help</a>
 <a class="mh-support-nav" href="#support"><span aria-hidden="true">♥</span><span data-home-hi="सहयोग करें" data-no-translate="true">Support Us</span></a>
 </nav>
 <div class="home-controls">
@@ -2105,27 +2124,8 @@
         Download Apps
       </a>
 </div>
-<button aria-controls="rhMainNav" aria-expanded="false" class="rh-menu-toggle" data-no-translate="true" type="button"><span aria-hidden="true">☰</span> <span data-rh-en="Menu" data-rh-hi="मेनू">Menu</span></button></div>
-</header>
-<nav aria-label="RoyalHisab quick navigation" class="rh-quick-links rh-global-links" id="rhQuickLinks"><a class="rh-button rh-secondary" href="/index.html"><span data-no-translate="true" data-rh-en="Home" data-rh-hi="होम">Home</span></a><a class="rh-button rh-secondary" href="#premium-plans"><span data-no-translate="true" data-rh-en="Premium &amp; Payment" data-rh-hi="प्रीमियम और भुगतान">Premium &amp; Payment</span></a><a class="rh-button rh-secondary" href="/premium-activation.html"><span data-no-translate="true" data-rh-en="Activation request" data-rh-hi="एक्टिवेशन अनुरोध">Activation request</span></a><a class="rh-button rh-secondary" href="/user-guide.html"><span data-no-translate="true" data-rh-en="SOP &amp; Help" data-rh-hi="SOP और सहायता">SOP &amp; Help</span></a></nav>
-<!-- RH_APPS_V8_BEGIN -->
-<section aria-label="Official Android apps" class="rh-apps-v8" data-no-translate="true">
-<p class="rh-kicker">OFFICIAL ANDROID APPS</p>
-<h2 class="rh-title" lang="hi">अपने हिसाब के लिए सही ऐप चुनें</h2>
-<div class="rh-app-grid">
-<article class="rh-app-item">
-<span aria-hidden="true" class="rh-icon">₹</span>
-<h3>RoyalHisab</h3>
-<p lang="hi">आय, खर्च, बचत और व्यक्तिगत वित्तीय रिकॉर्ड एक जगह।</p>
-<div class="rh-app-actions"><a class="rh-app-link rh-primary" href="https://play.google.com/store/apps/details?id=royalhisab.app" rel="noopener noreferrer">Google Play</a><a class="rh-app-link" href="https://play.google.com/apps/testing/royalhisab.app" rel="noopener noreferrer">Join testing</a><a class="rh-app-link" href="/merahisab.html">App details</a><a class="rh-app-link" href="/privacy.html">Privacy policy</a></div></article>
-<article class="rh-app-item">
-<span class="rh-icon"><img alt="Royal Khata Book icon" height="54" src="/royal-khata-icon.png" width="54"/></span>
-<h3>Royal Khata Book</h3>
-<p lang="hi">व्यक्तिगत खाता, लेना-देना, ब्याज, सोसायटी किस्त और डायरी।</p>
-<div class="rh-app-actions"><a class="rh-app-link rh-primary" href="https://play.google.com/store/apps/details?id=com.royalkhata.app" rel="noopener noreferrer">Google Play</a><a class="rh-app-link" href="https://play.google.com/apps/testing/com.royalkhata.app" rel="noopener noreferrer">Join testing</a><a class="rh-app-link" href="/royal-khata.html">App details</a><a class="rh-app-link" href="/royal-khata-privacy.html">Privacy policy</a></div></article>
 </div>
-<p class="rh-note">Google Play availability depends on your account and rollout. Testing requires eligibility. <span lang="hi">उपलब्धता और परीक्षण की पात्रता Google Play पर जाँचें।</span></p><p class="rh-note"><a class="rh-app-link" href="/app-help.html">Safe app help / ऐप सहायता</a></p>
-</section>
+</header>
 <!-- RH_NGO_RC22_BEGIN -->
 <section id="sahayoday" class="rh-ngo-rc22" aria-labelledby="rh-ngo-title" data-no-translate="true">
   <div class="rh-ngo-heading">
@@ -2149,6 +2149,24 @@
   <p id="rh-ngo-status" class="rh-ngo-status"><span lang="hi">आधिकारिक लिंक सत्यापित होने पर उपलब्ध होंगे। NGO सहयोग RoyalHisab से अलग है।</span><span lang="en">Official links pending verification. NGO donations are separate from RoyalHisab support.</span></p>
 </section>
 <!-- RH_NGO_RC22_END -->
+<!-- RH_APPS_V8_BEGIN -->
+<section aria-label="Official Android apps" class="rh-apps-v8" data-no-translate="true">
+<p class="rh-kicker">OFFICIAL ANDROID APPS</p>
+<h2 class="rh-title" lang="hi">अपने हिसाब के लिए सही ऐप चुनें</h2>
+<div class="rh-app-grid">
+<article class="rh-app-item">
+<span aria-hidden="true" class="rh-icon">₹</span>
+<h3>RoyalHisab</h3>
+<p lang="hi">आय, खर्च, बचत और व्यक्तिगत वित्तीय रिकॉर्ड एक जगह।</p>
+<div class="rh-app-actions"><a class="rh-app-link rh-primary" href="https://play.google.com/store/apps/details?id=royalhisab.app" rel="noopener noreferrer">Google Play</a><a class="rh-app-link" href="https://play.google.com/apps/testing/royalhisab.app" rel="noopener noreferrer">Join testing</a><a class="rh-app-link" href="/merahisab.html">App details</a><a class="rh-app-link" href="/privacy.html">Privacy policy</a></div></article>
+<article class="rh-app-item">
+<span class="rh-icon"><img alt="Royal Khata Book icon" height="54" src="/royal-khata-icon.png" width="54"/></span>
+<h3>Royal Khata Book</h3>
+<p lang="hi">व्यक्तिगत खाता, लेना-देना, ब्याज, सोसायटी किस्त और डायरी।</p>
+<div class="rh-app-actions"><a class="rh-app-link rh-primary" href="https://play.google.com/store/apps/details?id=com.royalkhata.app" rel="noopener noreferrer">Google Play</a><a class="rh-app-link" href="https://play.google.com/apps/testing/com.royalkhata.app" rel="noopener noreferrer">Join testing</a><a class="rh-app-link" href="/royal-khata.html">App details</a><a class="rh-app-link" href="/royal-khata-privacy.html">Privacy policy</a></div></article>
+</div>
+<p class="rh-note">Google Play availability depends on your account and rollout. Testing requires eligibility. <span lang="hi">उपलब्धता और परीक्षण की पात्रता Google Play पर जाँचें।</span></p><p class="rh-note"><a class="rh-app-link" href="/app-help.html">Safe app help / ऐप सहायता</a></p>
+</section>
 <section aria-label="RoyalHisab premium plans" class="rh-home-premium" id="premium-plans"><div class="rh-home-premium-heading"><p class="rh-home-kicker">ROYALHISAB · PREMIUM</p><h2><span data-no-translate="true" data-rh-en="Choose your premium plan" data-rh-hi="अपना प्रीमियम प्लान चुनें">Choose your premium plan</span></h2><p><span data-no-translate="true" data-rh-en="Three optional modules. For eligible existing RoyalHisab users only. Confirm compatibility, payment and activation terms with support before paying." data-rh-hi="तीन वैकल्पिक मॉड्यूल। केवल पात्र मौजूदा RoyalHisab उपयोगकर्ताओं के लिए। भुगतान से पहले सहायता से संगतता, शुल्क और एक्टिवेशन की शर्तें पुष्टि करें।">Three optional modules. For eligible existing RoyalHisab users only. Confirm compatibility, payment and activation terms with support before paying.</span></p></div><div class="rh-rc15-payment-help"><p data-no-translate="true" data-rh-en="Before checkout keep your RoyalHisab User ID and complete Device Activation Request Code ready. Enter both in the official Cashfree form. Never enter your app PIN password or recovery key. Payment is not activation; official support verifies it and issues the signed license." data-rh-hi="भुगतान से पहले RoyalHisab User ID और पूरा Device Activation Request Code तैयार रखें। दोनों जानकारी आधिकारिक Cashfree फॉर्म में भरें। ऐप PIN पासवर्ड या रिकवरी की कभी न दें। भुगतान के बाद आधिकारिक सहायता सत्यापन करके हस्ताक्षरित लाइसेंस जारी करती है।">Before checkout keep your RoyalHisab User ID and complete Device Activation Request Code ready. Enter both in the official Cashfree form. Never enter your app PIN password or recovery key. Payment is not activation; official support verifies it and issues the signed license.</p></div><div class="rh-home-premium-grid"><article class="rh-home-module"><span aria-hidden="true" class="rh-module-icon">✓</span><h3><span data-no-translate="true" data-rh-en="Duty Attendance" data-rh-hi="ड्यूटी अटेंडेंस">Duty Attendance</span></h3><p><span data-no-translate="true" data-rh-en="Duty, attendance and leave records." data-rh-hi="ड्यूटी, उपस्थिति और अवकाश रिकॉर्ड।">Duty, attendance and leave records.</span></p><div class="rh-home-terms"><div class="rh-home-term" data-rh-plan="attendance_year"><span data-no-translate="true" data-rh-term="">1 Year</span><strong data-no-translate="true" data-rh-price="">₹149</strong><button class="rh-button rh-primary" data-no-translate="true" data-rh-pay="" disabled="" type="button"><span data-no-translate="true" data-rh-en="Payment unavailable" data-rh-hi="भुगतान उपलब्ध नहीं">Payment unavailable</span></button><small data-no-translate="true" data-rh-plan-status="">Checking availability</small></div><div class="rh-home-term" data-rh-plan="attendance_lifetime"><span data-no-translate="true" data-rh-term="">Lifetime</span><strong data-no-translate="true" data-rh-price="">₹499</strong><button class="rh-button rh-primary" data-no-translate="true" data-rh-pay="" disabled="" type="button"><span data-no-translate="true" data-rh-en="Payment unavailable" data-rh-hi="भुगतान उपलब्ध नहीं">Payment unavailable</span></button><small data-no-translate="true" data-rh-plan-status="">Checking availability</small></div></div></article><article class="rh-home-module"><span aria-hidden="true" class="rh-module-icon">✦</span><h3><span data-no-translate="true" data-rh-en="Tour &amp; Travel" data-rh-hi="टूर और ट्रैवल">Tour &amp; Travel</span></h3><p><span data-no-translate="true" data-rh-en="Tour schedules and travel expenses." data-rh-hi="यात्रा कार्यक्रम और यात्रा खर्च।">Tour schedules and travel expenses.</span></p><div class="rh-home-terms"><div class="rh-home-term" data-rh-plan="travel_year"><span data-no-translate="true" data-rh-term="">1 Year</span><strong data-no-translate="true" data-rh-price="">₹149</strong><button class="rh-button rh-primary" data-no-translate="true" data-rh-pay="" disabled="" type="button"><span data-no-translate="true" data-rh-en="Payment unavailable" data-rh-hi="भुगतान उपलब्ध नहीं">Payment unavailable</span></button><small data-no-translate="true" data-rh-plan-status="">Checking availability</small></div><div class="rh-home-term" data-rh-plan="travel_lifetime"><span data-no-translate="true" data-rh-term="">Lifetime</span><strong data-no-translate="true" data-rh-price="">₹499</strong><button class="rh-button rh-primary" data-no-translate="true" data-rh-pay="" disabled="" type="button"><span data-no-translate="true" data-rh-en="Payment unavailable" data-rh-hi="भुगतान उपलब्ध नहीं">Payment unavailable</span></button><small data-no-translate="true" data-rh-plan-status="">Checking availability</small></div></div></article><article class="rh-home-module"><span aria-hidden="true" class="rh-module-icon">₹</span><h3><span data-no-translate="true" data-rh-en="Royal Wealth Tracker" data-rh-hi="रॉयल वेल्थ ट्रैकर">Royal Wealth Tracker</span></h3><p><span data-no-translate="true" data-rh-en="Investment tracker and loan ledger." data-rh-hi="निवेश ट्रैकर और ऋण खाता।">Investment tracker and loan ledger.</span></p><div class="rh-home-terms"><div class="rh-home-term" data-rh-plan="wealth_year"><span data-no-translate="true" data-rh-term="">1 Year</span><strong data-no-translate="true" data-rh-price="">₹149</strong><button class="rh-button rh-primary" data-no-translate="true" data-rh-pay="" disabled="" type="button"><span data-no-translate="true" data-rh-en="Payment unavailable" data-rh-hi="भुगतान उपलब्ध नहीं">Payment unavailable</span></button><small data-no-translate="true" data-rh-plan-status="">Checking availability</small></div><div class="rh-home-term" data-rh-plan="wealth_lifetime"><span data-no-translate="true" data-rh-term="">Lifetime</span><strong data-no-translate="true" data-rh-price="">₹499</strong><button class="rh-button rh-primary" data-no-translate="true" data-rh-pay="" disabled="" type="button"><span data-no-translate="true" data-rh-en="Payment unavailable" data-rh-hi="भुगतान उपलब्ध नहीं">Payment unavailable</span></button><small data-no-translate="true" data-rh-plan-status="">Checking availability</small></div></div></article><article class="rh-home-module"><span aria-hidden="true" class="rh-module-icon">♛</span><h3><span data-no-translate="true" data-rh-en="All-in-One Bundle" data-rh-hi="तीनों प्रीमियम मॉड्यूल">All-in-One Bundle</span></h3><p><span data-no-translate="true" data-rh-en="All three premium modules." data-rh-hi="तीनों प्रीमियम मॉड्यूल।">All three premium modules.</span></p><div class="rh-home-terms"><div class="rh-home-term" data-rh-plan="all_year"><span data-no-translate="true" data-rh-term="">1 Year</span><strong data-no-translate="true" data-rh-price="">₹349</strong><button class="rh-button rh-primary" data-no-translate="true" data-rh-pay="" disabled="" type="button"><span data-no-translate="true" data-rh-en="Payment unavailable" data-rh-hi="भुगतान उपलब्ध नहीं">Payment unavailable</span></button><small data-no-translate="true" data-rh-plan-status="">Checking availability</small></div><div class="rh-home-term" data-rh-plan="all_lifetime"><span data-no-translate="true" data-rh-term="">Lifetime</span><strong data-no-translate="true" data-rh-price="">₹999</strong><button class="rh-button rh-primary" data-no-translate="true" data-rh-pay="" disabled="" type="button"><span data-no-translate="true" data-rh-en="Payment unavailable" data-rh-hi="भुगतान उपलब्ध नहीं">Payment unavailable</span></button><small data-no-translate="true" data-rh-plan-status="">Checkout not configured</small></div></div></article></div><div class="rh-home-premium-foot"><a class="rh-button rh-secondary" href="/payment.html"><span data-no-translate="true" data-rh-en="View all plans &amp; terms" data-rh-hi="सभी प्लान और शर्तें">View all plans &amp; terms</span></a><a class="rh-button rh-secondary" href="/premium-activation.html"><span data-no-translate="true" data-rh-en="Activation guidance" data-rh-hi="एक्टिवेशन सहायता">Activation guidance</span></a></div><p><span data-no-translate="true" data-rh-en="Core features remain free. No automatic renewal." data-rh-hi="मुख्य सुविधाएँ निशुल्क हैं। ऑटो रिन्यूअल नहीं।">Core features remain free. No automatic renewal.</span></p></section>
 <!-- RH_APPS_V8_END -->
 
