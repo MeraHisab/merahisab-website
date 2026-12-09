@@ -1,7 +1,7 @@
 
-/* MeraHisab Service Worker | Cache revision 2.0.12 */
+/* MeraHisab Service Worker | Cache revision 2.0.13 */
 'use strict';
-const VERSION = '2.0.12';
+const VERSION = '2.0.13';
 const PREFIX = 'merahisab-pwa-';
 const STATIC = PREFIX + 'static-' + VERSION;
 const PAGES = PREFIX + 'pages-' + VERSION;
@@ -13,6 +13,7 @@ const LANGUAGE = ['/language.css','/language.js','/language-content.js','/langua
 const CORE = [OFFLINE,'/upgrade.css','/upgrade.js'];
 // Never reuse offline snapshots of entry pages that can contain purchase or app-install actions.
 const PUBLIC = new Set(['/compare.html','/tools.html','/about.html','/404.html',OFFLINE]);
+// Keep the retired /account.html route network-only; never serve stale account UI.
 const LIVE_ONLY = new Set(['/','/index.html','/merahisab.html','/royal-khata.html','/downloads.html','/download.html','/payment.html','/premium-activation.html','/account.html']);
 const ASSETS = new Set(['/upgrade.css','/upgrade.js','/security.js','/pwa.css','/pwa.js','/manifest.json','/merahisab-dashboard.png','/atelier.css','/royal-apps-v8.css','/royalhisab-premium.css','/royal-khata-icon.png','/royal-khata-feature.png',...LANGUAGE,'/icons/icon-192.png','/icons/icon-512.png','/icons/maskable-192.png','/icons/maskable-512.png','/icons/shortcut-merahisab.png','/icons/shortcut-royal-khata.png','/icons/shortcut-tools.png','/icons/shortcut-downloads.png']);
 const OPTIONAL = [...PUBLIC,...ASSETS].filter(p=>!CORE.includes(p));

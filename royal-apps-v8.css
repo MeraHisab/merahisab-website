@@ -49,30 +49,15 @@
 .rk-page-v8 .rk-features+section{margin-top:14px}
 
 
-/* RC11: account-status entry. No client-side authentication or submission. */
-.rh-account-rc11,.rh-account-rc11 *{box-sizing:border-box}
-.rh-account-rc11{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;width:calc(100% - 24px);max-width:1080px;margin:14px auto;padding:14px 16px;border:1px solid #c6a45e;border-radius:16px;background:linear-gradient(145deg,#152c4e,#091729);color:#f8efdc;font:500 14px/1.5 system-ui,-apple-system,BlinkMacSystemFont,'Noto Sans Devanagari',sans-serif;box-shadow:0 4px 16px #0003}
-.rh-account-rc11 .rh-account-copy{flex:1 1 260px;min-width:0;text-align:left}
-.rh-account-rc11 h2{color:#ffe4a6;font-size:18px;line-height:1.3;letter-spacing:0;text-transform:none;margin:0 0 4px}
-.rh-account-rc11 p{color:#f8efdc;font-size:13px;margin:0;overflow-wrap:anywhere}
-.rh-account-rc11 .rh-account-actions{display:flex;flex-wrap:wrap;gap:8px;flex:0 1 auto;max-width:100%}
-.rh-account-rc11 .rh-account-actions a{display:flex;flex-wrap:wrap;gap:4px;align-items:center;justify-content:center;min-height:46px;min-width:0;padding:9px 13px;border:1px solid #d8b56c;border-radius:10px;background:#1b3454;color:#ffebbd!important;font-weight:750;font-size:14px;text-decoration:none!important;text-align:center}
-.rh-account-rc11 .rh-account-actions .rh-account-primary{background:linear-gradient(110deg,#d8ad59,#ffedb4 48%,#d8ad59);color:#10233f!important}
-.rh-account-rc11 a:focus-visible{outline:3px solid #fff;outline-offset:2px}
-@media(max-width:600px){.rh-account-rc11 .rh-account-copy{text-align:center;flex-basis:100%}.rh-account-rc11 .rh-account-actions{flex:1 1 100%;justify-content:center}.rh-account-rc11 .rh-account-actions a{flex:1 1 130px}}
 
-/* RC12: consistent app cards and compact account access, no new animation. */
+/* RC12: consistent compact app cards, no new animation. */
 .rh-apps-v8 .rh-app-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
 .rh-apps-v8 .rh-app-link{width:100%;font-size:clamp(12px,2.8vw,14px);min-height:44px;padding:8px 7px}
 .rh-apps-v8 .rh-app-item{gap:7px}
-.rh-account-rc11{margin-block:8px;padding:10px 12px;gap:8px}
-.rh-account-rc11 .rh-account-copy h2{font-size:16px}
-.rh-account-rc11 .rh-account-actions{flex:1 1 220px;justify-content:flex-end}
-.rh-account-rc11 .rh-account-actions a{flex:1 1 100px;min-height:44px}
 .hero-grid.rh-single-hero{grid-template-columns:minmax(0,1fr);max-width:920px;text-align:center}
 .hero-grid.rh-single-hero .hero-content{max-width:760px;margin-inline:auto}
 .hero-grid.rh-single-hero .hero-buttons,.hero-grid.rh-single-hero .hero-note{justify-content:center}
-@media(max-width:620px){.rh-apps-v8 .rh-app-item{padding:10px}.rh-apps-v8 .rh-icon{width:44px;height:44px;font-size:26px}.rh-account-rc11 .rh-account-actions{justify-content:center}.hero-grid.rh-single-hero{padding-inline:16px}}
+@media(max-width:620px){.rh-apps-v8 .rh-app-item{padding:10px}.rh-apps-v8 .rh-icon{width:44px;height:44px;font-size:26px}.hero-grid.rh-single-hero{padding-inline:16px}}
 
 /* RC12: compact, high contrast, visible purchase cards, no new remote dependencies. */
 .rh-home-premium,.rh-home-premium *{box-sizing:border-box}
@@ -101,7 +86,7 @@
    Legal/privacy and isolated app help keep their original layouts. */
 .rh-rc14{overflow-wrap:break-word}
 .rh-rc14 main{min-width:0}
-.rh-rc14 .rh-apps-v8,.rh-rc14 .rh-account-rc11,.rh-rc14 .rh-home-premium{max-width:1100px;margin:9px auto;padding:10px 12px;border-radius:14px}
+.rh-rc14 .rh-apps-v8,.rh-rc14 .rh-home-premium{max-width:1100px;margin:9px auto;padding:10px 12px;border-radius:14px}
 .rh-rc14 .rh-apps-v8 .rh-title{font-size:clamp(17px,3vw,23px);margin:2px 0 9px}
 .rh-rc14 .rh-apps-v8 .rh-app-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:8px}
 .rh-rc14 .rh-apps-v8 .rh-app-item{padding:10px;gap:5px;border-radius:12px;min-width:0;text-align:center}
@@ -111,8 +96,6 @@
 .rh-rc14 .rh-apps-v8 .rh-app-link{min-height:44px;padding:5px 7px;font-size:13px;line-height:1.25}
 .rh-rc14 .rh-apps-v8 .rh-note{margin:7px auto 0;font-size:12px;line-height:1.45}
 .rh-rc14 .rh-apps-v8 .rh-note>.rh-app-link{display:inline-flex;min-height:44px;max-width:100%}
-.rh-rc14 .rh-account-rc11 .rh-account-actions{gap:5px}
-.rh-rc14 .rh-account-rc11 .rh-account-actions a{min-height:44px;padding:6px 9px;font-size:13px}
 .rh-rc14 .rh-global-links{padding:5px 8px;gap:5px}
 .rh-rc14 .rh-global-links .rh-button{min-height:44px;font-size:12px;line-height:1.3;padding:5px 10px;max-width:100%;overflow-wrap:anywhere}
 .rh-rc14 .rh-home-premium-grid{gap:8px}
@@ -143,13 +126,12 @@
 .rh-rc14 .rk-hero h1{font-size:clamp(25px,4.4vw,36px)}
 .rh-rc14 .rk-hero h2,.rh-rc14 .rk-panel h2{font-size:clamp(18px,3vw,23px)}
 .rh-rc14 .rk-features{gap:8px}
-.rh-rc14 .rc14-recovery{margin-top:9px}
 .rh-rc14 .rk-nav{gap:7px 12px;padding:8px}
 .rh-rc14 .rk-nav a{display:inline-flex;align-items:center;min-height:44px;font-size:13px}
 .rh-rc14 .rk-nav .rk-brand{font-size:18px}
 .rh-rc14 :is(a,button,input,select,textarea):focus-visible{outline:3px solid #d3a64e;outline-offset:2px}
 @media(max-width:620px){
- .rh-rc14 .rh-apps-v8,.rh-rc14 .rh-home-premium,.rh-rc14 .rh-account-rc11{width:calc(100% - 16px);padding:9px;margin:7px auto}
+ .rh-rc14 .rh-apps-v8,.rh-rc14 .rh-home-premium{width:calc(100% - 16px);padding:9px;margin:7px auto}
  .rh-rc14 .rh-apps-v8 .rh-app-item{padding:8px 5px}
  .rh-rc14 .rh-apps-v8 .rh-app-actions{grid-template-columns:minmax(0,1fr)}
  .rh-rc14 .rh-apps-v8 .rh-app-link{font-size:12px}
@@ -157,15 +139,13 @@
  .rh-rc14 .rh-global-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
  .rh-rc14 .rh-global-links a{display:flex;align-items:center;justify-content:center}
  .rh-rc14 .rh-home-premium-grid{grid-template-columns:minmax(0,1fr)}
- .rh-rc14 .rh-account-rc11 .rh-account-actions{justify-content:center}
- .rh-rc14 .rh-account-rc11 .rh-account-actions a{flex:1 1 100px}
  .rh-rc14 .rh-global-row{gap:5px}
  .rh-rc14 .rh-global .rh-global-button,.rh-rc14 .rh-global a{min-height:44px}
  .rh-rc14 main.wrap>.hero,.rh-rc14 main.wrap>.section{padding-block:12px}
  .rh-rc14 .rh-home .hero{padding:15px 0}
 }
 @media(max-width:345px){.rh-rc14 .rh-apps-v8 .rh-app-grid{grid-template-columns:minmax(0,1fr)!important}.rh-rc14 .rh-apps-v8 .rh-app-actions{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(prefers-reduced-motion:reduce){.rh-rc14 .rh-app-link,.rh-rc14 .rh-account-actions a,.rh-rc14 .rh-button{transition:none!important}}
+@media(prefers-reduced-motion:reduce){.rh-rc14 .rh-app-link,.rh-rc14 .rh-button{transition:none!important}}
 
 /* RC14 homepage: one live clock, immediately left of the existing theme control. */
 .rh-rc14 header.header .rh-clock-theme-pair{display:grid;grid-template-columns:minmax(126px,1fr) minmax(100px,auto);align-items:stretch;gap:6px;min-width:0;max-width:100%;flex:0 1 auto}
@@ -200,7 +180,6 @@
 .rh-rc14 :is(.rh-small,.rh-note,.rh-plan-status,.ft-small,.brand-tag,.hero-note,.lap-empty,.rh-home-term small){font-size:13px!important;line-height:1.5}
 .rh-rc14 .rh-apps-v8 .rh-app-item p{font-size:14px;line-height:1.5}
 .rh-rc14 .rh-apps-v8 .rh-app-link{font-size:13px}
-.rh-rc14 .rh-account-rc11 p{font-size:14px;line-height:1.5}
 .rh-rc14 .rh-global-links .rh-button{font-size:13px;min-height:44px}
 .rh-rc14 .rh-page-header .rh-brand small{font-size:12px;letter-spacing:.035em}
 .rh-rc14 .rh-page .rh-price,.rh-rc14 .rh-price{font-variant-numeric:tabular-nums}
